@@ -1,0 +1,44 @@
+[
+  {
+    "id": "part_13",
+    "type": "part",
+    "key": 13,
+    "symbol": "Phần thứ nhất",
+    "content": "NHỮNG QUY ĐỊNH CHUNG"
+  },
+  {
+    "id": "part_104",
+    "type": "part",
+    "key": 104,
+    "symbol": "Phần thứ hai",
+    "content": "QUYỀN TÁC GIẢ VÀ QUYỀN LIÊN QUAN"
+  },
+  {
+    "id": "part_484",
+    "type": "part",
+    "key": 484,
+    "symbol": "Phần thứ ba",
+    "content": "QUYỀN SỞ HỮU CÔNG NGHIỆP"
+  },
+  {
+    "id": "part_1298",
+    "type": "part",
+    "key": 1298,
+    "symbol": "Phần thứ tư",
+    "content": "QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG"
+  },
+  {
+    "id": "part_1598",
+    "type": "part",
+    "key": 1598,
+    "symbol": "Phần thứ năm",
+    "content": "BẢO VỆ QUYỀN SỞ HỮU TRÍ TUỆ"
+  },
+  {
+    "id": "part_1775",
+    "type": "part",
+    "key": 1775,
+    "symbol": "Phần thứ sáu",
+    "content": "ĐIỀU KHOẢN THI HÀNH[227]"
+  }
+]

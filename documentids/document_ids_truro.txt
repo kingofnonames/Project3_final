@@ -1,0 +1,59 @@
+article_564, clause_566, clause_567, article_1010, clause_1028, point_1029, point_1030, point_1031, article_595, clause_602
+article_76, clause_78, clause_79, clause_81, article_72, clause_75, article_94, clause_95
+article_384, clause_385, article_114, clause_115, article_457, clause_458
+article_167, clause_169, article_187, clause_188, point_189, point_190, point_191, point_192, clause_194, point_195, point_196, point_197, point_198, article_110, clause_113
+article_117, clause_118, point_119, point_120, point_121, point_122, point_124, point_125, point_126, point_127, point_128, point_129, point_130, clause_131, clause_132, article_205, clause_206, point_207, point_208, point_209, point_210, clause_211, article_247, clause_248, clause_249, point_250, point_251, point_252
+article_253, clause_259, article_214, clause_215, point_216, point_217, point_218, point_219, point_221, point_222, point_223, point_224, point_225, point_226, point_227, clause_228, clause_229, clause_230, article_231, clause_232, clause_233, clause_234, clause_235, clause_236, clause_237
+article_167, clause_169, article_187, clause_188, point_189, point_190, point_191, point_192, clause_194, point_195, point_196, point_197, point_198, article_110, clause_113
+article_61, clause_64, point_65, point_68, point_69, point_70, article_1239, clause_1241, article_771, clause_772
+article_253, clause_254, clause_255, clause_256, clause_257, clause_258, clause_259, clause_260, clause_261, article_1723, clause_1724, point_1725, point_1726, point_1727, article_174, clause_182, clause_184, point_185, point_186
+article_214, clause_215, point_216, point_217, point_218, point_219, point_221, point_222, point_223, point_224, point_225, point_226, point_227, clause_229, article_174, clause_182, article_253, clause_254, clause_255, clause_256, clause_257, clause_258, clause_259, clause_260, clause_261
+article_595, clause_601, clause_603, article_23, clause_48, article_564, clause_566, clause_567
+article_568, clause_570, clause_571, clause_572, clause_573, clause_574, clause_575, clause_576, article_564, clause_566, clause_567, article_1072, clause_1073, point_1074, point_1075, point_1076, point_1077
+article_205, clause_206, point_207, point_208, point_209, point_210, clause_211, article_23, clause_26, article_187, clause_194, point_195, point_196, point_197, point_198
+article_1256, clause_1257, point_1258, point_1259, point_1260, clause_1261, article_1280, clause_1281, point_1282, point_1283, article_1293, clause_1294
+article_1293, clause_1294, article_1277, clause_1278, article_1256, clause_1261
+article_117, clause_118, point_119, point_120, point_121, point_122, point_124, point_125, point_126, point_127, point_128, point_129, point_130, clause_131, clause_132, article_205, clause_206, point_207, point_208, point_209, point_210, clause_211, article_114, clause_115
+article_708, clause_712, clause_720, article_1054, clause_1056, article_521, clause_523, clause_524, clause_525
+article_531, clause_532, clause_533, clause_534, clause_535, point_536, point_537, point_538, article_796, clause_799, point_800, point_801, article_1010, clause_1017, point_1018, point_1019, point_1020
+article_526, clause_528, clause_529, clause_530, article_521, clause_523, clause_524, clause_525, article_811, clause_812, clause_813
+article_247, clause_249, point_250, point_251, point_252, article_114, clause_115, clause_116, article_134, clause_135, clause_136, clause_137
+article_1319, clause_1320, clause_1322, point_1323, point_1324, point_1325, point_1326, point_1328, clause_1329, clause_1331, article_1376, clause_1377, article_1502, clause_1505
+article_1383, clause_1384, point_1385, point_1386, point_1387, point_1388, clause_1389, clause_1391, clause_1395, article_1396, clause_1397, point_1398, point_1399, point_1400, clause_1401, article_1379, clause_1382
+article_265, clause_266, clause_268, point_269, point_270, clause_279, point_280, point_281, article_384, clause_386, article_398, clause_400
+article_1344, clause_1360, point_1361, point_1362, point_1363, point_1364, point_1366, article_1293, clause_1294, clause_1297, article_1280, clause_1281, point_1282, point_1283, clause_1284, point_1285, point_1286, point_1287, point_1288, point_1290, clause_1291
+article_114, clause_115, article_174, clause_182, clause_184, point_185, point_186, article_23, clause_26
+article_214, clause_215, point_216, point_217, point_218, point_219, point_221, point_222, point_223, point_224, point_225, point_226, point_227, article_311, clause_312, point_313, point_315, article_238, clause_239, point_240, point_242
+article_872, clause_873, clause_874, point_875, point_876, point_877, point_878, point_880, clause_881, point_882, point_883, point_884, point_885, article_888, clause_890, article_901, clause_902, point_903, point_904, point_905, point_906, clause_907, clause_908
+article_930, clause_931, clause_932, clause_933, article_872, clause_881, point_882, point_883, point_884, point_885, article_953, clause_954, point_955, point_956
+article_1010, clause_1028, point_1029, point_1030, point_1031, article_1072, clause_1073, point_1074, point_1075, point_1076, point_1077, article_820, clause_826, point_827, point_828, point_829, point_830
+article_568, clause_570, clause_571, clause_572, clause_573, clause_574, clause_575, clause_576, article_564, clause_566, clause_567, article_1072, clause_1073, point_1074, point_1075, point_1076, point_1077
+article_595, clause_601, clause_603, article_23, clause_46, clause_48, clause_50, article_1010, clause_1028, point_1029, point_1030, point_1031
+article_568, clause_570, clause_571, clause_572, clause_573, clause_574, clause_575, clause_576, article_595, clause_602, article_564, clause_566, clause_567
+article_595, clause_597, clause_601, clause_603, article_23, clause_50, article_577, clause_578, clause_579, point_580, point_581, point_582, point_583, point_585, point_586, point_587, point_588, point_589, point_590, point_591, point_592, point_593, point_594
+article_872, clause_887, article_672, clause_674, article_934, clause_935, point_936, point_937, point_938, point_939
+article_872, clause_887, article_888, clause_889, article_577, clause_579, point_580, point_581, point_582, point_583, point_585, point_586, point_587, point_588, point_589, point_590, point_591, point_592, point_593, point_594
+article_23, clause_25, clause_30, article_76, clause_77, clause_78, clause_79, clause_80, clause_81, article_174, clause_175, point_176, point_177, point_178, point_179, point_181
+article_595, clause_597, clause_601, clause_603, article_23, clause_50, article_577, clause_579, point_580, point_581, point_582, point_583, point_585, point_586, point_587, point_588, point_589, point_590, point_591, point_592, point_593, point_594
+article_117, clause_118, point_119, point_120, point_121, point_122, point_124, point_125, point_126, point_127, point_128, point_129, point_130, clause_131, clause_132, article_114, clause_115, article_247, clause_248, clause_249, point_250, point_251, point_252
+article_1092, clause_1093, clause_1094, clause_1095, article_1037, clause_1039, point_1040, point_1041, point_1042, point_1043, point_1045, point_1046, point_1047, article_23, clause_26
+article_72, clause_74, article_19, clause_20, clause_21, clause_22, article_61, clause_62, clause_63, clause_64, point_65, point_68, point_69, point_70, clause_71
+article_420, clause_421, clause_422, point_423, point_426, point_427, point_428, point_430, article_292, clause_293, point_294, point_295, point_296, point_297, article_414, clause_415, clause_416, clause_419
+article_708, clause_710, clause_711, clause_712, article_721, clause_722, article_490, clause_491, point_492, point_493, point_494, clause_495, point_496, point_497
+article_1037, clause_1038, article_989, clause_990, clause_993, clause_994, clause_995, article_1004, clause_1005, point_1006, point_1007, point_1008
+article_1105, clause_1107, clause_1108, point_1109, point_1110, clause_1111, article_23, clause_28, article_1165, clause_1166
+article_747, clause_748, point_749, point_750, point_751, clause_752, point_753, point_754, point_755, point_756, point_758, clause_759, article_1396, clause_1397, point_1398, point_1399, point_1400, article_725, clause_726, point_727, point_728, point_729, point_730, point_732, point_733, point_734, point_735, point_736
+article_708, clause_709, article_725, clause_726, point_727, point_728, point_729, point_730, point_732, point_733, point_734, point_735, point_736, clause_743, article_721, clause_722, clause_723, clause_724
+article_205, clause_206, point_207, point_208, point_209, point_210, clause_211, article_117, clause_118, point_119, point_120, point_121, point_122, point_124, point_125, point_126, point_127, point_128, point_129, point_130, clause_131, clause_132, article_134, clause_135, clause_136, clause_137
+article_420, clause_421, clause_422, point_423, point_426, point_427, point_428, point_430, article_414, clause_415, clause_416, article_457, clause_459, point_460, point_461
+article_445, clause_446, clause_448, clause_449, clause_450, point_451, point_452, article_432, clause_434, article_442, clause_444
+article_820, clause_821, point_822, point_823, clause_826, point_827, point_828, point_829, point_830, clause_832, point_833, point_834, point_835, point_836, article_725, clause_726, point_727, point_728, point_729, point_730, point_732, point_733, point_734, point_735, point_736, article_23, clause_48
+article_708, clause_717, clause_719, article_796, clause_802, article_721, clause_723
+article_708, clause_717, article_721, clause_723, article_564, clause_566, clause_567
+article_901, clause_902, point_903, point_904, point_905, point_906, article_526, clause_528, clause_529, clause_530, article_796, clause_799, point_800, point_801
+article_1131, clause_1132, point_1133, point_1134, clause_1138, clause_1139, article_998, clause_1003, article_1143, clause_1146
+article_568, clause_570, clause_571, clause_572, clause_573, clause_574, clause_575, clause_576, article_564, clause_566, clause_567, article_1072, clause_1073, point_1074, point_1075, point_1076, point_1077
+article_214, clause_215, point_216, point_217, point_218, point_219, point_221, point_222, point_223, point_224, point_225, point_226, point_227, clause_229, article_253, clause_259, clause_260, article_341, clause_343
+article_247, clause_249, point_250, point_251, point_252, article_114, clause_115, article_1777, clause_1778
+article_187, clause_188, point_189, point_190, point_191, point_192, article_167, clause_169, clause_171, article_1614, clause_1616, clause_1617
+article_820, clause_821, point_822, point_823, clause_825, clause_832, point_833, point_834, point_835, point_836, article_865, clause_866, point_867, point_868, point_869, article_796, clause_802

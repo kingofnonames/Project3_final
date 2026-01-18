@@ -1,0 +1,77 @@
+[
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_13",
+    "to": "article_15"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_13",
+    "to": "article_17"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_13",
+    "to": "article_19"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_13",
+    "to": "article_23"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_13",
+    "to": "article_60"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_13",
+    "to": "article_61"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_13",
+    "to": "article_72"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_13",
+    "to": "article_76"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_13",
+    "to": "article_82"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_13",
+    "to": "article_84"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_13",
+    "to": "article_94"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_13",
+    "to": "article_102"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_1775",
+    "to": "article_1777"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_1775",
+    "to": "article_1783"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "part_1775",
+    "to": "article_1785"
+  }
+]

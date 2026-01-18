@@ -1,0 +1,2567 @@
+[
+  {
+    "type": "HAS_POINT",
+    "from": "clause_64",
+    "to": "point_65"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_64",
+    "to": "point_68"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_64",
+    "to": "point_69"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_64",
+    "to": "point_70"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_118",
+    "to": "point_119"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_118",
+    "to": "point_120"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_118",
+    "to": "point_121"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_118",
+    "to": "point_122"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_118",
+    "to": "point_124"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_118",
+    "to": "point_125"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_118",
+    "to": "point_126"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_118",
+    "to": "point_127"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_118",
+    "to": "point_128"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_118",
+    "to": "point_129"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_118",
+    "to": "point_130"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_146",
+    "to": "point_147"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_146",
+    "to": "point_148"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_146",
+    "to": "point_149"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_146",
+    "to": "point_150"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_152",
+    "to": "point_153"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_152",
+    "to": "point_154"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_155",
+    "to": "point_156"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_155",
+    "to": "point_157"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_175",
+    "to": "point_176"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_175",
+    "to": "point_177"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_175",
+    "to": "point_178"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_175",
+    "to": "point_179"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_175",
+    "to": "point_181"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_184",
+    "to": "point_185"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_184",
+    "to": "point_186"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_188",
+    "to": "point_189"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_188",
+    "to": "point_190"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_188",
+    "to": "point_191"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_188",
+    "to": "point_192"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_194",
+    "to": "point_195"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_194",
+    "to": "point_196"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_194",
+    "to": "point_197"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_194",
+    "to": "point_198"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_206",
+    "to": "point_207"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_206",
+    "to": "point_208"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_206",
+    "to": "point_209"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_206",
+    "to": "point_210"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_215",
+    "to": "point_216"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_215",
+    "to": "point_217"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_215",
+    "to": "point_218"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_215",
+    "to": "point_219"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_215",
+    "to": "point_221"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_215",
+    "to": "point_222"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_215",
+    "to": "point_223"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_215",
+    "to": "point_224"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_215",
+    "to": "point_225"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_215",
+    "to": "point_226"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_215",
+    "to": "point_227"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_239",
+    "to": "point_240"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_239",
+    "to": "point_242"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_249",
+    "to": "point_250"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_249",
+    "to": "point_251"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_249",
+    "to": "point_252"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_268",
+    "to": "point_269"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_268",
+    "to": "point_270"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_271",
+    "to": "point_272"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_271",
+    "to": "point_273"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_271",
+    "to": "point_274"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_271",
+    "to": "point_275"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_271",
+    "to": "point_277"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_279",
+    "to": "point_280"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_279",
+    "to": "point_281"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_283",
+    "to": "point_284"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_283",
+    "to": "point_285"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_283",
+    "to": "point_286"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_283",
+    "to": "point_287"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_289",
+    "to": "point_290"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_289",
+    "to": "point_291"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_293",
+    "to": "point_294"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_293",
+    "to": "point_295"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_293",
+    "to": "point_296"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_293",
+    "to": "point_297"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_299",
+    "to": "point_300"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_299",
+    "to": "point_301"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_303",
+    "to": "point_304"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_303",
+    "to": "point_305"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_303",
+    "to": "point_306"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_303",
+    "to": "point_307"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_312",
+    "to": "point_313"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_312",
+    "to": "point_315"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_353",
+    "to": "point_354"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_353",
+    "to": "point_355"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_353",
+    "to": "point_356"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_357",
+    "to": "point_358"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_357",
+    "to": "point_359"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_368",
+    "to": "point_369"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_368",
+    "to": "point_370"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_368",
+    "to": "point_371"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_389",
+    "to": "point_390"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_389",
+    "to": "point_391"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_389",
+    "to": "point_392"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_389",
+    "to": "point_393"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_404",
+    "to": "point_405"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_404",
+    "to": "point_406"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_404",
+    "to": "point_407"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_404",
+    "to": "point_408"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_404",
+    "to": "point_410"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_422",
+    "to": "point_423"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_422",
+    "to": "point_426"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_422",
+    "to": "point_427"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_422",
+    "to": "point_428"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_422",
+    "to": "point_430"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_450",
+    "to": "point_451"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_450",
+    "to": "point_452"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_459",
+    "to": "point_460"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_459",
+    "to": "point_461"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_462",
+    "to": "point_463"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_462",
+    "to": "point_464"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_462",
+    "to": "point_465"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_462",
+    "to": "point_466"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_462",
+    "to": "point_469"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_462",
+    "to": "point_470"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_462",
+    "to": "point_471"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_462",
+    "to": "point_472"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_462",
+    "to": "point_473"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_480",
+    "to": "point_481"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_480",
+    "to": "point_482"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_480",
+    "to": "point_483"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_491",
+    "to": "point_492"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_491",
+    "to": "point_493"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_491",
+    "to": "point_494"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_495",
+    "to": "point_496"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_495",
+    "to": "point_497"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_508",
+    "to": "point_509"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_508",
+    "to": "point_510"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_535",
+    "to": "point_536"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_535",
+    "to": "point_537"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_535",
+    "to": "point_538"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_554",
+    "to": "point_555"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_554",
+    "to": "point_556"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_580"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_581"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_582"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_583"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_585"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_586"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_587"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_588"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_589"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_590"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_591"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_592"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_593"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_579",
+    "to": "point_594"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_619",
+    "to": "point_620"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_619",
+    "to": "point_621"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_659",
+    "to": "point_660"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_659",
+    "to": "point_661"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_667",
+    "to": "point_668"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_667",
+    "to": "point_669"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_667",
+    "to": "point_670"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_677",
+    "to": "point_678"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_677",
+    "to": "point_679"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_697",
+    "to": "point_698"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_697",
+    "to": "point_699"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_697",
+    "to": "point_700"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_697",
+    "to": "point_701"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_713",
+    "to": "point_714"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_713",
+    "to": "point_715"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_713",
+    "to": "point_716"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_726",
+    "to": "point_727"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_726",
+    "to": "point_728"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_726",
+    "to": "point_729"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_726",
+    "to": "point_730"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_726",
+    "to": "point_732"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_726",
+    "to": "point_733"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_726",
+    "to": "point_734"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_726",
+    "to": "point_735"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_726",
+    "to": "point_736"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_748",
+    "to": "point_749"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_748",
+    "to": "point_750"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_748",
+    "to": "point_751"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_752",
+    "to": "point_753"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_752",
+    "to": "point_754"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_752",
+    "to": "point_755"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_752",
+    "to": "point_756"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_752",
+    "to": "point_758"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_766",
+    "to": "point_767"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_766",
+    "to": "point_768"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_780",
+    "to": "point_781"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_780",
+    "to": "point_782"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_780",
+    "to": "point_783"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_780",
+    "to": "point_784"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_780",
+    "to": "point_787"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_788",
+    "to": "point_789"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_788",
+    "to": "point_790"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_788",
+    "to": "point_791"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_788",
+    "to": "point_792"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_793",
+    "to": "point_794"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_793",
+    "to": "point_795"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_799",
+    "to": "point_800"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_799",
+    "to": "point_801"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_805",
+    "to": "point_806"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_805",
+    "to": "point_807"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_805",
+    "to": "point_808"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_821",
+    "to": "point_822"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_821",
+    "to": "point_823"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_826",
+    "to": "point_827"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_826",
+    "to": "point_828"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_826",
+    "to": "point_829"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_826",
+    "to": "point_830"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_832",
+    "to": "point_833"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_832",
+    "to": "point_834"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_832",
+    "to": "point_835"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_832",
+    "to": "point_836"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_839",
+    "to": "point_840"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_839",
+    "to": "point_841"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_839",
+    "to": "point_842"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_839",
+    "to": "point_843"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_839",
+    "to": "point_845"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_846",
+    "to": "point_847"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_846",
+    "to": "point_848"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_846",
+    "to": "point_849"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_846",
+    "to": "point_850"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_846",
+    "to": "point_852"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_855",
+    "to": "point_856"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_855",
+    "to": "point_857"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_855",
+    "to": "point_858"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_855",
+    "to": "point_859"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_866",
+    "to": "point_867"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_866",
+    "to": "point_868"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_866",
+    "to": "point_869"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_874",
+    "to": "point_875"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_874",
+    "to": "point_876"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_874",
+    "to": "point_877"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_874",
+    "to": "point_878"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_874",
+    "to": "point_880"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_881",
+    "to": "point_882"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_881",
+    "to": "point_883"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_881",
+    "to": "point_884"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_881",
+    "to": "point_885"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_902",
+    "to": "point_903"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_902",
+    "to": "point_904"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_902",
+    "to": "point_905"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_902",
+    "to": "point_906"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_914",
+    "to": "point_915"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_914",
+    "to": "point_916"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_921",
+    "to": "point_922"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_921",
+    "to": "point_923"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_921",
+    "to": "point_924"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_921",
+    "to": "point_925"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_935",
+    "to": "point_936"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_935",
+    "to": "point_937"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_935",
+    "to": "point_938"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_935",
+    "to": "point_939"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_941",
+    "to": "point_942"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_941",
+    "to": "point_943"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_941",
+    "to": "point_944"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_941",
+    "to": "point_945"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_947",
+    "to": "point_948"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_947",
+    "to": "point_949"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_947",
+    "to": "point_950"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_947",
+    "to": "point_951"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_954",
+    "to": "point_955"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_954",
+    "to": "point_956"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_960",
+    "to": "point_961"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_960",
+    "to": "point_962"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_960",
+    "to": "point_963"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_960",
+    "to": "point_964"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1000",
+    "to": "point_1001"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1000",
+    "to": "point_1002"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1005",
+    "to": "point_1006"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1005",
+    "to": "point_1007"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1005",
+    "to": "point_1008"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1011",
+    "to": "point_1012"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1011",
+    "to": "point_1013"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1011",
+    "to": "point_1014"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1011",
+    "to": "point_1015"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1017",
+    "to": "point_1018"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1017",
+    "to": "point_1019"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1017",
+    "to": "point_1020"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1021",
+    "to": "point_1022"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1021",
+    "to": "point_1023"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1021",
+    "to": "point_1024"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1025",
+    "to": "point_1026"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1025",
+    "to": "point_1027"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1028",
+    "to": "point_1029"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1028",
+    "to": "point_1030"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1028",
+    "to": "point_1031"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1033",
+    "to": "point_1034"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1033",
+    "to": "point_1035"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1033",
+    "to": "point_1036"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1039",
+    "to": "point_1040"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1039",
+    "to": "point_1041"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1039",
+    "to": "point_1042"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1039",
+    "to": "point_1043"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1039",
+    "to": "point_1045"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1039",
+    "to": "point_1046"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1039",
+    "to": "point_1047"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1048",
+    "to": "point_1049"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1048",
+    "to": "point_1050"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1048",
+    "to": "point_1051"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1048",
+    "to": "point_1052"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1059",
+    "to": "point_1060"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1059",
+    "to": "point_1061"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1059",
+    "to": "point_1062"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1059",
+    "to": "point_1063"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1059",
+    "to": "point_1065"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1073",
+    "to": "point_1074"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1073",
+    "to": "point_1075"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1073",
+    "to": "point_1076"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1073",
+    "to": "point_1077"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1079",
+    "to": "point_1080"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1079",
+    "to": "point_1081"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1079",
+    "to": "point_1082"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1079",
+    "to": "point_1083"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1085",
+    "to": "point_1086"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1085",
+    "to": "point_1087"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1085",
+    "to": "point_1088"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1085",
+    "to": "point_1089"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1108",
+    "to": "point_1109"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1108",
+    "to": "point_1110"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1116",
+    "to": "point_1117"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1116",
+    "to": "point_1118"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1116",
+    "to": "point_1119"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1121",
+    "to": "point_1122"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1121",
+    "to": "point_1123"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1124",
+    "to": "point_1125"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1124",
+    "to": "point_1126"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1132",
+    "to": "point_1133"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1132",
+    "to": "point_1134"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1135",
+    "to": "point_1136"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1135",
+    "to": "point_1137"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1148",
+    "to": "point_1149"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1148",
+    "to": "point_1150"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1148",
+    "to": "point_1151"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1195",
+    "to": "point_1196"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1195",
+    "to": "point_1197"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1195",
+    "to": "point_1198"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1195",
+    "to": "point_1199"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1195",
+    "to": "point_1201"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1195",
+    "to": "point_1202"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1203",
+    "to": "point_1204"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1203",
+    "to": "point_1205"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1203",
+    "to": "point_1206"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1203",
+    "to": "point_1207"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1212",
+    "to": "point_1213"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1212",
+    "to": "point_1214"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1212",
+    "to": "point_1215"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1212",
+    "to": "point_1216"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1220",
+    "to": "point_1221"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1220",
+    "to": "point_1222"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1220",
+    "to": "point_1223"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1220",
+    "to": "point_1224"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1226",
+    "to": "point_1227"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1226",
+    "to": "point_1228"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1257",
+    "to": "point_1258"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1257",
+    "to": "point_1259"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1257",
+    "to": "point_1260"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1265",
+    "to": "point_1266"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1265",
+    "to": "point_1267"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1265",
+    "to": "point_1268"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1270",
+    "to": "point_1271"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1270",
+    "to": "point_1272"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1270",
+    "to": "point_1273"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1270",
+    "to": "point_1274"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1281",
+    "to": "point_1282"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1281",
+    "to": "point_1283"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1284",
+    "to": "point_1285"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1284",
+    "to": "point_1286"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1284",
+    "to": "point_1287"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1284",
+    "to": "point_1288"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1284",
+    "to": "point_1290"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1311",
+    "to": "point_1312"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1311",
+    "to": "point_1313"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1311",
+    "to": "point_1314"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1322",
+    "to": "point_1323"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1322",
+    "to": "point_1324"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1322",
+    "to": "point_1325"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1322",
+    "to": "point_1326"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1322",
+    "to": "point_1328"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1338",
+    "to": "point_1339"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1338",
+    "to": "point_1340"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1338",
+    "to": "point_1341"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1346",
+    "to": "point_1347"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1346",
+    "to": "point_1348"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1350",
+    "to": "point_1351"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1350",
+    "to": "point_1352"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1350",
+    "to": "point_1353"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1350",
+    "to": "point_1354"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1350",
+    "to": "point_1356"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1357",
+    "to": "point_1358"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1357",
+    "to": "point_1359"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1360",
+    "to": "point_1361"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1360",
+    "to": "point_1362"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1360",
+    "to": "point_1363"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1360",
+    "to": "point_1364"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1360",
+    "to": "point_1366"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1384",
+    "to": "point_1385"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1384",
+    "to": "point_1386"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1384",
+    "to": "point_1387"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1384",
+    "to": "point_1388"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1397",
+    "to": "point_1398"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1397",
+    "to": "point_1399"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1397",
+    "to": "point_1400"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1413",
+    "to": "point_1414"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1413",
+    "to": "point_1415"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1413",
+    "to": "point_1416"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1413",
+    "to": "point_1417"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1413",
+    "to": "point_1419"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1420",
+    "to": "point_1421"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1420",
+    "to": "point_1422"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1420",
+    "to": "point_1423"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1420",
+    "to": "point_1424"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1425",
+    "to": "point_1426"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1425",
+    "to": "point_1427"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1434",
+    "to": "point_1435"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1434",
+    "to": "point_1436"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1434",
+    "to": "point_1437"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1438",
+    "to": "point_1439"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1438",
+    "to": "point_1440"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1438",
+    "to": "point_1441"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1438",
+    "to": "point_1442"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1447",
+    "to": "point_1448"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1447",
+    "to": "point_1449"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1455",
+    "to": "point_1456"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1455",
+    "to": "point_1457"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1455",
+    "to": "point_1458"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1485",
+    "to": "point_1486"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1485",
+    "to": "point_1487"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1485",
+    "to": "point_1488"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1485",
+    "to": "point_1489"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1485",
+    "to": "point_1491"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1485",
+    "to": "point_1492"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1514",
+    "to": "point_1515"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1514",
+    "to": "point_1516"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1514",
+    "to": "point_1517"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1514",
+    "to": "point_1518"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1519",
+    "to": "point_1520"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1519",
+    "to": "point_1521"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1523",
+    "to": "point_1524"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1523",
+    "to": "point_1525"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1523",
+    "to": "point_1526"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1527",
+    "to": "point_1528"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1527",
+    "to": "point_1529"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1527",
+    "to": "point_1530"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1539",
+    "to": "point_1540"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1539",
+    "to": "point_1541"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1545",
+    "to": "point_1546"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1545",
+    "to": "point_1547"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1549",
+    "to": "point_1550"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1549",
+    "to": "point_1551"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1552",
+    "to": "point_1553"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1552",
+    "to": "point_1554"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1565",
+    "to": "point_1566"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1565",
+    "to": "point_1567"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1565",
+    "to": "point_1568"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1576",
+    "to": "point_1577"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1576",
+    "to": "point_1578"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1576",
+    "to": "point_1579"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1581",
+    "to": "point_1582"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1581",
+    "to": "point_1583"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1581",
+    "to": "point_1584"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1581",
+    "to": "point_1585"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1603",
+    "to": "point_1604"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1603",
+    "to": "point_1605"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1603",
+    "to": "point_1606"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1603",
+    "to": "point_1607"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1622",
+    "to": "point_1623"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1622",
+    "to": "point_1624"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1622",
+    "to": "point_1625"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1622",
+    "to": "point_1626"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1640",
+    "to": "point_1641"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1640",
+    "to": "point_1642"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1640",
+    "to": "point_1643"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1646",
+    "to": "point_1647"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1646",
+    "to": "point_1648"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1646",
+    "to": "point_1649"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1646",
+    "to": "point_1650"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1651",
+    "to": "point_1652"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1651",
+    "to": "point_1653"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1651",
+    "to": "point_1654"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1651",
+    "to": "point_1655"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1671",
+    "to": "point_1672"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1671",
+    "to": "point_1673"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1671",
+    "to": "point_1674"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1676",
+    "to": "point_1677"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1676",
+    "to": "point_1678"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1682",
+    "to": "point_1683"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1682",
+    "to": "point_1684"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1687",
+    "to": "point_1688"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1687",
+    "to": "point_1689"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1687",
+    "to": "point_1690"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1687",
+    "to": "point_1691"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1695",
+    "to": "point_1696"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1695",
+    "to": "point_1697"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1700",
+    "to": "point_1701"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1700",
+    "to": "point_1702"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1700",
+    "to": "point_1703"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1700",
+    "to": "point_1704"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1708",
+    "to": "point_1709"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1708",
+    "to": "point_1710"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1724",
+    "to": "point_1725"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1724",
+    "to": "point_1726"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1724",
+    "to": "point_1727"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1746",
+    "to": "point_1747"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1746",
+    "to": "point_1748"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1749",
+    "to": "point_1750"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1749",
+    "to": "point_1751"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1756",
+    "to": "point_1757"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1756",
+    "to": "point_1758"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1756",
+    "to": "point_1759"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1756",
+    "to": "point_1760"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1761",
+    "to": "point_1762"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1761",
+    "to": "point_1763"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1767",
+    "to": "point_1768"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1767",
+    "to": "point_1769"
+  },
+  {
+    "type": "HAS_POINT",
+    "from": "clause_1767",
+    "to": "point_1770"
+  }
+]

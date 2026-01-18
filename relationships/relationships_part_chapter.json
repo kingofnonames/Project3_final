@@ -1,0 +1,92 @@
+[
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_104",
+    "to": "chapter_106"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_104",
+    "to": "chapter_159"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_104",
+    "to": "chapter_335"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_104",
+    "to": "chapter_380"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_104",
+    "to": "chapter_412"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_104",
+    "to": "chapter_454"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_484",
+    "to": "chapter_486"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_484",
+    "to": "chapter_651"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_484",
+    "to": "chapter_984"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_484",
+    "to": "chapter_1158"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_484",
+    "to": "chapter_1254"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_1298",
+    "to": "chapter_1300"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_1298",
+    "to": "chapter_1332"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_1298",
+    "to": "chapter_1476"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_1298",
+    "to": "chapter_1556"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_1598",
+    "to": "chapter_1600"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_1598",
+    "to": "chapter_1659"
+  },
+  {
+    "type": "HAS_CHAPTER",
+    "from": "part_1598",
+    "to": "chapter_1716"
+  }
+]

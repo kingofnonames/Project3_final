@@ -1,0 +1,1661 @@
+[
+  {
+    "id": "article_15",
+    "type": "article",
+    "key": 15,
+    "symbol": "Điều 1",
+    "content": "Phạm vi điều chỉnh: Luật này quy định về quyền tác giả, quyền liên quan đến quyền tác giả, quyền sở hữu công nghiệp, quyền đối với giống cây trồng và việc bảo hộ các quyền đó."
+  },
+  {
+    "id": "article_17",
+    "type": "article",
+    "key": 17,
+    "symbol": "Điều 2",
+    "content": "Đối tượng áp dụng: Luật này áp dụng đối với tổ chức, cá nhân Việt Nam; tổ chức, cá nhân nước ngoài đáp ứng các điều kiện quy định tại Luật này và điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên."
+  },
+  {
+    "id": "article_19",
+    "type": "article",
+    "key": 19,
+    "symbol": "Điều 3",
+    "content": "Đối tượng quyền sở hữu trí tuệ[2]"
+  },
+  {
+    "id": "article_23",
+    "type": "article",
+    "key": 23,
+    "symbol": "Điều 4",
+    "content": "Giải thích từ ngữ[3]: Trong Luật này, các từ ngữ dưới đây được hiểu như sau:"
+  },
+  {
+    "id": "article_60",
+    "type": "article",
+    "key": 60,
+    "symbol": "Điều 5",
+    "content": "[19] (được bãi bỏ)"
+  },
+  {
+    "id": "article_61",
+    "type": "article",
+    "key": 61,
+    "symbol": "Điều 6",
+    "content": "Căn cứ phát sinh, xác lập quyền sở hữu trí tuệ"
+  },
+  {
+    "id": "article_72",
+    "type": "article",
+    "key": 72,
+    "symbol": "Điều 7",
+    "content": "Giới hạn quyền sở hữu trí tuệ[21]"
+  },
+  {
+    "id": "article_76",
+    "type": "article",
+    "key": 76,
+    "symbol": "Điều 8",
+    "content": "Chính sách của Nhà nước về sở hữu trí tuệ[23]"
+  },
+  {
+    "id": "article_82",
+    "type": "article",
+    "key": 82,
+    "symbol": "Điều 9",
+    "content": "Quyền và trách nhiệm của tổ chức, cá nhân trong việc bảo vệ quyền sở hữu trí tuệ: Tổ chức, cá nhân có quyền áp dụng các biện pháp mà pháp luật cho phép để tự bảo vệ quyền sở hữu trí tuệ của mình và có trách nhiệm tôn trọng quyền sở hữu trí tuệ của tổ chức, cá nhân khác theo quy định của Luật này và các quy định khác của pháp luật có liên quan."
+  },
+  {
+    "id": "article_84",
+    "type": "article",
+    "key": 84,
+    "symbol": "Điều 10",
+    "content": "Nội dung quản lý nhà nước về sở hữu trí tuệ"
+  },
+  {
+    "id": "article_94",
+    "type": "article",
+    "key": 94,
+    "symbol": "Điều 11",
+    "content": "Trách nhiệm quản lý nhà nước về sở hữu trí tuệ"
+  },
+  {
+    "id": "article_102",
+    "type": "article",
+    "key": 102,
+    "symbol": "Điều 12",
+    "content": "Phí, lệ phí về sở hữu trí tuệ: Tổ chức, cá nhân phải nộp phí, lệ phí khi tiến hành các thủ tục liên quan đến quyền sở hữu trí tuệ theo quy định của Luật này và các quy định khác của pháp luật có liên quan."
+  },
+  {
+    "id": "article_110",
+    "type": "article",
+    "key": 110,
+    "symbol": "Điều 12a",
+    "content": "Tác giả, đồng tác giả[30]"
+  },
+  {
+    "id": "article_114",
+    "type": "article",
+    "key": 114,
+    "symbol": "Điều 13",
+    "content": "Tác giả, chủ sở hữu quyền tác giả có tác phẩm được bảo hộ quyền tác giả"
+  },
+  {
+    "id": "article_117",
+    "type": "article",
+    "key": 117,
+    "symbol": "Điều 14",
+    "content": "Các loại hình tác phẩm được bảo hộ quyền tác giả[31]"
+  },
+  {
+    "id": "article_134",
+    "type": "article",
+    "key": 134,
+    "symbol": "Điều 15",
+    "content": "Các đối tượng không thuộc phạm vi bảo hộ quyền tác giả"
+  },
+  {
+    "id": "article_140",
+    "type": "article",
+    "key": 140,
+    "symbol": "Điều 16",
+    "content": "Tổ chức, cá nhân được bảo hộ quyền liên quan"
+  },
+  {
+    "id": "article_145",
+    "type": "article",
+    "key": 145,
+    "symbol": "Điều 17",
+    "content": "Các đối tượng quyền liên quan được bảo hộ"
+  },
+  {
+    "id": "article_165",
+    "type": "article",
+    "key": 165,
+    "symbol": "Điều 18",
+    "content": "Quyền tác giả: Quyền tác giả đối với tác phẩm quy định tại Luật này bao gồm quyền nhân thân và quyền tài sản."
+  },
+  {
+    "id": "article_167",
+    "type": "article",
+    "key": 167,
+    "symbol": "Điều 19",
+    "content": "Quyền nhân thân[35]: Quyền nhân thân bao gồm:"
+  },
+  {
+    "id": "article_174",
+    "type": "article",
+    "key": 174,
+    "symbol": "Điều 20",
+    "content": "Quyền tài sản[36]"
+  },
+  {
+    "id": "article_187",
+    "type": "article",
+    "key": 187,
+    "symbol": "Điều 21",
+    "content": "Quyền tác giả đối với tác phẩm điện ảnh, tác phẩm sân khấu[37]"
+  },
+  {
+    "id": "article_200",
+    "type": "article",
+    "key": 200,
+    "symbol": "Điều 22",
+    "content": "Quyền tác giả đối với chương trình máy tính, sưu tập dữ liệu"
+  },
+  {
+    "id": "article_205",
+    "type": "article",
+    "key": 205,
+    "symbol": "Điều 23",
+    "content": "Quyền tác giả đối với tác phẩm văn học, nghệ thuật dân gian"
+  },
+  {
+    "id": "article_212",
+    "type": "article",
+    "key": 212,
+    "symbol": "Điều 24",
+    "content": "Quyền tác giả đối với tác phẩm văn học, nghệ thuật và khoa học: Việc bảo hộ quyền tác giả đối với tác phẩm văn học, nghệ thuật và khoa học quy định tại khoản 1 Điều 14 của Luật này do Chính phủ quy định cụ thể."
+  },
+  {
+    "id": "article_214",
+    "type": "article",
+    "key": 214,
+    "symbol": "Điều 25",
+    "content": "Các trường hợp ngoại lệ không xâm phạm quyền tác giả[39]"
+  },
+  {
+    "id": "article_231",
+    "type": "article",
+    "key": 231,
+    "symbol": "Điều 25a",
+    "content": "Các trường hợp ngoại lệ không xâm phạm quyền tác giả dành cho người khuyết tật[40]"
+  },
+  {
+    "id": "article_238",
+    "type": "article",
+    "key": 238,
+    "symbol": "Điều 26",
+    "content": "Giới hạn quyền tác giả[41]"
+  },
+  {
+    "id": "article_247",
+    "type": "article",
+    "key": 247,
+    "symbol": "Điều 27",
+    "content": "Thời hạn bảo hộ quyền tác giả[42]"
+  },
+  {
+    "id": "article_253",
+    "type": "article",
+    "key": 253,
+    "symbol": "Điều 28",
+    "content": "Hành vi xâm phạm quyền tác giả[43]"
+  },
+  {
+    "id": "article_265",
+    "type": "article",
+    "key": 265,
+    "symbol": "Điều 29",
+    "content": "Quyền của người biểu diễn[44]"
+  },
+  {
+    "id": "article_282",
+    "type": "article",
+    "key": 282,
+    "symbol": "Điều 30",
+    "content": "Quyền của nhà sản xuất bản ghi âm, ghi hình[45]"
+  },
+  {
+    "id": "article_292",
+    "type": "article",
+    "key": 292,
+    "symbol": "Điều 31",
+    "content": "Quyền của tổ chức phát sóng[46]"
+  },
+  {
+    "id": "article_302",
+    "type": "article",
+    "key": 302,
+    "symbol": "Điều 32",
+    "content": "Các trường hợp ngoại lệ không xâm phạm quyền liên quan[47]"
+  },
+  {
+    "id": "article_311",
+    "type": "article",
+    "key": 311,
+    "symbol": "Điều 33",
+    "content": "Giới hạn quyền liên quan[48]"
+  },
+  {
+    "id": "article_318",
+    "type": "article",
+    "key": 318,
+    "symbol": "Điều 34",
+    "content": "Thời hạn bảo hộ quyền liên quan"
+  },
+  {
+    "id": "article_323",
+    "type": "article",
+    "key": 323,
+    "symbol": "Điều 35",
+    "content": "Hành vi xâm phạm quyền liên quan[49]"
+  },
+  {
+    "id": "article_337",
+    "type": "article",
+    "key": 337,
+    "symbol": "Điều 36",
+    "content": "Chủ sở hữu quyền tác giả[50]: Chủ sở hữu quyền tác giả là tổ chức, cá nhân nắm giữ một, một số hoặc toàn bộ quyền quy định tại khoản 3 Điều 19 và khoản 1 Điều 20 của Luật này."
+  },
+  {
+    "id": "article_339",
+    "type": "article",
+    "key": 339,
+    "symbol": "Điều 37",
+    "content": "Chủ sở hữu quyền tác giả là tác giả: Tác giả sử dụng thời gian, tài chính, cơ sở vật chất - kỹ thuật của mình để sáng tạo ra tác phẩm có các quyền nhân thân quy định tại Điều 19 và các quyền tài sản quy định tại Điều 20 của Luật này."
+  },
+  {
+    "id": "article_341",
+    "type": "article",
+    "key": 341,
+    "symbol": "Điều 38",
+    "content": "Chủ sở hữu quyền tác giả là các đồng tác giả"
+  },
+  {
+    "id": "article_344",
+    "type": "article",
+    "key": 344,
+    "symbol": "Điều 39",
+    "content": "Chủ sở hữu quyền tác giả là tổ chức, cá nhân giao nhiệm vụ cho tác giả hoặc giao kết hợp đồng với tác giả"
+  },
+  {
+    "id": "article_347",
+    "type": "article",
+    "key": 347,
+    "symbol": "Điều 40",
+    "content": "Chủ sở hữu quyền tác giả là người thừa kế: Tổ chức, cá nhân được thừa kế quyền tác giả theo quy định của pháp luật về thừa kế là chủ sở hữu các quyền quy định tại Điều 20 và khoản 3 Điều 19 của Luật này."
+  },
+  {
+    "id": "article_349",
+    "type": "article",
+    "key": 349,
+    "symbol": "Điều 41",
+    "content": "Chủ sở hữu quyền tác giả là người được chuyển giao quyền[51]"
+  },
+  {
+    "id": "article_352",
+    "type": "article",
+    "key": 352,
+    "symbol": "Điều 42",
+    "content": "Chủ sở hữu quyền tác giả, chủ sở hữu quyền liên quan là Nhà nước[52]"
+  },
+  {
+    "id": "article_363",
+    "type": "article",
+    "key": 363,
+    "symbol": "Điều 43",
+    "content": "Tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng thuộc về công chúng[53]"
+  },
+  {
+    "id": "article_367",
+    "type": "article",
+    "key": 367,
+    "symbol": "Điều 44",
+    "content": "Chủ sở hữu quyền liên quan[54]"
+  },
+  {
+    "id": "article_376",
+    "type": "article",
+    "key": 376,
+    "symbol": "Điều 44a",
+    "content": "Nguyên tắc xác định và phân chia tiền bản quyền[55]"
+  },
+  {
+    "id": "article_384",
+    "type": "article",
+    "key": 384,
+    "symbol": "Điều 45",
+    "content": "Quy định chung về chuyển nhượng quyền tác giả, quyền liên quan"
+  },
+  {
+    "id": "article_388",
+    "type": "article",
+    "key": 388,
+    "symbol": "Điều 46",
+    "content": "Hợp đồng chuyển nhượng quyền tác giả, quyền liên quan"
+  },
+  {
+    "id": "article_398",
+    "type": "article",
+    "key": 398,
+    "symbol": "Điều 47",
+    "content": "Quy định chung về chuyển quyền sử dụng quyền tác giả, quyền liên quan"
+  },
+  {
+    "id": "article_403",
+    "type": "article",
+    "key": 403,
+    "symbol": "Điều 48",
+    "content": "Hợp đồng sử dụng quyền tác giả, quyền liên quan"
+  },
+  {
+    "id": "article_414",
+    "type": "article",
+    "key": 414,
+    "symbol": "Điều 49",
+    "content": "Đăng ký quyền tác giả, đăng ký quyền liên quan[58]"
+  },
+  {
+    "id": "article_420",
+    "type": "article",
+    "key": 420,
+    "symbol": "Điều 50",
+    "content": "Hồ sơ đăng ký quyền tác giả, đăng ký quyền liên quan[59]"
+  },
+  {
+    "id": "article_432",
+    "type": "article",
+    "key": 432,
+    "symbol": "Điều 51",
+    "content": "Thẩm quyền cấp Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan"
+  },
+  {
+    "id": "article_437",
+    "type": "article",
+    "key": 437,
+    "symbol": "Điều 52",
+    "content": "Thời hạn cấp Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan[62]: Trong thời hạn mười lăm ngày làm việc, kể từ ngày nhận hồ sơ hợp lệ, cơ quan quản lý nhà nước về quyền tác giả, quyền liên quan có trách nhiệm cấp Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan cho người nộp hồ sơ. Trong trường hợp từ chối cấp Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan thì cơ quan quản lý nhà nước về quyền tác giả, quyền liên quan phải thông báo bằng văn bản và nêu rõ lý do cho người nộp hồ sơ."
+  },
+  {
+    "id": "article_439",
+    "type": "article",
+    "key": 439,
+    "symbol": "Điều 53",
+    "content": "Hiệu lực Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan"
+  },
+  {
+    "id": "article_442",
+    "type": "article",
+    "key": 442,
+    "symbol": "Điều 54",
+    "content": "Đăng bạ và công bố đăng ký quyền tác giả, quyền liên quan"
+  },
+  {
+    "id": "article_445",
+    "type": "article",
+    "key": 445,
+    "symbol": "Điều 55",
+    "content": "Cấp lại, cấp đổi, hủy bỏ hiệu lực Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan[63]"
+  },
+  {
+    "id": "article_457",
+    "type": "article",
+    "key": 457,
+    "symbol": "Điều 56",
+    "content": "Tổ chức đại diện tập thể quyền tác giả, quyền liên quan[65]"
+  },
+  {
+    "id": "article_478",
+    "type": "article",
+    "key": 478,
+    "symbol": "Điều 57",
+    "content": "Tổ chức tư vấn, dịch vụ quyền tác giả, quyền liên quan"
+  },
+  {
+    "id": "article_490",
+    "type": "article",
+    "key": 490,
+    "symbol": "Điều 58",
+    "content": "Điều kiện chung đối với sáng chế được bảo hộ"
+  },
+  {
+    "id": "article_498",
+    "type": "article",
+    "key": 498,
+    "symbol": "Điều 59",
+    "content": "Đối tượng không được bảo hộ với danh nghĩa sáng chế: Các đối tượng sau đây không được bảo hộ với danh nghĩa sáng chế:"
+  },
+  {
+    "id": "article_507",
+    "type": "article",
+    "key": 507,
+    "symbol": "Điều 60",
+    "content": "Tính mới của sáng chế"
+  },
+  {
+    "id": "article_514",
+    "type": "article",
+    "key": 514,
+    "symbol": "Điều 61",
+    "content": "Trình độ sáng tạo của sáng chế[70]"
+  },
+  {
+    "id": "article_517",
+    "type": "article",
+    "key": 517,
+    "symbol": "Điều 62",
+    "content": "Khả năng áp dụng công nghiệp của sáng chế: Sáng chế được coi là có khả năng áp dụng công nghiệp nếu có thể thực hiện được việc chế tạo, sản xuất hàng loạt sản phẩm hoặc áp dụng lặp đi lặp lại quy trình là nội dung của sáng chế và thu được kết quả ổn định."
+  },
+  {
+    "id": "article_521",
+    "type": "article",
+    "key": 521,
+    "symbol": "Điều 63",
+    "content": "Điều kiện chung đối với kiểu dáng công nghiệp được bảo hộ: Kiểu dáng công nghiệp được bảo hộ nếu đáp ứng các điều kiện sau đây:"
+  },
+  {
+    "id": "article_526",
+    "type": "article",
+    "key": 526,
+    "symbol": "Điều 64",
+    "content": "Đối tượng không được bảo hộ với danh nghĩa kiểu dáng công nghiệp: Các đối tượng sau đây không được bảo hộ với danh nghĩa kiểu dáng công nghiệp:"
+  },
+  {
+    "id": "article_531",
+    "type": "article",
+    "key": 531,
+    "symbol": "Điều 65",
+    "content": "Tính mới của kiểu dáng công nghiệp"
+  },
+  {
+    "id": "article_539",
+    "type": "article",
+    "key": 539,
+    "symbol": "Điều 66",
+    "content": "Tính sáng tạo của kiểu dáng công nghiệp: Kiểu dáng công nghiệp được coi là có tính sáng tạo nếu căn cứ vào các kiểu dáng công nghiệp đã được bộc lộ công khai dưới hình thức sử dụng, mô tả bằng văn bản hoặc bất kỳ hình thức nào khác ở trong nước hoặc ở nước ngoài trước ngày nộp đơn hoặc trước ngày ưu tiên của đơn đăng ký kiểu dáng công nghiệp trong trường hợp đơn được hưởng quyền ưu tiên, kiểu dáng công nghiệp đó không thể được tạo ra một cách dễ dàng đối với người có hiểu biết trung bình về lĩnh vực tương ứng."
+  },
+  {
+    "id": "article_541",
+    "type": "article",
+    "key": 541,
+    "symbol": "Điều 67",
+    "content": "Khả năng áp dụng công nghiệp của kiểu dáng công nghiệp: Kiểu dáng công nghiệp được coi là có khả năng áp dụng công nghiệp nếu có thể dùng làm mẫu để chế tạo hàng loạt sản phẩm có hình dáng bên ngoài là kiểu dáng công nghiệp đó bằng phương pháp công nghiệp hoặc thủ công nghiệp."
+  },
+  {
+    "id": "article_545",
+    "type": "article",
+    "key": 545,
+    "symbol": "Điều 68",
+    "content": "Điều kiện chung đối với thiết kế bố trí được bảo hộ: Thiết kế bố trí được bảo hộ nếu đáp ứng các điều kiện sau đây:"
+  },
+  {
+    "id": "article_549",
+    "type": "article",
+    "key": 549,
+    "symbol": "Điều 69",
+    "content": "Đối tượng không được bảo hộ với danh nghĩa thiết kế bố trí: Các đối tượng sau đây không được bảo hộ với danh nghĩa thiết kế bố trí:"
+  },
+  {
+    "id": "article_553",
+    "type": "article",
+    "key": 553,
+    "symbol": "Điều 70",
+    "content": "Tính nguyên gốc của thiết kế bố trí"
+  },
+  {
+    "id": "article_558",
+    "type": "article",
+    "key": 558,
+    "symbol": "Điều 71",
+    "content": "Tính mới thương mại của thiết kế bố trí"
+  },
+  {
+    "id": "article_564",
+    "type": "article",
+    "key": 564,
+    "symbol": "Điều 72",
+    "content": "Điều kiện chung đối với nhãn hiệu được bảo hộ: Nhãn hiệu được bảo hộ nếu đáp ứng các điều kiện sau đây:"
+  },
+  {
+    "id": "article_568",
+    "type": "article",
+    "key": 568,
+    "symbol": "Điều 73",
+    "content": "Dấu hiệu không được bảo hộ với danh nghĩa nhãn hiệu: Các dấu hiệu sau đây không được bảo hộ với danh nghĩa nhãn hiệu:"
+  },
+  {
+    "id": "article_577",
+    "type": "article",
+    "key": 577,
+    "symbol": "Điều 74",
+    "content": "Khả năng phân biệt của nhãn hiệu"
+  },
+  {
+    "id": "article_595",
+    "type": "article",
+    "key": 595,
+    "symbol": "Điều 75",
+    "content": "Tiêu chí đánh giá nhãn hiệu nổi tiếng: Việc xem xét, đánh giá một nhãn hiệu là nổi tiếng được lựa chọn từ một số hoặc tất cả các tiêu chí sau đây:[89]"
+  },
+  {
+    "id": "article_607",
+    "type": "article",
+    "key": 607,
+    "symbol": "Điều 76",
+    "content": "Điều kiện chung đối với tên thương mại được bảo hộ: Tên thương mại được bảo hộ nếu có khả năng phân biệt chủ thể kinh doanh mang tên thương mại đó với chủ thể kinh doanh khác trong cùng lĩnh vực và khu vực kinh doanh."
+  },
+  {
+    "id": "article_609",
+    "type": "article",
+    "key": 609,
+    "symbol": "Điều 77",
+    "content": "Đối tượng không được bảo hộ với danh nghĩa tên thương mại: Tên của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp hoặc chủ thể khác không liên quan đến hoạt động kinh doanh thì không được bảo hộ với danh nghĩa tên thương mại."
+  },
+  {
+    "id": "article_611",
+    "type": "article",
+    "key": 611,
+    "symbol": "Điều 78",
+    "content": "Khả năng phân biệt của tên thương mại: Tên thương mại được coi là có khả năng phân biệt nếu đáp ứng các điều kiện sau đây:"
+  },
+  {
+    "id": "article_618",
+    "type": "article",
+    "key": 618,
+    "symbol": "Điều 79",
+    "content": "Điều kiện chung đối với chỉ dẫn địa lý được bảo hộ[90]"
+  },
+  {
+    "id": "article_623",
+    "type": "article",
+    "key": 623,
+    "symbol": "Điều 80",
+    "content": "Đối tượng không được bảo hộ với danh nghĩa chỉ dẫn địa lý: Các đối tượng sau đây không được bảo hộ với danh nghĩa chỉ dẫn địa lý:"
+  },
+  {
+    "id": "article_629",
+    "type": "article",
+    "key": 629,
+    "symbol": "Điều 81",
+    "content": "Danh tiếng, chất lượng, đặc tính của sản phẩm mang chỉ dẫn địa lý"
+  },
+  {
+    "id": "article_632",
+    "type": "article",
+    "key": 632,
+    "symbol": "Điều 82",
+    "content": "Điều kiện địa lý liên quan đến chỉ dẫn địa lý"
+  },
+  {
+    "id": "article_636",
+    "type": "article",
+    "key": 636,
+    "symbol": "Điều 83",
+    "content": "Khu vực địa lý mang chỉ dẫn địa lý: Khu vực địa lý mang chỉ dẫn địa lý có ranh giới được xác định một cách chính xác bằng từ ngữ và bản đồ."
+  },
+  {
+    "id": "article_640",
+    "type": "article",
+    "key": 640,
+    "symbol": "Điều 84",
+    "content": "Điều kiện chung đối với bí mật kinh doanh được bảo hộ: Bí mật kinh doanh được bảo hộ nếu đáp ứng các điều kiện sau đây:"
+  },
+  {
+    "id": "article_645",
+    "type": "article",
+    "key": 645,
+    "symbol": "Điều 85",
+    "content": "Đối tượng không được bảo hộ với danh nghĩa bí mật kinh doanh: Các thông tin bí mật sau đây không được bảo hộ với danh nghĩa bí mật kinh doanh:"
+  },
+  {
+    "id": "article_658",
+    "type": "article",
+    "key": 658,
+    "symbol": "Điều 86",
+    "content": "Quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí[93]"
+  },
+  {
+    "id": "article_664",
+    "type": "article",
+    "key": 664,
+    "symbol": "Điều 86a",
+    "content": "Quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước[94]"
+  },
+  {
+    "id": "article_672",
+    "type": "article",
+    "key": 672,
+    "symbol": "Điều 87",
+    "content": "Quyền đăng ký nhãn hiệu[95]"
+  },
+  {
+    "id": "article_682",
+    "type": "article",
+    "key": 682,
+    "symbol": "Điều 88",
+    "content": "Quyền đăng ký chỉ dẫn địa lý[96]"
+  },
+  {
+    "id": "article_685",
+    "type": "article",
+    "key": 685,
+    "symbol": "Điều 89",
+    "content": "Cách thức nộp đơn đăng ký xác lập quyền sở hữu công nghiệp"
+  },
+  {
+    "id": "article_689",
+    "type": "article",
+    "key": 689,
+    "symbol": "Điều 89a",
+    "content": "Kiểm soát an ninh đối với sáng chế trước khi nộp đơn đăng ký ở nước ngoài[98]"
+  },
+  {
+    "id": "article_692",
+    "type": "article",
+    "key": 692,
+    "symbol": "Điều 90",
+    "content": "Nguyên tắc nộp đơn đầu tiên[99]"
+  },
+  {
+    "id": "article_696",
+    "type": "article",
+    "key": 696,
+    "symbol": "Điều 91",
+    "content": "Nguyên tắc ưu tiên"
+  },
+  {
+    "id": "article_704",
+    "type": "article",
+    "key": 704,
+    "symbol": "Điều 92",
+    "content": "Văn bằng bảo hộ"
+  },
+  {
+    "id": "article_708",
+    "type": "article",
+    "key": 708,
+    "symbol": "Điều 93",
+    "content": "Hiệu lực của văn bằng bảo hộ"
+  },
+  {
+    "id": "article_721",
+    "type": "article",
+    "key": 721,
+    "symbol": "Điều 94",
+    "content": "Duy trì, gia hạn hiệu lực văn bằng bảo hộ"
+  },
+  {
+    "id": "article_725",
+    "type": "article",
+    "key": 725,
+    "symbol": "Điều 95",
+    "content": "Chấm dứt hiệu lực văn bằng bảo hộ[106]"
+  },
+  {
+    "id": "article_747",
+    "type": "article",
+    "key": 747,
+    "symbol": "Điều 96",
+    "content": "Hủy bỏ hiệu lực văn bằng bảo hộ[107]"
+  },
+  {
+    "id": "article_765",
+    "type": "article",
+    "key": 765,
+    "symbol": "Điều 97",
+    "content": "Sửa đổi văn bằng bảo hộ"
+  },
+  {
+    "id": "article_771",
+    "type": "article",
+    "key": 771,
+    "symbol": "Điều 98",
+    "content": "Sổ đăng ký quốc gia về sở hữu công nghiệp"
+  },
+  {
+    "id": "article_775",
+    "type": "article",
+    "key": 775,
+    "symbol": "Điều 99",
+    "content": "Công bố các quyết định liên quan đến văn bằng bảo hộ: Quyết định cấp, chấm dứt, hủy bỏ, sửa đổi văn bằng bảo hộ quyền sở hữu công nghiệp được cơ quan quản lý nhà nước về quyền sở hữu công nghiệp công bố trên Công báo sở hữu công nghiệp trong thời hạn sáu mươi ngày, kể từ ngày ra quyết định."
+  },
+  {
+    "id": "article_779",
+    "type": "article",
+    "key": 779,
+    "symbol": "Điều 100",
+    "content": "Yêu cầu chung đối với đơn đăng ký sở hữu công nghiệp"
+  },
+  {
+    "id": "article_796",
+    "type": "article",
+    "key": 796,
+    "symbol": "Điều 101",
+    "content": "Yêu cầu về tính thống nhất của đơn đăng ký sở hữu công nghiệp"
+  },
+  {
+    "id": "article_803",
+    "type": "article",
+    "key": 803,
+    "symbol": "Điều 102",
+    "content": "Yêu cầu đối với đơn đăng ký sáng chế"
+  },
+  {
+    "id": "article_811",
+    "type": "article",
+    "key": 811,
+    "symbol": "Điều 103",
+    "content": "Yêu cầu đối với đơn đăng ký kiểu dáng công nghiệp[111]"
+  },
+  {
+    "id": "article_815",
+    "type": "article",
+    "key": 815,
+    "symbol": "Điều 104",
+    "content": "Yêu cầu đối với đơn đăng ký thiết kế bố trí: Tài liệu, mẫu vật, thông tin xác định thiết kế bố trí cần bảo hộ trong đơn đăng ký thiết kế bố trí bao gồm:"
+  },
+  {
+    "id": "article_820",
+    "type": "article",
+    "key": 820,
+    "symbol": "Điều 105",
+    "content": "Yêu cầu đối với đơn đăng ký nhãn hiệu"
+  },
+  {
+    "id": "article_838",
+    "type": "article",
+    "key": 838,
+    "symbol": "Điều 106",
+    "content": "Yêu cầu đối với đơn đăng ký chỉ dẫn địa lý"
+  },
+  {
+    "id": "article_853",
+    "type": "article",
+    "key": 853,
+    "symbol": "Điều 107",
+    "content": "Uỷ quyền đại diện trong các thủ tục liên quan đến quyền sở hữu công nghiệp"
+  },
+  {
+    "id": "article_865",
+    "type": "article",
+    "key": 865,
+    "symbol": "Điều 108",
+    "content": "Tiếp nhận đơn đăng ký sở hữu công nghiệp, ngày nộp đơn"
+  },
+  {
+    "id": "article_872",
+    "type": "article",
+    "key": 872,
+    "symbol": "Điều 109",
+    "content": "Thẩm định hình thức đơn đăng ký sở hữu công nghiệp"
+  },
+  {
+    "id": "article_888",
+    "type": "article",
+    "key": 888,
+    "symbol": "Điều 110",
+    "content": "Công khai đơn đăng ký nhãn hiệu, công bố đơn đăng ký sở hữu công nghiệp[118]"
+  },
+  {
+    "id": "article_895",
+    "type": "article",
+    "key": 895,
+    "symbol": "Điều 111",
+    "content": "Bảo mật đơn đăng ký sáng chế, đơn đăng ký kiểu dáng công nghiệp trước khi công bố"
+  },
+  {
+    "id": "article_898",
+    "type": "article",
+    "key": 898,
+    "symbol": "Điều 112",
+    "content": "Ý kiến của người thứ ba về việc cấp văn bằng bảo hộ[121]: Kể từ ngày đơn đăng ký sở hữu công nghiệp được công bố trên Công báo sở hữu công nghiệp đến trước ngày ra quyết định cấp văn bằng bảo hộ, bất kỳ người thứ ba nào cũng có quyền có ý kiến với cơ quan quản lý nhà nước về quyền sở hữu công nghiệp về việc cấp hoặc không cấp văn bằng bảo hộ đối với đơn đó. Ý kiến phải được lập thành văn bản kèm theo tài liệu hoặc trích dẫn nguồn thông tin để chứng minh. — Văn bản nêu ý kiến của người thứ ba được coi là một nguồn thông tin tham khảo cho quá trình xử lý đơn đăng ký sở hữu công nghiệp."
+  },
+  {
+    "id": "article_901",
+    "type": "article",
+    "key": 901,
+    "symbol": "Điều 112a",
+    "content": "Phản đối đơn đăng ký sở hữu công nghiệp[122]"
+  },
+  {
+    "id": "article_909",
+    "type": "article",
+    "key": 909,
+    "symbol": "Điều 113",
+    "content": "Yêu cầu thẩm định nội dung đơn đăng ký sáng chế"
+  },
+  {
+    "id": "article_913",
+    "type": "article",
+    "key": 913,
+    "symbol": "Điều 114",
+    "content": "Thẩm định nội dung đơn đăng ký sở hữu công nghiệp"
+  },
+  {
+    "id": "article_920",
+    "type": "article",
+    "key": 920,
+    "symbol": "Điều 115",
+    "content": "Sửa đổi, bổ sung, tách, chuyển đổi đơn đăng ký sở hữu công nghiệp"
+  },
+  {
+    "id": "article_930",
+    "type": "article",
+    "key": 930,
+    "symbol": "Điều 116",
+    "content": "Rút đơn đăng ký sở hữu công nghiệp"
+  },
+  {
+    "id": "article_934",
+    "type": "article",
+    "key": 934,
+    "symbol": "Điều 117",
+    "content": "Từ chối cấp văn bằng bảo hộ"
+  },
+  {
+    "id": "article_953",
+    "type": "article",
+    "key": 953,
+    "symbol": "Điều 118",
+    "content": "Cấp văn bằng bảo hộ, đăng bạ[130]"
+  },
+  {
+    "id": "article_958",
+    "type": "article",
+    "key": 958,
+    "symbol": "Điều 119",
+    "content": "Thời hạn xử lý đơn đăng ký sở hữu công nghiệp[131]"
+  },
+  {
+    "id": "article_967",
+    "type": "article",
+    "key": 967,
+    "symbol": "Điều 119a",
+    "content": "Khiếu nại và giải quyết khiếu nại liên quan đến các thủ tục về sở hữu công nghiệp[132]"
+  },
+  {
+    "id": "article_977",
+    "type": "article",
+    "key": 977,
+    "symbol": "Điều 120",
+    "content": "Đơn quốc tế và xử lý đơn quốc tế"
+  },
+  {
+    "id": "article_981",
+    "type": "article",
+    "key": 981,
+    "symbol": "Điều 120a",
+    "content": "Đề nghị quốc tế và xử lý đề nghị quốc tế về chỉ dẫn địa lý[134]"
+  },
+  {
+    "id": "article_989",
+    "type": "article",
+    "key": 989,
+    "symbol": "Điều 121",
+    "content": "Chủ sở hữu đối tượng sở hữu công nghiệp"
+  },
+  {
+    "id": "article_998",
+    "type": "article",
+    "key": 998,
+    "symbol": "Điều 122",
+    "content": "Tác giả và quyền của tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí"
+  },
+  {
+    "id": "article_1004",
+    "type": "article",
+    "key": 1004,
+    "symbol": "Điều 123",
+    "content": "Quyền của chủ sở hữu đối tượng sở hữu công nghiệp"
+  },
+  {
+    "id": "article_1010",
+    "type": "article",
+    "key": 1010,
+    "symbol": "Điều 124",
+    "content": "Sử dụng đối tượng sở hữu công nghiệp"
+  },
+  {
+    "id": "article_1037",
+    "type": "article",
+    "key": 1037,
+    "symbol": "Điều 125",
+    "content": "Quyền ngăn cấm người khác sử dụng đối tượng sở hữu công nghiệp"
+  },
+  {
+    "id": "article_1054",
+    "type": "article",
+    "key": 1054,
+    "symbol": "Điều 126",
+    "content": "Hành vi xâm phạm quyền đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí: Các hành vi sau đây bị coi là xâm phạm quyền của chủ sở hữu sáng chế, kiểu dáng công nghiệp, thiết kế bố trí:"
+  },
+  {
+    "id": "article_1058",
+    "type": "article",
+    "key": 1058,
+    "symbol": "Điều 127",
+    "content": "Hành vi xâm phạm quyền đối với bí mật kinh doanh"
+  },
+  {
+    "id": "article_1067",
+    "type": "article",
+    "key": 1067,
+    "symbol": "Điều 128",
+    "content": "Nghĩa vụ bảo hộ dữ liệu thử nghiệm[140]"
+  },
+  {
+    "id": "article_1072",
+    "type": "article",
+    "key": 1072,
+    "symbol": "Điều 129",
+    "content": "Hành vi xâm phạm quyền đối với nhãn hiệu, tên thương mại và chỉ dẫn địa lý"
+  },
+  {
+    "id": "article_1084",
+    "type": "article",
+    "key": 1084,
+    "symbol": "Điều 130",
+    "content": "Hành vi cạnh tranh không lành mạnh"
+  },
+  {
+    "id": "article_1092",
+    "type": "article",
+    "key": 1092,
+    "symbol": "Điều 131",
+    "content": "Quyền tạm thời đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí"
+  },
+  {
+    "id": "article_1096",
+    "type": "article",
+    "key": 1096,
+    "symbol": "Điều 131a",
+    "content": "Đền bù cho chủ sở hữu sáng chế vì sự chậm trễ trong việc cấp phép lưu hành dược phẩm[142]"
+  },
+  {
+    "id": "article_1105",
+    "type": "article",
+    "key": 1105,
+    "symbol": "Điều 132",
+    "content": "Các yếu tố hạn chế quyền sở hữu công nghiệp: Theo quy định của Luật này, quyền sở hữu công nghiệp có thể bị hạn chế bởi các yếu tố sau đây:"
+  },
+  {
+    "id": "article_1112",
+    "type": "article",
+    "key": 1112,
+    "symbol": "Điều 133",
+    "content": "Quyền sử dụng sáng chế nhân danh Nhà nước"
+  },
+  {
+    "id": "article_1115",
+    "type": "article",
+    "key": 1115,
+    "symbol": "Điều 133a",
+    "content": "Quyền của Nhà nước đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước[143]"
+  },
+  {
+    "id": "article_1128",
+    "type": "article",
+    "key": 1128,
+    "symbol": "Điều 134",
+    "content": "Quyền sử dụng trước đối với sáng chế, kiểu dáng công nghiệp[144]"
+  },
+  {
+    "id": "article_1131",
+    "type": "article",
+    "key": 1131,
+    "symbol": "Điều 135",
+    "content": "Nghĩa vụ trả thù lao cho tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí[145]"
+  },
+  {
+    "id": "article_1140",
+    "type": "article",
+    "key": 1140,
+    "symbol": "Điều 136",
+    "content": "Nghĩa vụ sử dụng sáng chế, nhãn hiệu"
+  },
+  {
+    "id": "article_1143",
+    "type": "article",
+    "key": 1143,
+    "symbol": "Điều 136a",
+    "content": "Nghĩa vụ của tổ chức chủ trì đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước[147]"
+  },
+  {
+    "id": "article_1154",
+    "type": "article",
+    "key": 1154,
+    "symbol": "Điều 137",
+    "content": "Nghĩa vụ cho phép sử dụng sáng chế cơ bản nhằm sử dụng sáng chế phụ thuộc"
+  },
+  {
+    "id": "article_1162",
+    "type": "article",
+    "key": 1162,
+    "symbol": "Điều 138",
+    "content": "Quy định chung về chuyển nhượng quyền sở hữu công nghiệp"
+  },
+  {
+    "id": "article_1165",
+    "type": "article",
+    "key": 1165,
+    "symbol": "Điều 139",
+    "content": "Các điều kiện hạn chế việc chuyển nhượng quyền sở hữu công nghiệp"
+  },
+  {
+    "id": "article_1172",
+    "type": "article",
+    "key": 1172,
+    "symbol": "Điều 140",
+    "content": "Nội dung của hợp đồng chuyển nhượng quyền sở hữu công nghiệp: Hợp đồng chuyển nhượng quyền sở hữu công nghiệp phải có các nội dung chủ yếu sau đây:"
+  },
+  {
+    "id": "article_1180",
+    "type": "article",
+    "key": 1180,
+    "symbol": "Điều 141",
+    "content": "Quy định chung về chuyển quyền sử dụng đối tượng sở hữu công nghiệp"
+  },
+  {
+    "id": "article_1183",
+    "type": "article",
+    "key": 1183,
+    "symbol": "Điều 142",
+    "content": "Hạn chế việc chuyển quyền sử dụng đối tượng sở hữu công nghiệp"
+  },
+  {
+    "id": "article_1189",
+    "type": "article",
+    "key": 1189,
+    "symbol": "Điều 143",
+    "content": "Các dạng hợp đồng sử dụng đối tượng sở hữu công nghiệp: Hợp đồng sử dụng đối tượng sở hữu công nghiệp gồm các dạng sau đây:"
+  },
+  {
+    "id": "article_1194",
+    "type": "article",
+    "key": 1194,
+    "symbol": "Điều 144",
+    "content": "Nội dung hợp đồng sử dụng đối tượng sở hữu công nghiệp"
+  },
+  {
+    "id": "article_1211",
+    "type": "article",
+    "key": 1211,
+    "symbol": "Điều 145",
+    "content": "Căn cứ bắt buộc chuyển giao quyền sử dụng đối với sáng chế"
+  },
+  {
+    "id": "article_1219",
+    "type": "article",
+    "key": 1219,
+    "symbol": "Điều 146",
+    "content": "Điều kiện hạn chế quyền sử dụng sáng chế được chuyển giao theo quyết định bắt buộc"
+  },
+  {
+    "id": "article_1229",
+    "type": "article",
+    "key": 1229,
+    "symbol": "Điều 147",
+    "content": "Thẩm quyền và thủ tục chuyển giao quyền sử dụng sáng chế theo quyết định bắt buộc"
+  },
+  {
+    "id": "article_1239",
+    "type": "article",
+    "key": 1239,
+    "symbol": "Điều 148",
+    "content": "Hiệu lực của hợp đồng chuyển giao quyền sở hữu công nghiệp[154]"
+  },
+  {
+    "id": "article_1244",
+    "type": "article",
+    "key": 1244,
+    "symbol": "Điều 149",
+    "content": "Hồ sơ đăng ký hợp đồng chuyển giao quyền sở hữu công nghiệp: Hồ sơ đăng ký hợp đồng sử dụng đối tượng sở hữu công nghiệp, hợp đồng chuyển nhượng quyền sở hữu công nghiệp bao gồm:"
+  },
+  {
+    "id": "article_1252",
+    "type": "article",
+    "key": 1252,
+    "symbol": "Điều 150",
+    "content": "Xử lý hồ sơ đăng ký hợp đồng chuyển giao quyền sở hữu công nghiệp: Trình tự, thủ tục tiếp nhận và xử lý hồ sơ đăng ký hợp đồng sử dụng đối tượng sở hữu công nghiệp, hợp đồng chuyển nhượng quyền sở hữu công nghiệp do Chính phủ quy định."
+  },
+  {
+    "id": "article_1256",
+    "type": "article",
+    "key": 1256,
+    "symbol": "Điều 151",
+    "content": "Dịch vụ đại diện sở hữu công nghiệp"
+  },
+  {
+    "id": "article_1262",
+    "type": "article",
+    "key": 1262,
+    "symbol": "Điều 152",
+    "content": "Phạm vi quyền của đại diện sở hữu công nghiệp"
+  },
+  {
+    "id": "article_1269",
+    "type": "article",
+    "key": 1269,
+    "symbol": "Điều 153",
+    "content": "Trách nhiệm của đại diện sở hữu công nghiệp"
+  },
+  {
+    "id": "article_1277",
+    "type": "article",
+    "key": 1277,
+    "symbol": "Điều 154",
+    "content": "Điều kiện kinh doanh dịch vụ đại diện sở hữu công nghiệp[159]"
+  },
+  {
+    "id": "article_1280",
+    "type": "article",
+    "key": 1280,
+    "symbol": "Điều 155",
+    "content": "Điều kiện hành nghề dịch vụ đại diện sở hữu công nghiệp"
+  },
+  {
+    "id": "article_1293",
+    "type": "article",
+    "key": 1293,
+    "symbol": "Điều 156",
+    "content": "Ghi nhận, xoá tên tổ chức dịch vụ đại diện sở hữu công nghiệp, thu hồi chứng chỉ hành nghề dịch vụ đại diện sở hữu công nghiệp"
+  },
+  {
+    "id": "article_1302",
+    "type": "article",
+    "key": 1302,
+    "symbol": "Điều 157",
+    "content": "Tổ chức, cá nhân được bảo hộ quyền đối với giống cây trồng[163]"
+  },
+  {
+    "id": "article_1305",
+    "type": "article",
+    "key": 1305,
+    "symbol": "Điều 158",
+    "content": "Điều kiện chung đối với giống cây trồng được bảo hộ[165]: Giống cây trồng được bảo hộ là giống cây trồng được chọn tạo hoặc phát hiện và phát triển, có tính mới, tính khác biệt, tính đồng nhất, tính ổn định và có tên phù hợp."
+  },
+  {
+    "id": "article_1307",
+    "type": "article",
+    "key": 1307,
+    "symbol": "Điều 159",
+    "content": "Tính mới của giống cây trồng: Giống cây trồng được coi là có tính mới nếu vật liệu nhân giống hoặc sản phẩm thu hoạch của giống cây trồng đó chưa được người có quyền đăng ký quy định tại Điều 164 của Luật này hoặc người được phép của người đó bán hoặc phân phối bằng cách khác nhằm mục đích khai thác giống cây trồng trên lãnh thổ Việt Nam trước ngày nộp đơn đăng ký một năm hoặc ngoài lãnh thổ Việt Nam trước ngày nộp đơn đăng ký sáu năm đối với giống cây trồng thuộc loài thân gỗ và cây leo thân gỗ[166], bốn năm đối với giống cây trồng khác."
+  },
+  {
+    "id": "article_1309",
+    "type": "article",
+    "key": 1309,
+    "symbol": "Điều 160",
+    "content": "Tính khác biệt của giống cây trồng[167]"
+  },
+  {
+    "id": "article_1315",
+    "type": "article",
+    "key": 1315,
+    "symbol": "Điều 161",
+    "content": "Tính đồng nhất của giống cây trồng: Giống cây trồng được coi là có tính đồng nhất nếu có sự biểu hiện như nhau về các tính trạng liên quan, trừ những sai lệch trong phạm vi cho phép đối với một số tính trạng cụ thể trong quá trình nhân giống."
+  },
+  {
+    "id": "article_1317",
+    "type": "article",
+    "key": 1317,
+    "symbol": "Điều 162",
+    "content": "Tính ổn định của giống cây trồng: Giống cây trồng được coi là có tính ổn định nếu các tính trạng liên quan của giống cây trồng đó vẫn giữ được các biểu hiện như mô tả ban đầu, không bị thay đổi sau mỗi vụ nhân giống hoặc sau mỗi chu kỳ nhân giống trong trường hợp nhân giống theo chu kỳ."
+  },
+  {
+    "id": "article_1319",
+    "type": "article",
+    "key": 1319,
+    "symbol": "Điều 163",
+    "content": "Tên của giống cây trồng[168]"
+  },
+  {
+    "id": "article_1336",
+    "type": "article",
+    "key": 1336,
+    "symbol": "Điều 164",
+    "content": "Đăng ký quyền đối với giống cây trồng[173]"
+  },
+  {
+    "id": "article_1344",
+    "type": "article",
+    "key": 1344,
+    "symbol": "Điều 165",
+    "content": "Đại diện quyền đối với giống cây trồng[174]"
+  },
+  {
+    "id": "article_1368",
+    "type": "article",
+    "key": 1368,
+    "symbol": "Điều 166",
+    "content": "Nguyên tắc nộp đơn đầu tiên đối với giống cây trồng"
+  },
+  {
+    "id": "article_1371",
+    "type": "article",
+    "key": 1371,
+    "symbol": "Điều 167",
+    "content": "Nguyên tắc ưu tiên đối với đơn đăng ký bảo hộ"
+  },
+  {
+    "id": "article_1376",
+    "type": "article",
+    "key": 1376,
+    "symbol": "Điều 168",
+    "content": "Bằng bảo hộ giống cây trồng và Sổ đăng ký quốc gia về giống cây trồng được bảo hộ"
+  },
+  {
+    "id": "article_1379",
+    "type": "article",
+    "key": 1379,
+    "symbol": "Điều 169",
+    "content": "Hiệu lực của Bằng bảo hộ giống cây trồng"
+  },
+  {
+    "id": "article_1383",
+    "type": "article",
+    "key": 1383,
+    "symbol": "Điều 170",
+    "content": "Đình chỉ, phục hồi hiệu lực Bằng bảo hộ giống cây trồng"
+  },
+  {
+    "id": "article_1396",
+    "type": "article",
+    "key": 1396,
+    "symbol": "Điều 171",
+    "content": "Huỷ bỏ hiệu lực Bằng bảo hộ giống cây trồng"
+  },
+  {
+    "id": "article_1404",
+    "type": "article",
+    "key": 1404,
+    "symbol": "Điều 172",
+    "content": "Sửa đổi, cấp lại Bằng bảo hộ giống cây trồng"
+  },
+  {
+    "id": "article_1408",
+    "type": "article",
+    "key": 1408,
+    "symbol": "Điều 173",
+    "content": "Công bố quyết định liên quan đến Bằng bảo hộ giống cây trồng: Quyết định về việc cấp, cấp lại, đình chỉ, hủy bỏ, sửa đổi Bằng bảo hộ giống cây trồng được cơ quan quản lý nhà nước về quyền đối với giống cây trồng công bố trên tạp chí chuyên ngành về giống cây trồng trong thời hạn sáu mươi ngày, kể từ ngày ra quyết định."
+  },
+  {
+    "id": "article_1412",
+    "type": "article",
+    "key": 1412,
+    "symbol": "Điều 174",
+    "content": "Đơn đăng ký bảo hộ"
+  },
+  {
+    "id": "article_1429",
+    "type": "article",
+    "key": 1429,
+    "symbol": "Điều 175",
+    "content": "Tiếp nhận đơn đăng ký bảo hộ, ngày nộp đơn"
+  },
+  {
+    "id": "article_1432",
+    "type": "article",
+    "key": 1432,
+    "symbol": "Điều 176",
+    "content": "Thẩm định hình thức đơn đăng ký bảo hộ"
+  },
+  {
+    "id": "article_1443",
+    "type": "article",
+    "key": 1443,
+    "symbol": "Điều 177",
+    "content": "Công bố đơn đăng ký bảo hộ"
+  },
+  {
+    "id": "article_1446",
+    "type": "article",
+    "key": 1446,
+    "symbol": "Điều 178",
+    "content": "Thẩm định nội dung đơn đăng ký bảo hộ"
+  },
+  {
+    "id": "article_1454",
+    "type": "article",
+    "key": 1454,
+    "symbol": "Điều 179",
+    "content": "Sửa đổi, bổ sung đơn đăng ký bảo hộ"
+  },
+  {
+    "id": "article_1460",
+    "type": "article",
+    "key": 1460,
+    "symbol": "Điều 180",
+    "content": "Rút đơn đăng ký bảo hộ"
+  },
+  {
+    "id": "article_1463",
+    "type": "article",
+    "key": 1463,
+    "symbol": "Điều 181",
+    "content": "Ý kiến của người thứ ba về việc cấp Bằng bảo hộ giống cây trồng: Kể từ ngày đơn đăng ký bảo hộ giống cây trồng được công bố trên tạp chí chuyên ngành về giống cây trồng đến trước khi ra quyết định cấp Bằng bảo hộ giống cây trồng, bất kỳ người thứ ba nào cũng có quyền có ý kiến về việc cấp Bằng bảo hộ giống cây trồng với cơ quan quản lý nhà nước về quyền đối với giống cây trồng. Ý kiến phải được lập thành văn bản và kèm theo các tài liệu, chứng cứ chứng minh."
+  },
+  {
+    "id": "article_1465",
+    "type": "article",
+    "key": 1465,
+    "symbol": "Điều 182",
+    "content": "Từ chối cấp Bằng bảo hộ giống cây trồng: Đơn đăng ký bảo hộ bị từ chối cấp Bằng bảo hộ giống cây trồng trong trường hợp giống cây trồng không đáp ứng được các điều kiện quy định tại Điều 176 và Điều 178 của Luật này. Trong trường hợp từ chối cấp Bằng bảo hộ giống cây trồng, cơ quan quản lý nhà nước về quyền đối với giống cây trồng thực hiện các thủ tục sau đây:"
+  },
+  {
+    "id": "article_1470",
+    "type": "article",
+    "key": 1470,
+    "symbol": "Điều 183",
+    "content": "Cấp Bằng bảo hộ giống cây trồng[183]: Trong trường hợp đơn đăng ký bảo hộ không bị từ chối theo quy định tại Điều 182 của Luật này và người đăng ký nộp lệ phí thì cơ quan quản lý nhà nước về quyền đối với giống cây trồng quyết định cấp Bằng bảo hộ giống cây trồng và ghi nhận vào Sổ đăng ký quốc gia về giống cây trồng được bảo hộ. — Người đăng ký quyền đối với giống cây trồng theo quy định tại Điều 164 của Luật này và được cơ quan nhà nước có thẩm quyền cấp Bằng bảo hộ giống cây trồng là chủ sở hữu quyền đối với giống cây trồng."
+  },
+  {
+    "id": "article_1473",
+    "type": "article",
+    "key": 1473,
+    "symbol": "Điều 184",
+    "content": "Khiếu nại việc cấp hoặc từ chối cấp Bằng bảo hộ giống cây trồng"
+  },
+  {
+    "id": "article_1480",
+    "type": "article",
+    "key": 1480,
+    "symbol": "Điều 185",
+    "content": "Quyền tác giả giống cây trồng: Tác giả giống cây trồng có các quyền sau đây:"
+  },
+  {
+    "id": "article_1484",
+    "type": "article",
+    "key": 1484,
+    "symbol": "Điều 186",
+    "content": "Quyền của chủ bằng bảo hộ[185]"
+  },
+  {
+    "id": "article_1496",
+    "type": "article",
+    "key": 1496,
+    "symbol": "Điều 187",
+    "content": "Mở rộng quyền của chủ bằng bảo hộ[186]: Quyền của chủ bằng bảo hộ được mở rộng đối với các giống cây trồng sau đây:"
+  },
+  {
+    "id": "article_1502",
+    "type": "article",
+    "key": 1502,
+    "symbol": "Điều 188",
+    "content": "Hành vi xâm phạm quyền đối với giống cây trồng: Các hành vi sau đây bị coi là xâm phạm quyền của chủ bằng bảo hộ:"
+  },
+  {
+    "id": "article_1507",
+    "type": "article",
+    "key": 1507,
+    "symbol": "Điều 189",
+    "content": "Quyền tạm thời đối với giống cây trồng"
+  },
+  {
+    "id": "article_1513",
+    "type": "article",
+    "key": 1513,
+    "symbol": "Điều 190",
+    "content": "Hạn chế quyền của chủ bằng bảo hộ giống cây trồng[188]"
+  },
+  {
+    "id": "article_1522",
+    "type": "article",
+    "key": 1522,
+    "symbol": "Điều 191",
+    "content": "Nghĩa vụ của chủ Bằng bảo hộ giống cây trồng[189]"
+  },
+  {
+    "id": "article_1535",
+    "type": "article",
+    "key": 1535,
+    "symbol": "Điều 191a",
+    "content": "Nghĩa vụ của tổ chức chủ trì đối với giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước[190]"
+  },
+  {
+    "id": "article_1544",
+    "type": "article",
+    "key": 1544,
+    "symbol": "Điều 191b",
+    "content": "Quyền của Nhà nước đối với giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước[191]"
+  },
+  {
+    "id": "article_1558",
+    "type": "article",
+    "key": 1558,
+    "symbol": "Điều 192",
+    "content": "Chuyển giao quyền sử dụng giống cây trồng"
+  },
+  {
+    "id": "article_1563",
+    "type": "article",
+    "key": 1563,
+    "symbol": "Điều 193",
+    "content": "Quyền của các bên trong hợp đồng chuyển giao quyền sử dụng"
+  },
+  {
+    "id": "article_1569",
+    "type": "article",
+    "key": 1569,
+    "symbol": "Điều 194",
+    "content": "Chuyển nhượng quyền đối với giống cây trồng[192]"
+  },
+  {
+    "id": "article_1575",
+    "type": "article",
+    "key": 1575,
+    "symbol": "Điều 195",
+    "content": "Căn cứ và điều kiện bắt buộc chuyển giao quyền sử dụng giống cây trồng"
+  },
+  {
+    "id": "article_1587",
+    "type": "article",
+    "key": 1587,
+    "symbol": "Điều 196",
+    "content": "Thẩm quyền và thủ tục chuyển giao quyền sử dụng giống cây trồng theo quyết định bắt buộc"
+  },
+  {
+    "id": "article_1594",
+    "type": "article",
+    "key": 1594,
+    "symbol": "Điều 197",
+    "content": "Quyền của chủ bằng bảo hộ trong trường hợp bị bắt buộc chuyển giao quyền sử dụng giống cây trồng: Chủ bằng bảo hộ bị bắt buộc phải chuyển giao quyền sử dụng giống cây trồng có các quyền sau đây:"
+  },
+  {
+    "id": "article_1602",
+    "type": "article",
+    "key": 1602,
+    "symbol": "Điều 198",
+    "content": "Quyền tự bảo vệ"
+  },
+  {
+    "id": "article_1614",
+    "type": "article",
+    "key": 1614,
+    "symbol": "Điều 198a",
+    "content": "Giả định về quyền tác giả, quyền liên quan[202]: Trong các thủ tục tố tụng dân sự, hành chính, hình sự về quyền tác giả và quyền liên quan, nếu không có chứng cứ ngược lại thì quyền tác giả, quyền liên quan được giả định như sau:"
+  },
+  {
+    "id": "article_1619",
+    "type": "article",
+    "key": 1619,
+    "symbol": "Điều 198b",
+    "content": "Trách nhiệm pháp lý về quyền tác giả, quyền liên quan đối với doanh nghiệp cung cấp dịch vụ trung gian[203]"
+  },
+  {
+    "id": "article_1630",
+    "type": "article",
+    "key": 1630,
+    "symbol": "Điều 199",
+    "content": "Biện pháp xử lý hành vi xâm phạm quyền sở hữu trí tuệ"
+  },
+  {
+    "id": "article_1633",
+    "type": "article",
+    "key": 1633,
+    "symbol": "Điều 200",
+    "content": "Thẩm quyền xử lý hành vi xâm phạm quyền sở hữu trí tuệ"
+  },
+  {
+    "id": "article_1638",
+    "type": "article",
+    "key": 1638,
+    "symbol": "Điều 201",
+    "content": "Giám định về sở hữu trí tuệ[204]"
+  },
+  {
+    "id": "article_1662",
+    "type": "article",
+    "key": 1662,
+    "symbol": "Điều 202",
+    "content": "Các biện pháp dân sự: Toà án áp dụng các biện pháp dân sự sau đây để xử lý tổ chức, cá nhân có hành vi xâm phạm quyền sở hữu trí tuệ:"
+  },
+  {
+    "id": "article_1669",
+    "type": "article",
+    "key": 1669,
+    "symbol": "Điều 203",
+    "content": "Quyền và nghĩa vụ chứng minh của đương sự"
+  },
+  {
+    "id": "article_1681",
+    "type": "article",
+    "key": 1681,
+    "symbol": "Điều 204",
+    "content": "Nguyên tắc xác định thiệt hại do xâm phạm quyền sở hữu trí tuệ"
+  },
+  {
+    "id": "article_1686",
+    "type": "article",
+    "key": 1686,
+    "symbol": "Điều 205",
+    "content": "Căn cứ xác định mức bồi thường thiệt hại do xâm phạm quyền sở hữu trí tuệ"
+  },
+  {
+    "id": "article_1694",
+    "type": "article",
+    "key": 1694,
+    "symbol": "Điều 206",
+    "content": "Quyền yêu cầu Tòa án áp dụng biện pháp khẩn cấp tạm thời"
+  },
+  {
+    "id": "article_1699",
+    "type": "article",
+    "key": 1699,
+    "symbol": "Điều 207",
+    "content": "Các biện pháp khẩn cấp tạm  thời"
+  },
+  {
+    "id": "article_1706",
+    "type": "article",
+    "key": 1706,
+    "symbol": "Điều 208",
+    "content": "Nghĩa vụ của người yêu cầu áp dụng biện pháp khẩn cấp tạm thời"
+  },
+  {
+    "id": "article_1711",
+    "type": "article",
+    "key": 1711,
+    "symbol": "Điều 209",
+    "content": "Huỷ bỏ việc áp dụng biện pháp khẩn cấp tạm thời"
+  },
+  {
+    "id": "article_1714",
+    "type": "article",
+    "key": 1714,
+    "symbol": "Điều 210",
+    "content": "Thẩm quyền, thủ tục áp dụng biện pháp khẩn cấp tạm thời: Thẩm quyền, thủ tục áp dụng biện pháp khẩn cấp tạm thời thực hiện theo quy định[214] của Bộ luật Tố tụng dân sự."
+  },
+  {
+    "id": "article_1723",
+    "type": "article",
+    "key": 1723,
+    "symbol": "Điều 211",
+    "content": "Hành vi xâm phạm quyền sở hữu trí tuệ bị xử phạt vi phạm hành chính[215]"
+  },
+  {
+    "id": "article_1730",
+    "type": "article",
+    "key": 1730,
+    "symbol": "Điều 212",
+    "content": "Hành vi xâm phạm quyền sở hữu trí tuệ bị xử lý hình sự[216]: Cá nhân, pháp nhân thương mại thực hiện hành vi xâm phạm quyền sở hữu trí tuệ có đủ yếu tố cấu thành tội phạm thì bị truy cứu trách nhiệm hình sự."
+  },
+  {
+    "id": "article_1732",
+    "type": "article",
+    "key": 1732,
+    "symbol": "Điều 213",
+    "content": "Hàng hóa giả mạo về sở hữu trí tuệ[217]"
+  },
+  {
+    "id": "article_1737",
+    "type": "article",
+    "key": 1737,
+    "symbol": "Điều 214",
+    "content": "Các hình thức xử phạt vi phạm hành chính và biện pháp khắc phục hậu quả[218]"
+  },
+  {
+    "id": "article_1741",
+    "type": "article",
+    "key": 1741,
+    "symbol": "Điều 215",
+    "content": "[219] (được bãi bỏ)"
+  },
+  {
+    "id": "article_1745",
+    "type": "article",
+    "key": 1745,
+    "symbol": "Điều 216",
+    "content": "Biện pháp kiểm soát hàng hoá xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ"
+  },
+  {
+    "id": "article_1755",
+    "type": "article",
+    "key": 1755,
+    "symbol": "Điều 217",
+    "content": "Nghĩa vụ của người yêu cầu áp dụng biện pháp kiểm soát hàng hoá xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ"
+  },
+  {
+    "id": "article_1764",
+    "type": "article",
+    "key": 1764,
+    "symbol": "Điều 218",
+    "content": "Thủ tục áp dụng biện pháp tạm dừng làm thủ tục hải quan[223]"
+  },
+  {
+    "id": "article_1773",
+    "type": "article",
+    "key": 1773,
+    "symbol": "Điều 219",
+    "content": "Kiểm tra, giám sát để phát hiện hàng hoá có dấu hiệu xâm phạm quyền sở hữu trí tuệ: Trong trường hợp chủ thể quyền sở hữu trí tuệ có đề nghị kiểm tra, giám sát để phát hiện hàng hoá có dấu hiệu xâm phạm quyền sở hữu trí tuệ thì khi phát hiện lô hàng có dấu hiệu xâm phạm quyền sở hữu trí tuệ, cơ quan hải quan phải thông báo ngay cho người đó. Trong thời hạn ba ngày làm việc kể từ ngày được thông báo, nếu người đề nghị không yêu cầu tạm dừng làm thủ tục hải quan đối với lô hàng bị phát hiện và cơ quan hải quan không quyết định xem xét việc áp dụng biện pháp xử lý hành chính quy định tại Điều 214[226] của Luật này thì cơ quan hải quan có trách nhiệm tiếp tục làm thủ tục hải quan cho lô hàng."
+  },
+  {
+    "id": "article_1777",
+    "type": "article",
+    "key": 1777,
+    "symbol": "Điều 220",
+    "content": "Điều khoản chuyển tiếp[228]"
+  },
+  {
+    "id": "article_1783",
+    "type": "article",
+    "key": 1783,
+    "symbol": "Điều 221",
+    "content": "Hiệu lực thi hành: Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2006."
+  },
+  {
+    "id": "article_1785",
+    "type": "article",
+    "key": 1785,
+    "symbol": "Điều 222",
+    "content": "Hướng dẫn thi hành: Chính phủ, Toà án nhân dân tối cao quy định chi tiết và hướng dẫn thi hành Luật này."
+  }
+]

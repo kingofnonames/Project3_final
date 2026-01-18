@@ -1,0 +1,112 @@
+[
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1300",
+    "to": "article_1302"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1300",
+    "to": "article_1305"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1300",
+    "to": "article_1307"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1300",
+    "to": "article_1309"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1300",
+    "to": "article_1315"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1300",
+    "to": "article_1317"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1300",
+    "to": "article_1319"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1600",
+    "to": "article_1602"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1600",
+    "to": "article_1614"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1600",
+    "to": "article_1619"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1600",
+    "to": "article_1630"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1600",
+    "to": "article_1633"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1600",
+    "to": "article_1638"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1659",
+    "to": "article_1662"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1659",
+    "to": "article_1669"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1659",
+    "to": "article_1681"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1659",
+    "to": "article_1686"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1659",
+    "to": "article_1694"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1659",
+    "to": "article_1699"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1659",
+    "to": "article_1706"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1659",
+    "to": "article_1711"
+  },
+  {
+    "type": "HAS_ARTICLE",
+    "from": "chapter_1659",
+    "to": "article_1714"
+  }
+]

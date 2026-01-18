@@ -1,0 +1,3817 @@
+[
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_19",
+    "to": "clause_20"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_19",
+    "to": "clause_21"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_19",
+    "to": "clause_22"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_25"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_26"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_27"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_28"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_29"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_30"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_31"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_32"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_33"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_34"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_35"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_36"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_37"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_38"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_39"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_40"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_41"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_42"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_43"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_44"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_45"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_46"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_47"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_48"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_49"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_50"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_51"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_53"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_54"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_55"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_56"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_57"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_58"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_23",
+    "to": "clause_59"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_61",
+    "to": "clause_62"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_61",
+    "to": "clause_63"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_61",
+    "to": "clause_64"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_61",
+    "to": "clause_71"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_72",
+    "to": "clause_73"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_72",
+    "to": "clause_74"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_72",
+    "to": "clause_75"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_76",
+    "to": "clause_77"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_76",
+    "to": "clause_78"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_76",
+    "to": "clause_79"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_76",
+    "to": "clause_80"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_76",
+    "to": "clause_81"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_84",
+    "to": "clause_85"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_84",
+    "to": "clause_86"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_84",
+    "to": "clause_87"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_84",
+    "to": "clause_88"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_84",
+    "to": "clause_89"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_84",
+    "to": "clause_90"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_84",
+    "to": "clause_91"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_84",
+    "to": "clause_92"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_84",
+    "to": "clause_93"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_94",
+    "to": "clause_95"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_94",
+    "to": "clause_96"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_94",
+    "to": "clause_99"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_94",
+    "to": "clause_100"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_94",
+    "to": "clause_101"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_110",
+    "to": "clause_111"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_110",
+    "to": "clause_112"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_110",
+    "to": "clause_113"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_114",
+    "to": "clause_115"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_114",
+    "to": "clause_116"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_117",
+    "to": "clause_118"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_117",
+    "to": "clause_131"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_117",
+    "to": "clause_132"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_117",
+    "to": "clause_133"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_134",
+    "to": "clause_135"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_134",
+    "to": "clause_136"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_134",
+    "to": "clause_137"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_140",
+    "to": "clause_141"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_140",
+    "to": "clause_142"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_140",
+    "to": "clause_143"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_140",
+    "to": "clause_144"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_145",
+    "to": "clause_146"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_145",
+    "to": "clause_152"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_145",
+    "to": "clause_155"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_145",
+    "to": "clause_158"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_167",
+    "to": "clause_169"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_167",
+    "to": "clause_171"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_167",
+    "to": "clause_172"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_167",
+    "to": "clause_173"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_174",
+    "to": "clause_175"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_174",
+    "to": "clause_182"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_174",
+    "to": "clause_184"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_187",
+    "to": "clause_188"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_187",
+    "to": "clause_194"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_200",
+    "to": "clause_201"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_200",
+    "to": "clause_203"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_205",
+    "to": "clause_206"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_205",
+    "to": "clause_211"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_214",
+    "to": "clause_215"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_214",
+    "to": "clause_228"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_214",
+    "to": "clause_229"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_214",
+    "to": "clause_230"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_231",
+    "to": "clause_232"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_231",
+    "to": "clause_233"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_231",
+    "to": "clause_234"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_231",
+    "to": "clause_235"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_231",
+    "to": "clause_236"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_231",
+    "to": "clause_237"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_238",
+    "to": "clause_239"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_238",
+    "to": "clause_243"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_238",
+    "to": "clause_244"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_238",
+    "to": "clause_245"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_238",
+    "to": "clause_246"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_247",
+    "to": "clause_248"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_247",
+    "to": "clause_249"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_253",
+    "to": "clause_254"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_253",
+    "to": "clause_255"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_253",
+    "to": "clause_256"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_253",
+    "to": "clause_257"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_253",
+    "to": "clause_258"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_253",
+    "to": "clause_259"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_253",
+    "to": "clause_260"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_253",
+    "to": "clause_261"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_265",
+    "to": "clause_266"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_265",
+    "to": "clause_268"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_265",
+    "to": "clause_271"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_265",
+    "to": "clause_278"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_265",
+    "to": "clause_279"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_282",
+    "to": "clause_283"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_282",
+    "to": "clause_288"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_282",
+    "to": "clause_289"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_292",
+    "to": "clause_293"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_292",
+    "to": "clause_298"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_292",
+    "to": "clause_299"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_302",
+    "to": "clause_303"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_302",
+    "to": "clause_309"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_302",
+    "to": "clause_310"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_311",
+    "to": "clause_312"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_311",
+    "to": "clause_316"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_311",
+    "to": "clause_317"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_318",
+    "to": "clause_319"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_318",
+    "to": "clause_320"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_318",
+    "to": "clause_321"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_318",
+    "to": "clause_322"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_323",
+    "to": "clause_324"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_323",
+    "to": "clause_325"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_323",
+    "to": "clause_326"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_323",
+    "to": "clause_327"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_323",
+    "to": "clause_328"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_323",
+    "to": "clause_329"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_323",
+    "to": "clause_330"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_323",
+    "to": "clause_331"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_323",
+    "to": "clause_332"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_323",
+    "to": "clause_333"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_323",
+    "to": "clause_334"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_341",
+    "to": "clause_342"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_341",
+    "to": "clause_343"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_344",
+    "to": "clause_345"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_344",
+    "to": "clause_346"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_349",
+    "to": "clause_350"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_349",
+    "to": "clause_351"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_352",
+    "to": "clause_353"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_352",
+    "to": "clause_357"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_352",
+    "to": "clause_360"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_352",
+    "to": "clause_362"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_363",
+    "to": "clause_364"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_363",
+    "to": "clause_365"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_363",
+    "to": "clause_366"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_367",
+    "to": "clause_368"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_367",
+    "to": "clause_372"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_367",
+    "to": "clause_373"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_367",
+    "to": "clause_374"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_367",
+    "to": "clause_375"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_376",
+    "to": "clause_377"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_376",
+    "to": "clause_378"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_376",
+    "to": "clause_379"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_384",
+    "to": "clause_385"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_384",
+    "to": "clause_386"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_384",
+    "to": "clause_387"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_388",
+    "to": "clause_389"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_388",
+    "to": "clause_395"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_398",
+    "to": "clause_399"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_398",
+    "to": "clause_400"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_398",
+    "to": "clause_401"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_398",
+    "to": "clause_402"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_403",
+    "to": "clause_404"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_403",
+    "to": "clause_411"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_414",
+    "to": "clause_415"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_414",
+    "to": "clause_416"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_414",
+    "to": "clause_417"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_414",
+    "to": "clause_418"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_414",
+    "to": "clause_419"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_420",
+    "to": "clause_421"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_420",
+    "to": "clause_422"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_420",
+    "to": "clause_431"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_432",
+    "to": "clause_433"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_432",
+    "to": "clause_434"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_432",
+    "to": "clause_435"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_432",
+    "to": "clause_436"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_439",
+    "to": "clause_440"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_439",
+    "to": "clause_441"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_442",
+    "to": "clause_443"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_442",
+    "to": "clause_444"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_445",
+    "to": "clause_446"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_445",
+    "to": "clause_448"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_445",
+    "to": "clause_449"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_445",
+    "to": "clause_450"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_445",
+    "to": "clause_453"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_457",
+    "to": "clause_458"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_457",
+    "to": "clause_459"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_457",
+    "to": "clause_462"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_457",
+    "to": "clause_474"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_457",
+    "to": "clause_475"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_457",
+    "to": "clause_477"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_478",
+    "to": "clause_479"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_478",
+    "to": "clause_480"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_490",
+    "to": "clause_491"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_490",
+    "to": "clause_495"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_498",
+    "to": "clause_500"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_498",
+    "to": "clause_501"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_498",
+    "to": "clause_502"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_498",
+    "to": "clause_503"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_498",
+    "to": "clause_504"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_498",
+    "to": "clause_505"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_498",
+    "to": "clause_506"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_507",
+    "to": "clause_508"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_507",
+    "to": "clause_511"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_507",
+    "to": "clause_512"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_507",
+    "to": "clause_513"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_514",
+    "to": "clause_515"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_514",
+    "to": "clause_516"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_521",
+    "to": "clause_523"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_521",
+    "to": "clause_524"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_521",
+    "to": "clause_525"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_526",
+    "to": "clause_528"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_526",
+    "to": "clause_529"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_526",
+    "to": "clause_530"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_531",
+    "to": "clause_532"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_531",
+    "to": "clause_533"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_531",
+    "to": "clause_534"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_531",
+    "to": "clause_535"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_545",
+    "to": "clause_547"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_545",
+    "to": "clause_548"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_549",
+    "to": "clause_551"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_549",
+    "to": "clause_552"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_553",
+    "to": "clause_554"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_553",
+    "to": "clause_557"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_558",
+    "to": "clause_559"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_558",
+    "to": "clause_560"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_558",
+    "to": "clause_561"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_564",
+    "to": "clause_566"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_564",
+    "to": "clause_567"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_568",
+    "to": "clause_570"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_568",
+    "to": "clause_571"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_568",
+    "to": "clause_572"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_568",
+    "to": "clause_573"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_568",
+    "to": "clause_574"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_568",
+    "to": "clause_575"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_568",
+    "to": "clause_576"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_577",
+    "to": "clause_578"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_577",
+    "to": "clause_579"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_595",
+    "to": "clause_597"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_595",
+    "to": "clause_598"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_595",
+    "to": "clause_599"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_595",
+    "to": "clause_600"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_595",
+    "to": "clause_601"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_595",
+    "to": "clause_602"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_595",
+    "to": "clause_603"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_595",
+    "to": "clause_604"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_611",
+    "to": "clause_613"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_611",
+    "to": "clause_614"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_611",
+    "to": "clause_615"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_618",
+    "to": "clause_619"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_618",
+    "to": "clause_622"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_623",
+    "to": "clause_625"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_623",
+    "to": "clause_626"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_623",
+    "to": "clause_627"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_623",
+    "to": "clause_628"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_629",
+    "to": "clause_630"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_629",
+    "to": "clause_631"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_632",
+    "to": "clause_633"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_632",
+    "to": "clause_634"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_632",
+    "to": "clause_635"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_640",
+    "to": "clause_642"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_640",
+    "to": "clause_643"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_640",
+    "to": "clause_644"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_645",
+    "to": "clause_647"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_645",
+    "to": "clause_648"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_645",
+    "to": "clause_649"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_645",
+    "to": "clause_650"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_658",
+    "to": "clause_659"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_658",
+    "to": "clause_662"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_658",
+    "to": "clause_663"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_664",
+    "to": "clause_665"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_664",
+    "to": "clause_666"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_664",
+    "to": "clause_667"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_664",
+    "to": "clause_671"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_672",
+    "to": "clause_673"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_672",
+    "to": "clause_674"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_672",
+    "to": "clause_675"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_672",
+    "to": "clause_676"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_672",
+    "to": "clause_677"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_672",
+    "to": "clause_680"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_672",
+    "to": "clause_681"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_682",
+    "to": "clause_683"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_682",
+    "to": "clause_684"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_685",
+    "to": "clause_686"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_685",
+    "to": "clause_687"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_685",
+    "to": "clause_688"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_689",
+    "to": "clause_690"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_689",
+    "to": "clause_691"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_692",
+    "to": "clause_693"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_692",
+    "to": "clause_694"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_692",
+    "to": "clause_695"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_696",
+    "to": "clause_697"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_696",
+    "to": "clause_702"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_696",
+    "to": "clause_703"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_704",
+    "to": "clause_705"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_704",
+    "to": "clause_706"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_704",
+    "to": "clause_707"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_708",
+    "to": "clause_709"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_708",
+    "to": "clause_710"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_708",
+    "to": "clause_711"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_708",
+    "to": "clause_712"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_708",
+    "to": "clause_713"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_708",
+    "to": "clause_717"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_708",
+    "to": "clause_718"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_708",
+    "to": "clause_719"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_708",
+    "to": "clause_720"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_721",
+    "to": "clause_722"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_721",
+    "to": "clause_723"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_721",
+    "to": "clause_724"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_725",
+    "to": "clause_726"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_725",
+    "to": "clause_737"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_725",
+    "to": "clause_740"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_725",
+    "to": "clause_741"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_725",
+    "to": "clause_742"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_725",
+    "to": "clause_743"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_725",
+    "to": "clause_746"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_747",
+    "to": "clause_748"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_747",
+    "to": "clause_752"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_747",
+    "to": "clause_759"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_747",
+    "to": "clause_760"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_747",
+    "to": "clause_762"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_747",
+    "to": "clause_763"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_747",
+    "to": "clause_764"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_765",
+    "to": "clause_766"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_765",
+    "to": "clause_769"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_765",
+    "to": "clause_770"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_771",
+    "to": "clause_772"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_771",
+    "to": "clause_773"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_771",
+    "to": "clause_774"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_779",
+    "to": "clause_780"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_779",
+    "to": "clause_788"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_779",
+    "to": "clause_793"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_796",
+    "to": "clause_797"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_796",
+    "to": "clause_798"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_796",
+    "to": "clause_799"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_796",
+    "to": "clause_802"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_803",
+    "to": "clause_804"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_803",
+    "to": "clause_805"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_803",
+    "to": "clause_809"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_803",
+    "to": "clause_810"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_811",
+    "to": "clause_812"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_811",
+    "to": "clause_813"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_811",
+    "to": "clause_814"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_815",
+    "to": "clause_817"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_815",
+    "to": "clause_818"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_815",
+    "to": "clause_819"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_820",
+    "to": "clause_821"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_820",
+    "to": "clause_824"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_820",
+    "to": "clause_825"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_820",
+    "to": "clause_826"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_820",
+    "to": "clause_832"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_838",
+    "to": "clause_839"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_838",
+    "to": "clause_846"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_853",
+    "to": "clause_854"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_853",
+    "to": "clause_855"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_853",
+    "to": "clause_861"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_865",
+    "to": "clause_866"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_865",
+    "to": "clause_870"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_865",
+    "to": "clause_871"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_872",
+    "to": "clause_873"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_872",
+    "to": "clause_874"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_872",
+    "to": "clause_881"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_872",
+    "to": "clause_886"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_872",
+    "to": "clause_887"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_888",
+    "to": "clause_889"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_888",
+    "to": "clause_890"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_888",
+    "to": "clause_891"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_888",
+    "to": "clause_892"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_888",
+    "to": "clause_893"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_895",
+    "to": "clause_896"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_895",
+    "to": "clause_897"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_901",
+    "to": "clause_902"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_901",
+    "to": "clause_907"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_901",
+    "to": "clause_908"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_909",
+    "to": "clause_910"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_909",
+    "to": "clause_911"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_909",
+    "to": "clause_912"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_913",
+    "to": "clause_914"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_913",
+    "to": "clause_917"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_913",
+    "to": "clause_918"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_913",
+    "to": "clause_919"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_920",
+    "to": "clause_921"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_920",
+    "to": "clause_927"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_920",
+    "to": "clause_928"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_920",
+    "to": "clause_929"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_930",
+    "to": "clause_931"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_930",
+    "to": "clause_932"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_930",
+    "to": "clause_933"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_934",
+    "to": "clause_935"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_934",
+    "to": "clause_941"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_934",
+    "to": "clause_946"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_934",
+    "to": "clause_947"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_934",
+    "to": "clause_952"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_953",
+    "to": "clause_954"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_953",
+    "to": "clause_957"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_958",
+    "to": "clause_959"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_958",
+    "to": "clause_960"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_958",
+    "to": "clause_965"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_958",
+    "to": "clause_966"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_967",
+    "to": "clause_968"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_967",
+    "to": "clause_969"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_967",
+    "to": "clause_970"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_967",
+    "to": "clause_971"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_967",
+    "to": "clause_972"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_967",
+    "to": "clause_974"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_977",
+    "to": "clause_978"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_977",
+    "to": "clause_979"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_977",
+    "to": "clause_980"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_981",
+    "to": "clause_982"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_981",
+    "to": "clause_983"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_989",
+    "to": "clause_990"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_989",
+    "to": "clause_993"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_989",
+    "to": "clause_994"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_989",
+    "to": "clause_995"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_998",
+    "to": "clause_999"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_998",
+    "to": "clause_1000"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_998",
+    "to": "clause_1003"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1004",
+    "to": "clause_1005"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1004",
+    "to": "clause_1009"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1010",
+    "to": "clause_1011"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1010",
+    "to": "clause_1017"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1010",
+    "to": "clause_1021"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1010",
+    "to": "clause_1025"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1010",
+    "to": "clause_1028"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1010",
+    "to": "clause_1032"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1010",
+    "to": "clause_1033"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1037",
+    "to": "clause_1038"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1037",
+    "to": "clause_1039"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1037",
+    "to": "clause_1048"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1054",
+    "to": "clause_1056"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1054",
+    "to": "clause_1057"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1058",
+    "to": "clause_1059"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1058",
+    "to": "clause_1066"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1067",
+    "to": "clause_1068"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1067",
+    "to": "clause_1069"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1067",
+    "to": "clause_1070"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1067",
+    "to": "clause_1071"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1072",
+    "to": "clause_1073"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1072",
+    "to": "clause_1078"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1072",
+    "to": "clause_1079"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1084",
+    "to": "clause_1085"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1084",
+    "to": "clause_1090"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1084",
+    "to": "clause_1091"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1092",
+    "to": "clause_1093"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1092",
+    "to": "clause_1094"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1092",
+    "to": "clause_1095"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1096",
+    "to": "clause_1097"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1096",
+    "to": "clause_1098"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1096",
+    "to": "clause_1099"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1096",
+    "to": "clause_1100"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1096",
+    "to": "clause_1101"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1096",
+    "to": "clause_1102"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1105",
+    "to": "clause_1107"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1105",
+    "to": "clause_1108"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1105",
+    "to": "clause_1111"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1112",
+    "to": "clause_1113"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1112",
+    "to": "clause_1114"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1115",
+    "to": "clause_1116"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1115",
+    "to": "clause_1120"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1115",
+    "to": "clause_1121"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1115",
+    "to": "clause_1124"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1115",
+    "to": "clause_1127"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1128",
+    "to": "clause_1129"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1128",
+    "to": "clause_1130"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1131",
+    "to": "clause_1132"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1131",
+    "to": "clause_1135"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1131",
+    "to": "clause_1138"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1131",
+    "to": "clause_1139"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1140",
+    "to": "clause_1141"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1140",
+    "to": "clause_1142"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1143",
+    "to": "clause_1144"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1143",
+    "to": "clause_1145"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1143",
+    "to": "clause_1146"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1143",
+    "to": "clause_1147"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1143",
+    "to": "clause_1148"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1143",
+    "to": "clause_1152"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1143",
+    "to": "clause_1153"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1154",
+    "to": "clause_1155"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1154",
+    "to": "clause_1156"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1162",
+    "to": "clause_1163"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1162",
+    "to": "clause_1164"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1165",
+    "to": "clause_1166"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1165",
+    "to": "clause_1167"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1165",
+    "to": "clause_1168"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1165",
+    "to": "clause_1169"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1165",
+    "to": "clause_1170"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1165",
+    "to": "clause_1171"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1172",
+    "to": "clause_1174"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1172",
+    "to": "clause_1175"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1172",
+    "to": "clause_1176"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1172",
+    "to": "clause_1177"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1180",
+    "to": "clause_1181"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1180",
+    "to": "clause_1182"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1183",
+    "to": "clause_1184"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1183",
+    "to": "clause_1185"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1183",
+    "to": "clause_1186"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1183",
+    "to": "clause_1187"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1183",
+    "to": "clause_1188"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1189",
+    "to": "clause_1191"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1189",
+    "to": "clause_1192"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1189",
+    "to": "clause_1193"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1194",
+    "to": "clause_1195"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1194",
+    "to": "clause_1203"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1194",
+    "to": "clause_1208"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1211",
+    "to": "clause_1212"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1211",
+    "to": "clause_1218"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1219",
+    "to": "clause_1220"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1219",
+    "to": "clause_1226"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1229",
+    "to": "clause_1230"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1229",
+    "to": "clause_1232"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1229",
+    "to": "clause_1233"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1229",
+    "to": "clause_1234"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1229",
+    "to": "clause_1235"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1239",
+    "to": "clause_1240"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1239",
+    "to": "clause_1241"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1239",
+    "to": "clause_1242"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1239",
+    "to": "clause_1243"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1244",
+    "to": "clause_1246"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1244",
+    "to": "clause_1247"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1244",
+    "to": "clause_1248"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1244",
+    "to": "clause_1249"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1244",
+    "to": "clause_1250"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1244",
+    "to": "clause_1251"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1256",
+    "to": "clause_1257"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1256",
+    "to": "clause_1261"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1262",
+    "to": "clause_1263"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1262",
+    "to": "clause_1264"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1262",
+    "to": "clause_1265"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1269",
+    "to": "clause_1270"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1269",
+    "to": "clause_1276"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1277",
+    "to": "clause_1278"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1277",
+    "to": "clause_1279"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1280",
+    "to": "clause_1281"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1280",
+    "to": "clause_1284"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1280",
+    "to": "clause_1291"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1280",
+    "to": "clause_1292"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1293",
+    "to": "clause_1294"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1293",
+    "to": "clause_1295"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1293",
+    "to": "clause_1296"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1293",
+    "to": "clause_1297"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1302",
+    "to": "clause_1303"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1302",
+    "to": "clause_1304"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1309",
+    "to": "clause_1310"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1309",
+    "to": "clause_1311"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1319",
+    "to": "clause_1320"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1319",
+    "to": "clause_1321"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1319",
+    "to": "clause_1322"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1319",
+    "to": "clause_1329"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1319",
+    "to": "clause_1330"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1319",
+    "to": "clause_1331"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1336",
+    "to": "clause_1337"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1336",
+    "to": "clause_1338"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1336",
+    "to": "clause_1342"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1336",
+    "to": "clause_1343"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1344",
+    "to": "clause_1345"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1344",
+    "to": "clause_1346"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1344",
+    "to": "clause_1349"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1344",
+    "to": "clause_1350"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1344",
+    "to": "clause_1357"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1344",
+    "to": "clause_1360"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1344",
+    "to": "clause_1367"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1368",
+    "to": "clause_1369"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1368",
+    "to": "clause_1370"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1371",
+    "to": "clause_1372"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1371",
+    "to": "clause_1373"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1371",
+    "to": "clause_1374"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1371",
+    "to": "clause_1375"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1376",
+    "to": "clause_1377"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1376",
+    "to": "clause_1378"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1379",
+    "to": "clause_1380"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1379",
+    "to": "clause_1381"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1379",
+    "to": "clause_1382"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1383",
+    "to": "clause_1384"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1383",
+    "to": "clause_1389"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1383",
+    "to": "clause_1390"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1383",
+    "to": "clause_1391"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1383",
+    "to": "clause_1393"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1383",
+    "to": "clause_1395"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1396",
+    "to": "clause_1397"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1396",
+    "to": "clause_1401"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1396",
+    "to": "clause_1403"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1404",
+    "to": "clause_1405"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1404",
+    "to": "clause_1406"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1404",
+    "to": "clause_1407"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1412",
+    "to": "clause_1413"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1412",
+    "to": "clause_1420"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1412",
+    "to": "clause_1425"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1412",
+    "to": "clause_1428"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1429",
+    "to": "clause_1430"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1429",
+    "to": "clause_1431"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1432",
+    "to": "clause_1433"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1432",
+    "to": "clause_1434"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1432",
+    "to": "clause_1438"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1443",
+    "to": "clause_1444"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1443",
+    "to": "clause_1445"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1446",
+    "to": "clause_1447"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1446",
+    "to": "clause_1450"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1446",
+    "to": "clause_1453"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1454",
+    "to": "clause_1455"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1454",
+    "to": "clause_1459"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1460",
+    "to": "clause_1461"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1460",
+    "to": "clause_1462"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1465",
+    "to": "clause_1467"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1465",
+    "to": "clause_1468"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1465",
+    "to": "clause_1469"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1473",
+    "to": "clause_1474"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1473",
+    "to": "clause_1475"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1480",
+    "to": "clause_1482"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1480",
+    "to": "clause_1483"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1484",
+    "to": "clause_1485"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1484",
+    "to": "clause_1493"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1484",
+    "to": "clause_1494"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1484",
+    "to": "clause_1495"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1496",
+    "to": "clause_1498"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1496",
+    "to": "clause_1500"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1496",
+    "to": "clause_1501"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1502",
+    "to": "clause_1504"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1502",
+    "to": "clause_1505"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1502",
+    "to": "clause_1506"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1507",
+    "to": "clause_1508"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1507",
+    "to": "clause_1509"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1507",
+    "to": "clause_1510"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1513",
+    "to": "clause_1514"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1513",
+    "to": "clause_1519"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1522",
+    "to": "clause_1523"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1522",
+    "to": "clause_1527"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1522",
+    "to": "clause_1531"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1522",
+    "to": "clause_1532"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1522",
+    "to": "clause_1533"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1522",
+    "to": "clause_1534"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1535",
+    "to": "clause_1536"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1535",
+    "to": "clause_1537"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1535",
+    "to": "clause_1538"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1535",
+    "to": "clause_1539"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1535",
+    "to": "clause_1542"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1535",
+    "to": "clause_1543"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1544",
+    "to": "clause_1545"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1544",
+    "to": "clause_1548"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1544",
+    "to": "clause_1549"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1544",
+    "to": "clause_1552"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1544",
+    "to": "clause_1555"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1558",
+    "to": "clause_1559"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1558",
+    "to": "clause_1560"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1558",
+    "to": "clause_1561"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1558",
+    "to": "clause_1562"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1563",
+    "to": "clause_1564"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1563",
+    "to": "clause_1565"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1569",
+    "to": "clause_1570"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1569",
+    "to": "clause_1571"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1569",
+    "to": "clause_1572"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1569",
+    "to": "clause_1573"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1569",
+    "to": "clause_1574"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1575",
+    "to": "clause_1576"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1575",
+    "to": "clause_1580"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1575",
+    "to": "clause_1581"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1575",
+    "to": "clause_1586"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1587",
+    "to": "clause_1588"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1587",
+    "to": "clause_1590"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1587",
+    "to": "clause_1591"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1587",
+    "to": "clause_1592"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1587",
+    "to": "clause_1593"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1594",
+    "to": "clause_1596"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1594",
+    "to": "clause_1597"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1602",
+    "to": "clause_1603"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1602",
+    "to": "clause_1608"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1602",
+    "to": "clause_1609"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1602",
+    "to": "clause_1611"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1602",
+    "to": "clause_1612"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1602",
+    "to": "clause_1613"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1614",
+    "to": "clause_1616"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1614",
+    "to": "clause_1617"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1614",
+    "to": "clause_1618"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1619",
+    "to": "clause_1620"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1619",
+    "to": "clause_1621"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1619",
+    "to": "clause_1622"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1619",
+    "to": "clause_1627"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1619",
+    "to": "clause_1628"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1619",
+    "to": "clause_1629"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1630",
+    "to": "clause_1631"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1630",
+    "to": "clause_1632"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1633",
+    "to": "clause_1634"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1633",
+    "to": "clause_1635"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1633",
+    "to": "clause_1636"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1633",
+    "to": "clause_1637"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1638",
+    "to": "clause_1639"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1638",
+    "to": "clause_1640"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1638",
+    "to": "clause_1644"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1638",
+    "to": "clause_1645"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1638",
+    "to": "clause_1646"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1638",
+    "to": "clause_1651"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1638",
+    "to": "clause_1657"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1638",
+    "to": "clause_1658"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1662",
+    "to": "clause_1664"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1662",
+    "to": "clause_1665"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1662",
+    "to": "clause_1666"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1662",
+    "to": "clause_1667"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1662",
+    "to": "clause_1668"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1669",
+    "to": "clause_1670"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1669",
+    "to": "clause_1671"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1669",
+    "to": "clause_1675"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1669",
+    "to": "clause_1676"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1669",
+    "to": "clause_1679"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1669",
+    "to": "clause_1680"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1681",
+    "to": "clause_1682"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1681",
+    "to": "clause_1685"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1686",
+    "to": "clause_1687"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1686",
+    "to": "clause_1692"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1686",
+    "to": "clause_1693"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1694",
+    "to": "clause_1695"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1694",
+    "to": "clause_1698"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1699",
+    "to": "clause_1700"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1699",
+    "to": "clause_1705"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1706",
+    "to": "clause_1707"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1706",
+    "to": "clause_1708"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1711",
+    "to": "clause_1712"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1711",
+    "to": "clause_1713"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1723",
+    "to": "clause_1724"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1723",
+    "to": "clause_1728"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1723",
+    "to": "clause_1729"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1732",
+    "to": "clause_1733"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1732",
+    "to": "clause_1734"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1732",
+    "to": "clause_1735"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1732",
+    "to": "clause_1736"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1737",
+    "to": "clause_1738"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1737",
+    "to": "clause_1739"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1737",
+    "to": "clause_1740"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1745",
+    "to": "clause_1746"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1745",
+    "to": "clause_1749"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1745",
+    "to": "clause_1752"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1745",
+    "to": "clause_1753"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1745",
+    "to": "clause_1754"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1755",
+    "to": "clause_1756"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1755",
+    "to": "clause_1761"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1764",
+    "to": "clause_1765"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1764",
+    "to": "clause_1766"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1764",
+    "to": "clause_1767"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1764",
+    "to": "clause_1771"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1777",
+    "to": "clause_1778"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1777",
+    "to": "clause_1779"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1777",
+    "to": "clause_1780"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1777",
+    "to": "clause_1781"
+  },
+  {
+    "type": "HAS_CLAUSE",
+    "from": "article_1777",
+    "to": "clause_1782"
+  }
+]

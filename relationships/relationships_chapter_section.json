@@ -1,0 +1,147 @@
+[
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_106",
+    "to": "section_108"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_106",
+    "to": "section_138"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_159",
+    "to": "section_162"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_159",
+    "to": "section_262"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_380",
+    "to": "section_382"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_380",
+    "to": "section_396"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_486",
+    "to": "section_488"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_486",
+    "to": "section_519"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_486",
+    "to": "section_543"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_486",
+    "to": "section_562"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_486",
+    "to": "section_605"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_486",
+    "to": "section_616"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_486",
+    "to": "section_638"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_651",
+    "to": "section_655"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_651",
+    "to": "section_777"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_651",
+    "to": "section_862"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_651",
+    "to": "section_975"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_984",
+    "to": "section_987"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_984",
+    "to": "section_1103"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_1158",
+    "to": "section_1160"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_1158",
+    "to": "section_1178"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_1158",
+    "to": "section_1209"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_1158",
+    "to": "section_1236"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_1332",
+    "to": "section_1334"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_1332",
+    "to": "section_1410"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_1476",
+    "to": "section_1478"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_1476",
+    "to": "section_1511"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_1716",
+    "to": "section_1720"
+  },
+  {
+    "type": "HAS_SECTION",
+    "from": "chapter_1716",
+    "to": "section_1742"
+  }
+]

@@ -1,0 +1,507 @@
+[
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_10",
+    "to": "amend_supplement_1787"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_32",
+    "to": "amend_supplement_1798"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_33",
+    "to": "amend_supplement_1799"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_34",
+    "to": "amend_supplement_1800"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_35",
+    "to": "amend_supplement_1801"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_36",
+    "to": "amend_supplement_1802"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_37",
+    "to": "amend_supplement_1803"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_38",
+    "to": "amend_supplement_1804"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_39",
+    "to": "amend_supplement_1805"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_40",
+    "to": "amend_supplement_1806"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_42",
+    "to": "amend_supplement_1807"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_43",
+    "to": "amend_supplement_1808"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_49",
+    "to": "amend_supplement_1809"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_50",
+    "to": "amend_supplement_1810"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_53",
+    "to": "amend_supplement_1811"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_54",
+    "to": "amend_supplement_1812"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_74",
+    "to": "amend_supplement_1816"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_78",
+    "to": "amend_supplement_1818"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_79",
+    "to": "amend_supplement_1819"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_96",
+    "to": "amend_supplement_1820"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_96",
+    "to": "amend_supplement_1821"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_99",
+    "to": "amend_supplement_1822"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_101",
+    "to": "amend_supplement_1823"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_142",
+    "to": "amend_supplement_1827"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_142",
+    "to": "amend_supplement_1828"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_201",
+    "to": "amend_supplement_1832"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_399",
+    "to": "amend_supplement_1855"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_400",
+    "to": "amend_supplement_1856"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_435",
+    "to": "amend_supplement_1859"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_436",
+    "to": "amend_supplement_1860"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_508",
+    "to": "amend_supplement_1865"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_512",
+    "to": "amend_supplement_1866"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_512",
+    "to": "amend_supplement_1867"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_513",
+    "to": "amend_supplement_1868"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_560",
+    "to": "amend_supplement_1873"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_566",
+    "to": "amend_supplement_1874"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_570",
+    "to": "amend_supplement_1875"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_575",
+    "to": "amend_supplement_1876"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_576",
+    "to": "amend_supplement_1877"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_625",
+    "to": "amend_supplement_1890"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_627",
+    "to": "amend_supplement_1891"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_688",
+    "to": "amend_supplement_1896"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_706",
+    "to": "amend_supplement_1899"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_719",
+    "to": "amend_supplement_1900"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_720",
+    "to": "amend_supplement_1901"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_722",
+    "to": "amend_supplement_1902"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_723",
+    "to": "amend_supplement_1903"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_724",
+    "to": "amend_supplement_1904"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_766",
+    "to": "amend_supplement_1907"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_769",
+    "to": "amend_supplement_1908"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_824",
+    "to": "amend_supplement_1911"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_871",
+    "to": "amend_supplement_1914"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_889",
+    "to": "amend_supplement_1918"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_892",
+    "to": "amend_supplement_1919"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_918",
+    "to": "amend_supplement_1922"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_919",
+    "to": "amend_supplement_1923"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_932",
+    "to": "amend_supplement_1924"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_935",
+    "to": "amend_supplement_1925"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_941",
+    "to": "amend_supplement_1926"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_947",
+    "to": "amend_supplement_1927"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_952",
+    "to": "amend_supplement_1928"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_990",
+    "to": "amend_supplement_1934"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_995",
+    "to": "amend_supplement_1935"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1009",
+    "to": "amend_supplement_1936"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1142",
+    "to": "amend_supplement_1945"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1171",
+    "to": "amend_supplement_1947"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1230",
+    "to": "amend_supplement_1952"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1270",
+    "to": "amend_supplement_1957"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1284",
+    "to": "amend_supplement_1960"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1291",
+    "to": "amend_supplement_1961"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1295",
+    "to": "amend_supplement_1962"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1304",
+    "to": "amend_supplement_1964"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1320",
+    "to": "amend_supplement_1969"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1331",
+    "to": "amend_supplement_1972"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1381",
+    "to": "amend_supplement_1976"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1395",
+    "to": "amend_supplement_1977"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1407",
+    "to": "amend_supplement_1979"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1462",
+    "to": "amend_supplement_1983"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1483",
+    "to": "amend_supplement_1985"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1509",
+    "to": "amend_supplement_1988"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1573",
+    "to": "amend_supplement_1994"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1574",
+    "to": "amend_supplement_1995"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1608",
+    "to": "amend_supplement_1998"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1609",
+    "to": "amend_supplement_1999"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1611",
+    "to": "amend_supplement_2000"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1612",
+    "to": "amend_supplement_2001"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1613",
+    "to": "amend_supplement_2002"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1639",
+    "to": "amend_supplement_2006"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1640",
+    "to": "amend_supplement_2007"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1644",
+    "to": "amend_supplement_2008"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1645",
+    "to": "amend_supplement_2009"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1651",
+    "to": "amend_supplement_2010"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1657",
+    "to": "amend_supplement_2011"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1670",
+    "to": "amend_supplement_2012"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1687",
+    "to": "amend_supplement_2013"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1712",
+    "to": "amend_supplement_2014"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1749",
+    "to": "amend_supplement_2022"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1753",
+    "to": "amend_supplement_2023"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1754",
+    "to": "amend_supplement_2024"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1765",
+    "to": "amend_supplement_2026"
+  },
+  {
+    "type": "HAS_AMEND_SUPPLEMENT",
+    "from": "clause_1771",
+    "to": "amend_supplement_2027"
+  }
+]

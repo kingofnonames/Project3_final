@@ -1,0 +1,3593 @@
+[
+  {
+    "id": "point_65",
+    "type": "point",
+    "key": 65,
+    "symbol": "a",
+    "content": "[20] Quyền sở hữu công nghiệp đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, nhãn hiệu được xác lập trên cơ sở quyết định cấp văn bằng bảo hộ của cơ quan nhà nước có thẩm quyền theo thủ tục đăng ký quy định tại Luật này hoặc công nhận đăng ký quốc tế theo điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên."
+  },
+  {
+    "id": "point_68",
+    "type": "point",
+    "key": 68,
+    "symbol": "b",
+    "content": "Quyền sở hữu công nghiệp đối với tên thương mại được xác lập trên cơ sở sử dụng hợp pháp tên thương mại đó;"
+  },
+  {
+    "id": "point_69",
+    "type": "point",
+    "key": 69,
+    "symbol": "c",
+    "content": "Quyền sở hữu công nghiệp đối với bí mật kinh doanh được xác lập trên cơ sở có được một cách hợp pháp bí mật kinh doanh và thực hiện việc bảo mật bí mật kinh doanh đó;"
+  },
+  {
+    "id": "point_70",
+    "type": "point",
+    "key": 70,
+    "symbol": "d",
+    "content": "Quyền chống cạnh tranh không lành mạnh được xác lập trên cơ sở hoạt động cạnh tranh trong kinh doanh."
+  },
+  {
+    "id": "point_119",
+    "type": "point",
+    "key": 119,
+    "symbol": "a",
+    "content": "Tác phẩm văn học, khoa học, sách giáo khoa, giáo trình và tác phẩm khác được thể hiện dưới dạng chữ viết hoặc ký tự khác;"
+  },
+  {
+    "id": "point_120",
+    "type": "point",
+    "key": 120,
+    "symbol": "b",
+    "content": "Bài giảng, bài phát biểu và bài nói khác;"
+  },
+  {
+    "id": "point_121",
+    "type": "point",
+    "key": 121,
+    "symbol": "c",
+    "content": "Tác phẩm báo chí;"
+  },
+  {
+    "id": "point_122",
+    "type": "point",
+    "key": 122,
+    "symbol": "d",
+    "content": "Tác phẩm âm nhạc;"
+  },
+  {
+    "id": "point_124",
+    "type": "point",
+    "key": 124,
+    "symbol": "e",
+    "content": "Tác phẩm điện ảnh và tác phẩm được tạo ra theo phương pháp tương tự (sau đây gọi chung là tác phẩm điện ảnh);"
+  },
+  {
+    "id": "point_125",
+    "type": "point",
+    "key": 125,
+    "symbol": "g",
+    "content": "Tác phẩm mỹ thuật[32], mỹ thuật ứng dụng;"
+  },
+  {
+    "id": "point_126",
+    "type": "point",
+    "key": 126,
+    "symbol": "h",
+    "content": "Tác phẩm nhiếp ảnh;"
+  },
+  {
+    "id": "point_127",
+    "type": "point",
+    "key": 127,
+    "symbol": "i",
+    "content": "Tác phẩm kiến trúc;"
+  },
+  {
+    "id": "point_128",
+    "type": "point",
+    "key": 128,
+    "symbol": "k",
+    "content": "Bản họa đồ, sơ đồ, bản đồ, bản vẽ liên quan đến địa hình, kiến trúc, công trình khoa học;"
+  },
+  {
+    "id": "point_129",
+    "type": "point",
+    "key": 129,
+    "symbol": "l",
+    "content": "Tác phẩm văn học, nghệ thuật dân gian;"
+  },
+  {
+    "id": "point_130",
+    "type": "point",
+    "key": 130,
+    "symbol": "m",
+    "content": "Chương trình máy tính, sưu tập dữ liệu."
+  },
+  {
+    "id": "point_147",
+    "type": "point",
+    "key": 147,
+    "symbol": "a",
+    "content": "Cuộc biểu diễn do công dân Việt Nam thực hiện tại Việt Nam hoặc nước ngoài;"
+  },
+  {
+    "id": "point_148",
+    "type": "point",
+    "key": 148,
+    "symbol": "b",
+    "content": "Cuộc biểu diễn do người nước ngoài thực hiện tại Việt Nam;"
+  },
+  {
+    "id": "point_149",
+    "type": "point",
+    "key": 149,
+    "symbol": "c",
+    "content": "Cuộc biểu diễn được định hình trên bản ghi âm, ghi hình được bảo hộ theo quy định tại Điều 30 của Luật này;"
+  },
+  {
+    "id": "point_150",
+    "type": "point",
+    "key": 150,
+    "symbol": "d",
+    "content": "Cuộc biểu diễn chưa được định hình trên bản ghi âm, ghi hình mà đã phát sóng được bảo hộ theo quy định tại Điều 31 của Luật này;"
+  },
+  {
+    "id": "point_153",
+    "type": "point",
+    "key": 153,
+    "symbol": "a",
+    "content": "Bản ghi âm, ghi hình của nhà sản xuất bản ghi âm, ghi hình có quốc tịch Việt Nam;"
+  },
+  {
+    "id": "point_154",
+    "type": "point",
+    "key": 154,
+    "symbol": "b",
+    "content": "Bản ghi âm, ghi hình của nhà sản xuất bản ghi âm, ghi hình được bảo hộ theo điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên."
+  },
+  {
+    "id": "point_156",
+    "type": "point",
+    "key": 156,
+    "symbol": "a",
+    "content": "Chương trình phát sóng, tín hiệu vệ tinh mang chương trình được mã hoá của tổ chức phát sóng có quốc tịch Việt Nam;"
+  },
+  {
+    "id": "point_157",
+    "type": "point",
+    "key": 157,
+    "symbol": "b",
+    "content": "Chương trình phát sóng, tín hiệu vệ tinh mang chương trình được mã hoá của tổ chức phát sóng được bảo hộ theo điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên."
+  },
+  {
+    "id": "point_176",
+    "type": "point",
+    "key": 176,
+    "symbol": "a",
+    "content": "Làm tác phẩm phái sinh;"
+  },
+  {
+    "id": "point_177",
+    "type": "point",
+    "key": 177,
+    "symbol": "b",
+    "content": "Biểu diễn tác phẩm trước công chúng trực tiếp hoặc gián tiếp thông qua các bản ghi âm, ghi hình hoặc bất kỳ phương tiện kỹ thuật nào tại địa điểm mà công chúng có thể tiếp cận được nhưng công chúng không thể tự do lựa chọn thời gian và từng phần tác phẩm;"
+  },
+  {
+    "id": "point_178",
+    "type": "point",
+    "key": 178,
+    "symbol": "c",
+    "content": "Sao chép trực tiếp hoặc gián tiếp toàn bộ hoặc một phần tác phẩm bằng bất kỳ phương tiện hay hình thức nào, trừ trường hợp quy định tại điểm a khoản 3 Điều này;"
+  },
+  {
+    "id": "point_179",
+    "type": "point",
+    "key": 179,
+    "symbol": "d",
+    "content": "Phân phối, nhập khẩu để phân phối đến công chúng thông qua bán hoặc hình thức chuyển giao quyền sở hữu khác đối với bản gốc, bản sao tác phẩm dưới dạng hữu hình, trừ trường hợp quy định tại điểm b khoản 3 Điều này;"
+  },
+  {
+    "id": "point_181",
+    "type": "point",
+    "key": 181,
+    "symbol": "e",
+    "content": "Cho thuê bản gốc hoặc bản sao tác phẩm điện ảnh, chương trình máy tính, trừ trường hợp chương trình máy tính đó không phải là đối tượng chính của việc cho thuê."
+  },
+  {
+    "id": "point_185",
+    "type": "point",
+    "key": 185,
+    "symbol": "a",
+    "content": "Sao chép tác phẩm chỉ để thực hiện các quyền khác theo quy định của Luật này; sao chép tạm thời theo một quy trình công nghệ, trong quá trình hoạt động của các thiết bị để truyền phát trong một mạng lưới giữa các bên thứ ba thông qua trung gian hoặc sử dụng hợp pháp tác phẩm, không có mục đích kinh tế độc lập và bản sao bị tự động xóa bỏ, không có khả năng phục hồi lại;"
+  },
+  {
+    "id": "point_186",
+    "type": "point",
+    "key": 186,
+    "symbol": "b",
+    "content": "Phân phối lần tiếp theo, nhập khẩu để phân phối đối với bản gốc, bản sao tác phẩm đã được chủ sở hữu quyền tác giả thực hiện hoặc cho phép thực hiện việc phân phối."
+  },
+  {
+    "id": "point_189",
+    "type": "point",
+    "key": 189,
+    "symbol": "a",
+    "content": "Biên kịch, đạo diễn được hưởng quyền quy định tại các khoản 1, 2 và 4 Điều 19 của Luật này;"
+  },
+  {
+    "id": "point_190",
+    "type": "point",
+    "key": 190,
+    "symbol": "b",
+    "content": "Quay phim, dựng phim, sáng tác âm nhạc, thiết kế mỹ thuật, thiết kế âm thanh, ánh sáng, kỹ xảo, diễn viên điện ảnh và những người thực hiện các công việc khác có tính sáng tạo đối với tác phẩm điện ảnh được hưởng quyền quy định tại khoản 2 Điều 19 của Luật này;"
+  },
+  {
+    "id": "point_191",
+    "type": "point",
+    "key": 191,
+    "symbol": "c",
+    "content": "Tổ chức, cá nhân đầu tư tài chính và cơ sở vật chất - kỹ thuật để sản xuất tác phẩm điện ảnh là chủ sở hữu các quyền quy định tại khoản 3 Điều 19 và khoản 1 Điều 20 của Luật này, trừ trường hợp có thỏa thuận khác bằng văn bản; có nghĩa vụ trả tiền bản quyền, các quyền lợi vật chất khác (nếu có) theo hợp đồng với những người quy định tại điểm a và điểm b khoản này;"
+  },
+  {
+    "id": "point_192",
+    "type": "point",
+    "key": 192,
+    "symbol": "d",
+    "content": "Tổ chức, cá nhân đầu tư tài chính và cơ sở vật chất - kỹ thuật để sản xuất tác phẩm điện ảnh có thể thỏa thuận với những người quy định tại điểm a khoản này về việc đặt tên, sửa đổi tác phẩm;"
+  },
+  {
+    "id": "point_195",
+    "type": "point",
+    "key": 195,
+    "symbol": "a",
+    "content": "Tác giả kịch bản sân khấu được hưởng quyền quy định tại các khoản 1, 2 và 4 Điều 19 của Luật này;"
+  },
+  {
+    "id": "point_196",
+    "type": "point",
+    "key": 196,
+    "symbol": "b",
+    "content": "Tác giả tác phẩm văn học, tác giả tác phẩm âm nhạc, đạo diễn sân khấu, chỉ huy âm nhạc, biên đạo múa, thiết kế sân khấu, phục trang và những người thực hiện các công việc khác có tính sáng tạo đối với tác phẩm sân khấu được hưởng quyền quy định tại khoản 2 Điều 19 của Luật này;"
+  },
+  {
+    "id": "point_197",
+    "type": "point",
+    "key": 197,
+    "symbol": "c",
+    "content": "Tổ chức, cá nhân đầu tư tài chính và cơ sở vật chất - kỹ thuật để xây dựng tác phẩm sân khấu là chủ sở hữu các quyền quy định tại khoản 3 Điều 19 và khoản 1 Điều 20 của Luật này, trừ trường hợp có thỏa thuận khác bằng văn bản; có nghĩa vụ trả tiền bản quyền, các quyền lợi vật chất khác (nếu có) theo hợp đồng với những người quy định tại điểm a và điểm b khoản này;"
+  },
+  {
+    "id": "point_198",
+    "type": "point",
+    "key": 198,
+    "symbol": "d",
+    "content": "Tổ chức, cá nhân đầu tư tài chính và cơ sở vật chất - kỹ thuật để xây dựng tác phẩm sân khấu có thể thỏa thuận với những người quy định tại điểm a khoản này về việc đặt tên, sửa đổi tác phẩm;"
+  },
+  {
+    "id": "point_207",
+    "type": "point",
+    "key": 207,
+    "symbol": "a",
+    "content": "Truyện, thơ, câu đố;"
+  },
+  {
+    "id": "point_208",
+    "type": "point",
+    "key": 208,
+    "symbol": "b",
+    "content": "Điệu hát, làn điệu âm nhạc;"
+  },
+  {
+    "id": "point_209",
+    "type": "point",
+    "key": 209,
+    "symbol": "c",
+    "content": "Điệu múa, vở diễn, nghi lễ và các trò chơi;"
+  },
+  {
+    "id": "point_210",
+    "type": "point",
+    "key": 210,
+    "symbol": "d",
+    "content": "Sản phẩm nghệ thuật đồ hoạ, hội hoạ, điêu khắc, nhạc cụ, hình mẫu kiến trúc và các loại hình nghệ thuật khác được thể hiện dưới bất kỳ hình thức vật chất nào."
+  },
+  {
+    "id": "point_216",
+    "type": "point",
+    "key": 216,
+    "symbol": "a",
+    "content": "Tự sao chép một bản để nghiên cứu khoa học, học tập của cá nhân và không nhằm mục đích thương mại. Quy định này không áp dụng trong trường hợp sao chép bằng thiết bị sao chép;"
+  },
+  {
+    "id": "point_217",
+    "type": "point",
+    "key": 217,
+    "symbol": "b",
+    "content": "Sao chép hợp lý một phần tác phẩm bằng thiết bị sao chép để nghiên cứu khoa học, học tập của cá nhân và không nhằm mục đích thương mại;"
+  },
+  {
+    "id": "point_218",
+    "type": "point",
+    "key": 218,
+    "symbol": "c",
+    "content": "Sử dụng hợp lý tác phẩm để minh họa trong bài giảng, ấn phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng nhằm mục đích giảng dạy. Việc sử dụng này có thể bao gồm việc cung cấp trong mạng máy tính nội bộ với điều kiện phải có các biện pháp kỹ thuật để bảo đảm chỉ người học và người dạy trong buổi học đó có thể tiếp cận tác phẩm này;"
+  },
+  {
+    "id": "point_219",
+    "type": "point",
+    "key": 219,
+    "symbol": "d",
+    "content": "Sử dụng tác phẩm trong hoạt động công vụ của cơ quan nhà nước;"
+  },
+  {
+    "id": "point_221",
+    "type": "point",
+    "key": 221,
+    "symbol": "e",
+    "content": "Sử dụng tác phẩm trong hoạt động thư viện không nhằm mục đích thương mại, bao gồm sao chép tác phẩm lưu trữ trong thư viện để bảo quản, với điều kiện bản sao này phải được đánh dấu là bản sao lưu trữ và giới hạn đối tượng tiếp cận theo quy định của pháp luật về thư viện, lưu trữ; sao chép hợp lý một phần tác phẩm bằng thiết bị sao chép cho người khác phục vụ nghiên cứu, học tập; sao chép hoặc truyền tác phẩm được lưu giữ để sử dụng liên thông thư viện thông qua mạng máy tính, với điều kiện số lượng người đọc tại cùng một thời điểm không vượt quá số lượng bản sao của tác phẩm do các thư viện nói trên nắm giữ, trừ trường hợp được chủ sở hữu quyền cho phép và không áp dụng trong trường hợp tác phẩm đã được cung cấp trên thị trường dưới dạng kỹ thuật số;"
+  },
+  {
+    "id": "point_222",
+    "type": "point",
+    "key": 222,
+    "symbol": "g",
+    "content": "Biểu diễn tác phẩm sân khấu, âm nhạc, múa và các loại hình biểu diễn nghệ thuật khác trong các buổi sinh hoạt văn hóa, hoạt động tuyên truyền cổ động không nhằm mục đích thương mại;"
+  },
+  {
+    "id": "point_223",
+    "type": "point",
+    "key": 223,
+    "symbol": "h",
+    "content": "Chụp ảnh, truyền hình tác phẩm mỹ thuật, kiến trúc, nhiếp ảnh, mỹ thuật ứng dụng được trưng bày tại nơi công cộng nhằm giới thiệu hình ảnh của tác phẩm đó, không nhằm mục đích thương mại;"
+  },
+  {
+    "id": "point_224",
+    "type": "point",
+    "key": 224,
+    "symbol": "i",
+    "content": "Nhập khẩu bản sao tác phẩm của người khác để sử dụng cá nhân, không nhằm mục đích thương mại;"
+  },
+  {
+    "id": "point_225",
+    "type": "point",
+    "key": 225,
+    "symbol": "k",
+    "content": "Sao chép bằng cách đăng tải lại trên báo, ấn phẩm định kỳ, phát sóng hoặc các hình thức truyền thông khác tới công chúng bài giảng, bài phát biểu, bài nói khác được trình bày trước công chúng trong phạm vi phù hợp với mục đích thông tin thời sự, trừ trường hợp tác giả tuyên bố giữ bản quyền;"
+  },
+  {
+    "id": "point_226",
+    "type": "point",
+    "key": 226,
+    "symbol": "l",
+    "content": "Chụp ảnh, ghi âm, ghi hình, phát sóng sự kiện nhằm mục đích đưa tin thời sự, trong đó có sử dụng tác phẩm được nghe thấy, nhìn thấy trong sự kiện đó;"
+  },
+  {
+    "id": "point_227",
+    "type": "point",
+    "key": 227,
+    "symbol": "m",
+    "content": "Người khuyết tật nhìn, người khuyết tật không có khả năng đọc chữ in và người khuyết tật khác không có khả năng tiếp cận tác phẩm để đọc theo cách thông thường (sau đây gọi là người khuyết tật), người nuôi dưỡng, chăm sóc cho người khuyết tật, tổ chức đáp ứng điều kiện theo quy định của Chính phủ sử dụng tác phẩm theo quy định tại Điều 25a của Luật này."
+  },
+  {
+    "id": "point_240",
+    "type": "point",
+    "key": 240,
+    "symbol": "a",
+    "content": "Tổ chức phát sóng sử dụng tác phẩm đã công bố, tác phẩm đã được chủ sở hữu quyền tác giả cho phép định hình trên bản ghi âm, ghi hình công bố nhằm mục đích thương mại để phát sóng có tài trợ, quảng cáo hoặc thu tiền dưới bất kỳ hình thức nào không phải xin phép nhưng phải trả tiền bản quyền cho chủ sở hữu quyền tác giả kể từ khi sử dụng. Mức tiền bản quyền và phương thức thanh toán do các bên thỏa thuận; trường hợp không đạt được thỏa thuận thì thực hiện theo quy định của Chính phủ."
+  },
+  {
+    "id": "point_242",
+    "type": "point",
+    "key": 242,
+    "symbol": "b",
+    "content": "Trường hợp tác phẩm đã được chủ sở hữu quyền tác giả cho phép định hình trên bản ghi âm, ghi hình công bố nhằm mục đích thương mại thì tổ chức, cá nhân sử dụng bản ghi âm, ghi hình này trong hoạt động kinh doanh, thương mại không phải xin phép nhưng phải trả tiền bản quyền cho chủ sở hữu quyền tác giả của tác phẩm đó theo thỏa thuận kể từ khi sử dụng; trường hợp không đạt được thỏa thuận thì thực hiện theo quy định của Chính phủ. Chính phủ quy định chi tiết các hoạt động kinh doanh, thương mại quy định tại điểm này."
+  },
+  {
+    "id": "point_250",
+    "type": "point",
+    "key": 250,
+    "symbol": "a",
+    "content": "Tác phẩm điện ảnh, nhiếp ảnh, mỹ thuật ứng dụng, tác phẩm khuyết danh có thời hạn bảo hộ là bảy mươi lăm năm, kể từ khi tác phẩm được công bố lần đầu tiên; đối với tác phẩm điện ảnh, nhiếp ảnh, mỹ thuật ứng dụng chưa được công bố trong thời hạn hai mươi lăm năm, kể từ khi tác phẩm được định hình thì thời hạn bảo hộ là một trăm năm, kể từ khi tác phẩm được định hình; đối với tác phẩm khuyết danh, khi các thông tin về tác giả xuất hiện thì thời hạn bảo hộ được tính theo quy định tại điểm b khoản này;"
+  },
+  {
+    "id": "point_251",
+    "type": "point",
+    "key": 251,
+    "symbol": "b",
+    "content": "Tác phẩm không thuộc loại hình quy định tại điểm a khoản này có thời hạn bảo hộ là suốt cuộc đời tác giả và năm mươi năm tiếp theo năm tác giả chết; trường hợp tác phẩm có đồng tác giả thì thời hạn bảo hộ chấm dứt vào năm thứ năm mươi sau năm đồng tác giả cuối cùng chết;"
+  },
+  {
+    "id": "point_252",
+    "type": "point",
+    "key": 252,
+    "symbol": "c",
+    "content": "Thời hạn bảo hộ quy định tại điểm a và điểm b khoản này chấm dứt vào thời điểm 24 giờ ngày 31 tháng 12 của năm chấm dứt thời hạn bảo hộ quyền tác giả."
+  },
+  {
+    "id": "point_269",
+    "type": "point",
+    "key": 269,
+    "symbol": "a",
+    "content": "Được giới thiệu tên khi biểu diễn, khi phát hành bản ghi âm, ghi hình, phát sóng cuộc biểu diễn;"
+  },
+  {
+    "id": "point_270",
+    "type": "point",
+    "key": 270,
+    "symbol": "b",
+    "content": "Bảo vệ sự toàn vẹn của hình tượng biểu diễn không cho người khác xuyên tạc; không cho người khác sửa đổi, cắt xén dưới bất kỳ hình thức nào gây phương hại đến danh dự và uy tín của người biểu diễn."
+  },
+  {
+    "id": "point_272",
+    "type": "point",
+    "key": 272,
+    "symbol": "a",
+    "content": "Định hình cuộc biểu diễn trực tiếp của mình trên bản ghi âm, ghi hình;"
+  },
+  {
+    "id": "point_273",
+    "type": "point",
+    "key": 273,
+    "symbol": "b",
+    "content": "Sao chép trực tiếp hoặc gián tiếp toàn bộ hoặc một phần cuộc biểu diễn của mình đã được định hình trên bản ghi âm, ghi hình bằng bất kỳ phương tiện hay hình thức nào, trừ trường hợp quy định tại điểm a khoản 5 Điều này;"
+  },
+  {
+    "id": "point_274",
+    "type": "point",
+    "key": 274,
+    "symbol": "c",
+    "content": "Phát sóng, truyền đạt đến công chúng cuộc biểu diễn chưa được định hình của mình theo cách mà công chúng có thể tiếp cận được, trừ trường hợp cuộc biểu diễn đó nhằm mục đích phát sóng;"
+  },
+  {
+    "id": "point_275",
+    "type": "point",
+    "key": 275,
+    "symbol": "d",
+    "content": "Phân phối, nhập khẩu để phân phối đến công chúng thông qua bán hoặc hình thức chuyển giao quyền sở hữu khác đối với bản gốc, bản sao bản định hình cuộc biểu diễn của mình dưới dạng hữu hình, trừ trường hợp quy định tại điểm b khoản 5 Điều này;"
+  },
+  {
+    "id": "point_277",
+    "type": "point",
+    "key": 277,
+    "symbol": "e",
+    "content": "Phát sóng, truyền đạt đến công chúng bản định hình cuộc biểu diễn của mình, bao gồm cả cung cấp đến công chúng bản định hình cuộc biểu diễn theo cách mà công chúng có thể tiếp cận được tại địa điểm và thời gian do họ lựa chọn."
+  },
+  {
+    "id": "point_280",
+    "type": "point",
+    "key": 280,
+    "symbol": "a",
+    "content": "Sao chép cuộc biểu diễn chỉ để thực hiện các quyền khác theo quy định của Luật này; sao chép tạm thời theo một quy trình công nghệ, trong quá trình hoạt động của các thiết bị để truyền phát trong một mạng lưới giữa các bên thứ ba thông qua trung gian hoặc sử dụng hợp pháp cuộc biểu diễn của mình đã được định hình trên bản ghi âm, ghi hình, không có mục đích kinh tế độc lập và bản sao bị tự động xóa bỏ, không có khả năng phục hồi lại;"
+  },
+  {
+    "id": "point_281",
+    "type": "point",
+    "key": 281,
+    "symbol": "b",
+    "content": "Phân phối lần tiếp theo, nhập khẩu để phân phối đối với bản gốc, bản sao bản định hình cuộc biểu diễn đã được chủ sở hữu quyền thực hiện hoặc cho phép thực hiện việc phân phối."
+  },
+  {
+    "id": "point_284",
+    "type": "point",
+    "key": 284,
+    "symbol": "a",
+    "content": "Sao chép toàn bộ hoặc một phần bản ghi âm, ghi hình của mình bằng bất kỳ phương tiện hay hình thức nào, trừ trường hợp quy định tại điểm a khoản 3 Điều này;"
+  },
+  {
+    "id": "point_285",
+    "type": "point",
+    "key": 285,
+    "symbol": "b",
+    "content": "Phân phối, nhập khẩu để phân phối đến công chúng thông qua bán hoặc hình thức chuyển giao quyền sở hữu khác đối với bản gốc, bản sao bản ghi âm, ghi hình của mình dưới dạng hữu hình, trừ trường hợp quy định tại điểm b khoản 3 Điều này;"
+  },
+  {
+    "id": "point_286",
+    "type": "point",
+    "key": 286,
+    "symbol": "c",
+    "content": "Cho thuê thương mại tới công chúng bản gốc, bản sao bản ghi âm, ghi hình của mình, kể cả sau khi được phân phối bởi nhà sản xuất hoặc với sự cho phép của nhà sản xuất;"
+  },
+  {
+    "id": "point_287",
+    "type": "point",
+    "key": 287,
+    "symbol": "d",
+    "content": "Phát sóng, truyền đạt đến công chúng bản ghi âm, ghi hình của mình, bao gồm cả cung cấp tới công chúng bản ghi âm, ghi hình theo cách mà công chúng có thể tiếp cận tại địa điểm và thời gian do họ lựa chọn."
+  },
+  {
+    "id": "point_290",
+    "type": "point",
+    "key": 290,
+    "symbol": "a",
+    "content": "Sao chép bản ghi âm, ghi hình chỉ để thực hiện các quyền khác theo quy định của Luật này; sao chép tạm thời theo một quy trình công nghệ, trong quá trình hoạt động của các thiết bị để truyền phát trong một mạng lưới giữa các bên thứ ba thông qua trung gian hoặc sử dụng hợp pháp bản ghi âm, ghi hình, không có mục đích kinh tế độc lập và bản sao bị tự động xóa bỏ, không có khả năng phục hồi lại;"
+  },
+  {
+    "id": "point_291",
+    "type": "point",
+    "key": 291,
+    "symbol": "b",
+    "content": "Phân phối lần tiếp theo, nhập khẩu để phân phối đối với bản gốc, bản sao bản ghi âm, ghi hình đã được chủ sở hữu quyền thực hiện hoặc cho phép thực hiện việc phân phối."
+  },
+  {
+    "id": "point_294",
+    "type": "point",
+    "key": 294,
+    "symbol": "a",
+    "content": "Phát sóng, tái phát sóng chương trình phát sóng của mình;"
+  },
+  {
+    "id": "point_295",
+    "type": "point",
+    "key": 295,
+    "symbol": "b",
+    "content": "Sao chép trực tiếp hoặc gián tiếp toàn bộ hoặc một phần bản định hình chương trình phát sóng của mình bằng bất kỳ phương tiện hay hình thức nào, trừ trường hợp quy định tại điểm a khoản 3 Điều này;"
+  },
+  {
+    "id": "point_296",
+    "type": "point",
+    "key": 296,
+    "symbol": "c",
+    "content": "Định hình chương trình phát sóng của mình;"
+  },
+  {
+    "id": "point_297",
+    "type": "point",
+    "key": 297,
+    "symbol": "d",
+    "content": "Phân phối, nhập khẩu để phân phối đến công chúng thông qua bán hoặc hình thức chuyển giao quyền sở hữu khác đối với bản định hình chương trình phát sóng của mình dưới dạng hữu hình, trừ trường hợp quy định tại điểm b khoản 3 Điều này."
+  },
+  {
+    "id": "point_300",
+    "type": "point",
+    "key": 300,
+    "symbol": "a",
+    "content": "Sao chép chương trình phát sóng chỉ để thực hiện các quyền khác theo quy định của Luật này; sao chép tạm thời theo một quy trình công nghệ, trong quá trình hoạt động của các thiết bị để truyền phát trong một mạng lưới giữa các bên thứ ba thông qua trung gian hoặc sử dụng hợp pháp chương trình phát sóng, không có mục đích kinh tế độc lập và bản sao bị tự động xóa bỏ, không có khả năng phục hồi lại;"
+  },
+  {
+    "id": "point_301",
+    "type": "point",
+    "key": 301,
+    "symbol": "b",
+    "content": "Phân phối lần tiếp theo, nhập khẩu để phân phối đối với bản định hình chương trình phát sóng đã được chủ sở hữu quyền thực hiện hoặc cho phép thực hiện việc phân phối."
+  },
+  {
+    "id": "point_304",
+    "type": "point",
+    "key": 304,
+    "symbol": "a",
+    "content": "Ghi âm, ghi hình trực tiếp một phần cuộc biểu diễn để giảng dạy không nhằm mục đích thương mại hoặc để đưa tin thời sự;"
+  },
+  {
+    "id": "point_305",
+    "type": "point",
+    "key": 305,
+    "symbol": "b",
+    "content": "Tự sao chép hoặc hỗ trợ người khuyết tật sao chép một phần cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng nhằm mục đích nghiên cứu khoa học, học tập của cá nhân và không nhằm mục đích thương mại;"
+  },
+  {
+    "id": "point_306",
+    "type": "point",
+    "key": 306,
+    "symbol": "c",
+    "content": "Sao chép hợp lý một phần cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng để giảng dạy trực tiếp của cá nhân và không nhằm mục đích thương mại, trừ trường hợp cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng này đã được công bố để giảng dạy;"
+  },
+  {
+    "id": "point_307",
+    "type": "point",
+    "key": 307,
+    "symbol": "d",
+    "content": "Trích dẫn hợp lý nhằm mục đích đưa tin thời sự;"
+  },
+  {
+    "id": "point_313",
+    "type": "point",
+    "key": 313,
+    "symbol": "a",
+    "content": "Tổ chức, cá nhân sử dụng bản ghi âm, ghi hình đã công bố nhằm mục đích thương mại để phát sóng có tài trợ, quảng cáo hoặc thu tiền dưới bất kỳ hình thức nào không phải xin phép nhưng phải trả tiền bản quyền cho người biểu diễn, nhà sản xuất bản ghi âm, ghi hình, tổ chức phát sóng kể từ khi sử dụng. Mức tiền bản quyền và phương thức thanh toán do các bên thỏa thuận; trường hợp không đạt được thỏa thuận thì thực hiện theo quy định của Chính phủ."
+  },
+  {
+    "id": "point_315",
+    "type": "point",
+    "key": 315,
+    "symbol": "b",
+    "content": "Tổ chức, cá nhân sử dụng bản ghi âm, ghi hình đã công bố nhằm mục đích thương mại trong hoạt động kinh doanh, thương mại không phải xin phép nhưng phải trả tiền bản quyền theo thỏa thuận cho người biểu diễn, nhà sản xuất bản ghi âm, ghi hình, tổ chức phát sóng kể từ khi sử dụng; trường hợp không đạt được thỏa thuận thì thực hiện theo quy định của Chính phủ. Chính phủ quy định chi tiết các hoạt động kinh doanh, thương mại quy định tại điểm này."
+  },
+  {
+    "id": "point_354",
+    "type": "point",
+    "key": 354,
+    "symbol": "a",
+    "content": "Tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng được sáng tạo do cơ quan sử dụng ngân sách nhà nước đặt hàng, giao nhiệm vụ, đấu thầu;"
+  },
+  {
+    "id": "point_355",
+    "type": "point",
+    "key": 355,
+    "symbol": "b",
+    "content": "Tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng được chủ sở hữu quyền tác giả, chủ sở hữu quyền liên quan, đồng chủ sở hữu quyền tác giả, đồng chủ sở hữu quyền liên quan chuyển giao quyền tác giả, quyền liên quan cho Nhà nước;"
+  },
+  {
+    "id": "point_356",
+    "type": "point",
+    "key": 356,
+    "symbol": "c",
+    "content": "Tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng trong thời hạn bảo hộ mà chủ sở hữu quyền tác giả, chủ sở hữu quyền liên quan, đồng chủ sở hữu quyền tác giả, đồng chủ sở hữu quyền liên quan chết không có người thừa kế; người thừa kế từ chối nhận di sản hoặc không được quyền hưởng di sản."
+  },
+  {
+    "id": "point_358",
+    "type": "point",
+    "key": 358,
+    "symbol": "a",
+    "content": "Tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng mà không thể tìm được hoặc không xác định được chủ sở hữu quyền tác giả, chủ sở hữu quyền liên quan, đồng chủ sở hữu quyền tác giả, đồng chủ sở hữu quyền liên quan theo quy định của Luật này;"
+  },
+  {
+    "id": "point_359",
+    "type": "point",
+    "key": 359,
+    "symbol": "b",
+    "content": "Tác phẩm khuyết danh cho đến khi danh tính của tác giả, đồng tác giả, chủ sở hữu quyền tác giả, đồng chủ sở hữu quyền tác giả được xác định, trừ trường hợp quy định tại khoản 2 Điều 41 của Luật này."
+  },
+  {
+    "id": "point_369",
+    "type": "point",
+    "key": 369,
+    "symbol": "a",
+    "content": "Người biểu diễn sử dụng thời gian, đầu tư tài chính và cơ sở vật chất - kỹ thuật của mình để thực hiện cuộc biểu diễn là chủ sở hữu quyền đối với cuộc biểu diễn đó, trừ trường hợp có thỏa thuận khác với bên liên quan;"
+  },
+  {
+    "id": "point_370",
+    "type": "point",
+    "key": 370,
+    "symbol": "b",
+    "content": "Nhà sản xuất bản ghi âm, ghi hình sử dụng thời gian, đầu tư tài chính và cơ sở vật chất - kỹ thuật của mình để sản xuất bản ghi âm, ghi hình là chủ sở hữu quyền đối với bản ghi âm, ghi hình đó, trừ trường hợp có thỏa thuận khác với bên liên quan;"
+  },
+  {
+    "id": "point_371",
+    "type": "point",
+    "key": 371,
+    "symbol": "c",
+    "content": "Tổ chức phát sóng là chủ sở hữu quyền đối với chương trình phát sóng của mình, trừ trường hợp có thỏa thuận khác với bên liên quan."
+  },
+  {
+    "id": "point_390",
+    "type": "point",
+    "key": 390,
+    "symbol": "a",
+    "content": "Tên và địa chỉ đầy đủ của bên chuyển nhượng và bên được chuyển nhượng;"
+  },
+  {
+    "id": "point_391",
+    "type": "point",
+    "key": 391,
+    "symbol": "b",
+    "content": "Căn cứ chuyển nhượng;"
+  },
+  {
+    "id": "point_392",
+    "type": "point",
+    "key": 392,
+    "symbol": "c",
+    "content": "Giá, phương thức thanh toán;"
+  },
+  {
+    "id": "point_393",
+    "type": "point",
+    "key": 393,
+    "symbol": "d",
+    "content": "Quyền và nghĩa vụ của các bên;"
+  },
+  {
+    "id": "point_405",
+    "type": "point",
+    "key": 405,
+    "symbol": "a",
+    "content": "Tên và địa chỉ đầy đủ của bên chuyển quyền và bên được chuyển quyền;"
+  },
+  {
+    "id": "point_406",
+    "type": "point",
+    "key": 406,
+    "symbol": "b",
+    "content": "Căn cứ chuyển quyền;"
+  },
+  {
+    "id": "point_407",
+    "type": "point",
+    "key": 407,
+    "symbol": "c",
+    "content": "Phạm vi chuyển giao quyền;"
+  },
+  {
+    "id": "point_408",
+    "type": "point",
+    "key": 408,
+    "symbol": "d",
+    "content": "Giá, phương thức thanh toán;"
+  },
+  {
+    "id": "point_410",
+    "type": "point",
+    "key": 410,
+    "symbol": "e",
+    "content": "Trách nhiệm do vi phạm hợp đồng."
+  },
+  {
+    "id": "point_423",
+    "type": "point",
+    "key": 423,
+    "symbol": "a",
+    "content": "Tờ khai đăng ký quyền tác giả, đăng ký quyền liên quan."
+  },
+  {
+    "id": "point_426",
+    "type": "point",
+    "key": 426,
+    "symbol": "b",
+    "content": "Hai bản sao tác phẩm đăng ký quyền tác giả hoặc hai bản sao bản định hình đối tượng đăng ký quyền liên quan;"
+  },
+  {
+    "id": "point_427",
+    "type": "point",
+    "key": 427,
+    "symbol": "c",
+    "content": "Giấy ủy quyền, nếu người nộp hồ sơ đăng ký quyền tác giả, đăng ký quyền liên quan là người được ủy quyền;"
+  },
+  {
+    "id": "point_428",
+    "type": "point",
+    "key": 428,
+    "symbol": "d",
+    "content": "Tài liệu chứng minh là chủ sở hữu quyền do tự sáng tạo hoặc do giao nhiệm vụ sáng tạo, giao kết hợp đồng sáng tạo, được thừa kế, được chuyển giao quyền;"
+  },
+  {
+    "id": "point_430",
+    "type": "point",
+    "key": 430,
+    "symbol": "e",
+    "content": "Văn bản đồng ý của các đồng chủ sở hữu, nếu quyền tác giả, quyền liên quan thuộc sở hữu chung."
+  },
+  {
+    "id": "point_451",
+    "type": "point",
+    "key": 451,
+    "symbol": "a",
+    "content": "Bản án, quyết định có hiệu lực của Tòa án hoặc quyết định của cơ quan nhà nước có thẩm quyền xử lý hành vi xâm phạm quyền sở hữu trí tuệ quy định tại Điều 200 của Luật này về việc hủy bỏ hiệu lực Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan;"
+  },
+  {
+    "id": "point_452",
+    "type": "point",
+    "key": 452,
+    "symbol": "b",
+    "content": "Văn bản của tổ chức, cá nhân đã được cấp Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan đề nghị hủy bỏ hiệu lực Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan đã được cấp."
+  },
+  {
+    "id": "point_460",
+    "type": "point",
+    "key": 460,
+    "symbol": "a",
+    "content": "Thực hiện việc quản lý quyền tác giả, quyền liên quan; đàm phán cấp phép, thu và phân chia tiền bản quyền, các quyền lợi vật chất khác từ việc cho phép khai thác các quyền được ủy quyền;"
+  },
+  {
+    "id": "point_461",
+    "type": "point",
+    "key": 461,
+    "symbol": "b",
+    "content": "Bảo vệ quyền, lợi ích hợp pháp của thành viên; tổ chức hòa giải khi có tranh chấp."
+  },
+  {
+    "id": "point_463",
+    "type": "point",
+    "key": 463,
+    "symbol": "a",
+    "content": "Bảo đảm công khai, minh bạch trong hoạt động quản lý, điều hành của tổ chức đại diện tập thể quyền tác giả, quyền liên quan với cơ quan nhà nước có thẩm quyền; tác giả, chủ sở hữu quyền tác giả, chủ sở hữu quyền liên quan đã ủy quyền; tổ chức, cá nhân khai thác, sử dụng;"
+  },
+  {
+    "id": "point_464",
+    "type": "point",
+    "key": 464,
+    "symbol": "b",
+    "content": "Xây dựng danh mục tác giả, chủ sở hữu quyền tác giả, chủ sở hữu quyền liên quan đã ủy quyền; tác phẩm, cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng mà tổ chức đại diện tập thể quyền tác giả, quyền liên quan đang quản lý; phạm vi ủy quyền; hiệu lực hợp đồng ủy quyền; kế hoạch và kết quả hoạt động thu, phân chia tiền bản quyền;"
+  },
+  {
+    "id": "point_465",
+    "type": "point",
+    "key": 465,
+    "symbol": "c",
+    "content": "Xây dựng biểu mức và phương thức thanh toán tiền bản quyền, trình Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch phê duyệt. Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch phê duyệt biểu mức và phương thức thanh toán tiền bản quyền căn cứ vào các nguyên tắc quy định tại khoản 3 Điều 44a của Luật này;"
+  },
+  {
+    "id": "point_466",
+    "type": "point",
+    "key": 466,
+    "symbol": "d",
+    "content": "Thu, phân chia tiền bản quyền theo quy định tại điều lệ của tổ chức và văn bản ủy quyền của tác giả, chủ sở hữu quyền tác giả, chủ sở hữu quyền liên quan có thỏa thuận về mức hoặc tỷ lệ phần trăm, phương thức và thời gian phân chia tiền bản quyền; theo nguyên tắc công khai, minh bạch theo quy định của pháp luật."
+  },
+  {
+    "id": "point_469",
+    "type": "point",
+    "key": 469,
+    "symbol": "e",
+    "content": "Phân chia tiền bản quyền thu được từ việc cấp phép khai thác, sử dụng cho tác giả, chủ sở hữu quyền tác giả, chủ sở hữu quyền liên quan sau khi trừ chi phí quy định tại điểm đ khoản này;"
+  },
+  {
+    "id": "point_470",
+    "type": "point",
+    "key": 470,
+    "symbol": "g",
+    "content": "Báo cáo hằng năm và đột xuất về hoạt động đại diện tập thể cho cơ quan nhà nước có thẩm quyền; chịu sự thanh tra, kiểm tra của cơ quan nhà nước có thẩm quyền;"
+  },
+  {
+    "id": "point_471",
+    "type": "point",
+    "key": 471,
+    "symbol": "h",
+    "content": "Được thực hiện các hoạt động hỗ trợ phát triển văn hóa, khuyến khích sáng tạo và các hoạt động xã hội khác;"
+  },
+  {
+    "id": "point_472",
+    "type": "point",
+    "key": 472,
+    "symbol": "i",
+    "content": "Hợp tác, ký kết các thỏa thuận đại diện có đi có lại với các tổ chức tương ứng của tổ chức quốc tế và của các quốc gia trong việc bảo vệ quyền tác giả, quyền liên quan;"
+  },
+  {
+    "id": "point_473",
+    "type": "point",
+    "key": 473,
+    "symbol": "k",
+    "content": "Thiết lập cơ cấu tổ chức bộ máy của tổ chức đại diện tập thể quyền tác giả, quyền liên quan, bảo đảm các tác giả, chủ sở hữu quyền tác giả, chủ sở hữu quyền liên quan đã ủy quyền được quyền ứng cử, bầu cử vào các chức danh lãnh đạo, quản lý, kiểm soát của tổ chức."
+  },
+  {
+    "id": "point_481",
+    "type": "point",
+    "key": 481,
+    "symbol": "a",
+    "content": "Tư vấn những vấn đề có liên quan đến quy định của pháp luật về quyền tác giả, quyền liên quan;"
+  },
+  {
+    "id": "point_482",
+    "type": "point",
+    "key": 482,
+    "symbol": "b",
+    "content": "Đại diện cho tác giả, chủ sở hữu quyền tác giả, chủ sở hữu quyền liên quan tiến hành thủ tục nộp đơn đăng ký quyền tác giả, quyền liên quan theo uỷ quyền;"
+  },
+  {
+    "id": "point_483",
+    "type": "point",
+    "key": 483,
+    "symbol": "c",
+    "content": "Tham gia các quan hệ pháp luật khác về quyền tác giả, quyền liên quan, bảo vệ quyền và lợi ích hợp pháp của tác giả, chủ sở hữu quyền tác giả, chủ sở hữu quyền liên quan theo uỷ quyền."
+  },
+  {
+    "id": "point_492",
+    "type": "point",
+    "key": 492,
+    "symbol": "a",
+    "content": "Có tính mới;"
+  },
+  {
+    "id": "point_493",
+    "type": "point",
+    "key": 493,
+    "symbol": "b",
+    "content": "Có trình độ sáng tạo;"
+  },
+  {
+    "id": "point_494",
+    "type": "point",
+    "key": 494,
+    "symbol": "c",
+    "content": "Có khả năng áp dụng công nghiệp."
+  },
+  {
+    "id": "point_496",
+    "type": "point",
+    "key": 496,
+    "symbol": "a",
+    "content": "Có tính mới;"
+  },
+  {
+    "id": "point_497",
+    "type": "point",
+    "key": 497,
+    "symbol": "b",
+    "content": "Có khả năng áp dụng công nghiệp."
+  },
+  {
+    "id": "point_509",
+    "type": "point",
+    "key": 509,
+    "symbol": "a",
+    "content": "Bị bộc lộ công khai dưới hình thức sử dụng, mô tả bằng văn bản hoặc bất kỳ hình thức nào khác ở trong nước hoặc ở nước ngoài trước ngày nộp đơn đăng ký sáng chế hoặc trước ngày ưu tiên trong trường hợp đơn đăng ký sáng chế được hưởng quyền ưu tiên;"
+  },
+  {
+    "id": "point_510",
+    "type": "point",
+    "key": 510,
+    "symbol": "b",
+    "content": "Bị bộc lộ trong đơn đăng ký sáng chế khác có ngày nộp đơn hoặc ngày ưu tiên sớm hơn nhưng được công bố vào hoặc sau ngày nộp đơn hoặc ngày ưu tiên của đơn đăng ký sáng chế đó."
+  },
+  {
+    "id": "point_536",
+    "type": "point",
+    "key": 536,
+    "symbol": "a",
+    "content": "Kiểu dáng công nghiệp bị người khác công bố nhưng không được phép của người có quyền đăng ký quy định tại Điều 86, Điều 86a[71] của Luật này;"
+  },
+  {
+    "id": "point_537",
+    "type": "point",
+    "key": 537,
+    "symbol": "b",
+    "content": "Kiểu dáng công nghiệp được người có quyền đăng ký quy định tại Điều 86, Điều 86a[72] của Luật này công bố dưới dạng báo cáo khoa học;"
+  },
+  {
+    "id": "point_538",
+    "type": "point",
+    "key": 538,
+    "symbol": "c",
+    "content": "Kiểu dáng công nghiệp được người có quyền đăng ký quy định tại Điều 86, Điều 86a[73] của Luật này trưng bày tại cuộc triển lãm quốc gia của Việt Nam hoặc tại cuộc triển lãm quốc tế chính thức hoặc được thừa nhận là chính thức."
+  },
+  {
+    "id": "point_555",
+    "type": "point",
+    "key": 555,
+    "symbol": "a",
+    "content": "Là kết quả lao động sáng tạo của chính tác giả;"
+  },
+  {
+    "id": "point_556",
+    "type": "point",
+    "key": 556,
+    "symbol": "b",
+    "content": "Chưa được những người sáng tạo thiết kế bố trí và những nhà sản xuất mạch tích hợp bán dẫn biết đến một cách rộng rãi tại thời điểm tạo ra thiết kế bố trí đó."
+  },
+  {
+    "id": "point_580",
+    "type": "point",
+    "key": 580,
+    "symbol": "a",
+    "content": "[79] Hình và hình hình học đơn giản, chữ số, chữ cái, chữ thuộc ngôn ngữ không thông dụng, trừ trường hợp các dấu hiệu này đã được sử dụng và thừa nhận rộng rãi với danh nghĩa một nhãn hiệu trước ngày nộp đơn;"
+  },
+  {
+    "id": "point_581",
+    "type": "point",
+    "key": 581,
+    "symbol": "b",
+    "content": "[80] Dấu hiệu, biểu tượng quy ước, hình vẽ, tên gọi thông thường của hàng hóa, dịch vụ bằng bất kỳ ngôn ngữ nào, hình dạng thông thường của hàng hóa hoặc một phần của hàng hóa, hình dạng thông thường của bao bì hoặc vật chứa hàng hóa đã được sử dụng thường xuyên và thừa nhận rộng rãi trước ngày nộp đơn;"
+  },
+  {
+    "id": "point_582",
+    "type": "point",
+    "key": 582,
+    "symbol": "c",
+    "content": "[81] Dấu hiệu chỉ thời gian, địa điểm, phương pháp sản xuất, chủng loại, số lượng, chất lượng, tính chất, thành phần, công dụng, giá trị hoặc các đặc tính khác mang tính mô tả hàng hóa, dịch vụ hoặc dấu hiệu làm gia tăng giá trị đáng kể cho hàng hóa, trừ trường hợp dấu hiệu đó đã đạt được khả năng phân biệt thông qua quá trình sử dụng trước ngày nộp đơn;"
+  },
+  {
+    "id": "point_583",
+    "type": "point",
+    "key": 583,
+    "symbol": "d",
+    "content": "Dấu hiệu mô tả hình thức pháp lý, lĩnh vực kinh doanh của chủ thể kinh doanh;"
+  },
+  {
+    "id": "point_585",
+    "type": "point",
+    "key": 585,
+    "symbol": "e",
+    "content": "[83] Dấu hiệu trùng hoặc tương tự đến mức gây nhầm lẫn với nhãn hiệu của tổ chức, cá nhân khác được bảo hộ cho hàng hóa, dịch vụ trùng hoặc tương tự trên cơ sở đơn đăng ký có ngày nộp đơn hoặc ngày ưu tiên sớm hơn trong trường hợp đơn đăng ký được hưởng quyền ưu tiên, kể cả đơn đăng ký nhãn hiệu được nộp theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên, trừ trường hợp đăng ký nhãn hiệu đó bị chấm dứt hiệu lực theo quy định tại điểm d khoản 1 Điều 95 hoặc bị hủy bỏ hiệu lực theo quy định tại Điều 96 theo thủ tục quy định tại điểm b khoản 3 Điều 117 của Luật này;"
+  },
+  {
+    "id": "point_586",
+    "type": "point",
+    "key": 586,
+    "symbol": "g",
+    "content": "Dấu hiệu trùng hoặc tương tự đến mức gây nhầm lẫn với nhãn hiệu của người khác đã được sử dụng và thừa nhận rộng rãi cho hàng hoá, dịch vụ trùng hoặc tương tự từ trước ngày nộp đơn hoặc ngày ưu tiên trong trường hợp đơn được hưởng quyền ưu tiên;"
+  },
+  {
+    "id": "point_587",
+    "type": "point",
+    "key": 587,
+    "symbol": "h",
+    "content": "[84] Dấu hiệu trùng hoặc tương tự đến mức gây nhầm lẫn với nhãn hiệu của tổ chức, cá nhân khác đã được bảo hộ cho hàng hóa, dịch vụ trùng hoặc tương tự mà đăng ký nhãn hiệu đó đã chấm dứt hiệu lực chưa quá ba năm, trừ trường hợp đăng ký nhãn hiệu đó bị chấm dứt hiệu lực theo quy định tại điểm d khoản 1 Điều 95 theo thủ tục quy định tại điểm b khoản 3 Điều 117 của Luật này;"
+  },
+  {
+    "id": "point_588",
+    "type": "point",
+    "key": 588,
+    "symbol": "i",
+    "content": "[85] Dấu hiệu trùng hoặc tương tự đến mức gây nhầm lẫn với nhãn hiệu được coi là nhãn hiệu nổi tiếng của người khác trước ngày nộp đơn đăng ký cho hàng hóa, dịch vụ trùng hoặc tương tự với hàng hóa, dịch vụ mang nhãn hiệu nổi tiếng hoặc đăng ký cho hàng hóa, dịch vụ không tương tự, nếu việc sử dụng dấu hiệu đó có thể làm ảnh hưởng đến khả năng phân biệt của nhãn hiệu nổi tiếng hoặc việc đăng ký nhãn hiệu nhằm lợi dụng uy tín của nhãn hiệu nổi tiếng;"
+  },
+  {
+    "id": "point_589",
+    "type": "point",
+    "key": 589,
+    "symbol": "k",
+    "content": "Dấu hiệu trùng hoặc tương tự với tên thương mại đang được sử dụng của người khác, nếu việc sử dụng dấu hiệu đó có thể gây nhầm lẫn cho người tiêu dùng về nguồn gốc hàng hoá, dịch vụ;"
+  },
+  {
+    "id": "point_590",
+    "type": "point",
+    "key": 590,
+    "symbol": "l",
+    "content": "Dấu hiệu trùng hoặc tương tự với chỉ dẫn địa lý đang được bảo hộ nếu việc sử dụng dấu hiệu đó có thể làm cho người tiêu dùng hiểu sai lệch về nguồn gốc địa lý của hàng hoá;"
+  },
+  {
+    "id": "point_591",
+    "type": "point",
+    "key": 591,
+    "symbol": "m",
+    "content": "Dấu hiệu trùng với chỉ dẫn địa lý hoặc có chứa chỉ dẫn địa lý hoặc được dịch nghĩa, phiên âm từ chỉ dẫn địa lý đang được bảo hộ cho rượu vang, rượu mạnh nếu dấu hiệu được đăng ký để sử dụng cho rượu vang, rượu mạnh không có nguồn gốc xuất xứ từ khu vực địa lý mang chỉ dẫn địa lý đó;"
+  },
+  {
+    "id": "point_592",
+    "type": "point",
+    "key": 592,
+    "symbol": "n",
+    "content": "[86] Dấu hiệu trùng hoặc không khác biệt đáng kể với kiểu dáng công nghiệp của người khác đã hoặc đang được bảo hộ trên cơ sở đơn đăng ký kiểu dáng công nghiệp có ngày nộp đơn hoặc ngày ưu tiên sớm hơn so với ngày nộp đơn, ngày ưu tiên của đơn đăng ký nhãn hiệu;"
+  },
+  {
+    "id": "point_593",
+    "type": "point",
+    "key": 593,
+    "symbol": "o",
+    "content": "[87] Dấu hiệu trùng hoặc tương tự đến mức gây nhầm lẫn với tên giống cây trồng đã hoặc đang được bảo hộ tại Việt Nam nếu dấu hiệu đó đăng ký cho hàng hóa là giống cây trồng cùng loài hoặc thuộc loài tương tự hoặc sản phẩm thu hoạch từ giống cây trồng;"
+  },
+  {
+    "id": "point_594",
+    "type": "point",
+    "key": 594,
+    "symbol": "p",
+    "content": "[88] Dấu hiệu trùng hoặc tương tự đến mức gây nhầm lẫn với tên gọi, hình ảnh của nhân vật, hình tượng trong tác phẩm thuộc phạm vi bảo hộ quyền tác giả của người khác đã được biết đến một cách rộng rãi trước ngày nộp đơn, trừ trường hợp được phép của chủ sở hữu tác phẩm đó."
+  },
+  {
+    "id": "point_620",
+    "type": "point",
+    "key": 620,
+    "symbol": "a",
+    "content": "Sản phẩm mang chỉ dẫn địa lý có nguồn gốc địa lý từ khu vực, địa phương, vùng lãnh thổ hoặc quốc gia tương ứng với chỉ dẫn địa lý;"
+  },
+  {
+    "id": "point_621",
+    "type": "point",
+    "key": 621,
+    "symbol": "b",
+    "content": "Sản phẩm mang chỉ dẫn địa lý có danh tiếng, chất lượng hoặc đặc tính chủ yếu do điều kiện địa lý của khu vực, địa phương, vùng lãnh thổ hoặc quốc gia tương ứng với chỉ dẫn địa lý đó quyết định."
+  },
+  {
+    "id": "point_660",
+    "type": "point",
+    "key": 660,
+    "symbol": "a",
+    "content": "Tác giả tạo ra sáng chế, kiểu dáng công nghiệp, thiết kế bố trí bằng công sức và chi phí của mình;"
+  },
+  {
+    "id": "point_661",
+    "type": "point",
+    "key": 661,
+    "symbol": "b",
+    "content": "Tổ chức, cá nhân đầu tư kinh phí, phương tiện vật chất cho tác giả dưới hình thức giao việc, thuê việc, tổ chức, cá nhân được giao quản lý nguồn gen cung cấp nguồn gen, tri thức truyền thống về nguồn gen theo hợp đồng tiếp cận nguồn gen và chia sẻ lợi ích, trừ trường hợp các bên có thỏa thuận khác hoặc trường hợp quy định tại Điều 86a của Luật này."
+  },
+  {
+    "id": "point_668",
+    "type": "point",
+    "key": 668,
+    "symbol": "a",
+    "content": "Trường hợp nhiệm vụ khoa học và công nghệ sử dụng toàn bộ ngân sách nhà nước, quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí thuộc về Nhà nước;"
+  },
+  {
+    "id": "point_669",
+    "type": "point",
+    "key": 669,
+    "symbol": "b",
+    "content": "Trường hợp nhiệm vụ khoa học và công nghệ được đầu tư bằng nhiều nguồn vốn, trong đó có một phần ngân sách nhà nước, phần quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí tương ứng với tỷ lệ phần ngân sách nhà nước thuộc về Nhà nước;"
+  },
+  {
+    "id": "point_670",
+    "type": "point",
+    "key": 670,
+    "symbol": "c",
+    "content": "Đại diện chủ sở hữu nhà nước thực hiện quyền đăng ký quy định tại điểm a và điểm b khoản này."
+  },
+  {
+    "id": "point_678",
+    "type": "point",
+    "key": 678,
+    "symbol": "a",
+    "content": "Việc sử dụng nhãn hiệu đó phải nhân danh tất cả các đồng chủ sở hữu hoặc sử dụng cho hàng hóa, dịch vụ mà tất cả các đồng chủ sở hữu đều tham gia vào quá trình sản xuất, kinh doanh;"
+  },
+  {
+    "id": "point_679",
+    "type": "point",
+    "key": 679,
+    "symbol": "b",
+    "content": "Việc sử dụng nhãn hiệu đó không gây nhầm lẫn cho người tiêu dùng về nguồn gốc của hàng hoá, dịch vụ."
+  },
+  {
+    "id": "point_698",
+    "type": "point",
+    "key": 698,
+    "symbol": "a",
+    "content": "Đơn đầu tiên đã được nộp tại Việt Nam hoặc tại nước là thành viên của điều ước quốc tế có quy định về quyền ưu tiên mà Cộng hoà xã hội chủ nghĩa Việt Nam cũng là thành viên hoặc có thoả thuận áp dụng quy định như vậy với Việt Nam;"
+  },
+  {
+    "id": "point_699",
+    "type": "point",
+    "key": 699,
+    "symbol": "b",
+    "content": "Người nộp đơn là công dân Việt Nam, công dân của nước khác quy định tại điểm a khoản này cư trú hoặc có cơ sở sản xuất, kinh doanh tại Việt Nam hoặc tại nước khác quy định tại điểm a khoản này;"
+  },
+  {
+    "id": "point_700",
+    "type": "point",
+    "key": 700,
+    "symbol": "c",
+    "content": "Trong đơn có nêu rõ yêu cầu được hưởng quyền ưu tiên và có nộp bản sao đơn đầu tiên có xác nhận của cơ quan đã nhận đơn đầu tiên;"
+  },
+  {
+    "id": "point_701",
+    "type": "point",
+    "key": 701,
+    "symbol": "d",
+    "content": "Đơn được nộp trong thời hạn ấn định tại điều ước quốc tế mà Cộng hoà xã hội chủ nghĩa Việt Nam là thành viên."
+  },
+  {
+    "id": "point_714",
+    "type": "point",
+    "key": 714,
+    "symbol": "a",
+    "content": "Kết thúc mười năm kể từ ngày nộp đơn;"
+  },
+  {
+    "id": "point_715",
+    "type": "point",
+    "key": 715,
+    "symbol": "b",
+    "content": "Kết thúc mười năm kể từ ngày thiết kế bố trí được người có quyền đăng ký hoặc người được người đó cho phép khai thác thương mại lần đầu tiên tại bất kỳ nơi nào trên thế giới;"
+  },
+  {
+    "id": "point_716",
+    "type": "point",
+    "key": 716,
+    "symbol": "c",
+    "content": "Kết thúc mười lăm năm kể từ ngày tạo ra thiết kế bố trí."
+  },
+  {
+    "id": "point_727",
+    "type": "point",
+    "key": 727,
+    "symbol": "a",
+    "content": "Chủ văn bằng bảo hộ không nộp phí, lệ phí để duy trì hiệu lực hoặc gia hạn hiệu lực theo quy định;"
+  },
+  {
+    "id": "point_728",
+    "type": "point",
+    "key": 728,
+    "symbol": "b",
+    "content": "Chủ văn bằng bảo hộ tuyên bố từ bỏ quyền sở hữu công nghiệp;"
+  },
+  {
+    "id": "point_729",
+    "type": "point",
+    "key": 729,
+    "symbol": "c",
+    "content": "Chủ văn bằng bảo hộ không còn tồn tại hoặc chủ Giấy chứng nhận đăng ký nhãn hiệu không còn hoạt động kinh doanh mà không có người kế thừa hợp pháp;"
+  },
+  {
+    "id": "point_730",
+    "type": "point",
+    "key": 730,
+    "symbol": "d",
+    "content": "Nhãn hiệu không được chủ sở hữu hoặc người được chủ sở hữu cho phép sử dụng trong thời hạn năm năm liên tục trước ngày có yêu cầu chấm dứt hiệu lực mà không có lý do chính đáng, trừ trường hợp việc sử dụng được bắt đầu hoặc bắt đầu lại trước ít nhất ba tháng tính đến ngày có yêu cầu chấm dứt hiệu lực;"
+  },
+  {
+    "id": "point_732",
+    "type": "point",
+    "key": 732,
+    "symbol": "e",
+    "content": "Chủ Giấy chứng nhận đăng ký nhãn hiệu đối với nhãn hiệu chứng nhận vi phạm quy chế sử dụng nhãn hiệu chứng nhận hoặc không kiểm soát, kiểm soát không có hiệu quả việc thực hiện quy chế sử dụng nhãn hiệu chứng nhận;"
+  },
+  {
+    "id": "point_733",
+    "type": "point",
+    "key": 733,
+    "symbol": "g",
+    "content": "Các điều kiện địa lý tạo nên danh tiếng, chất lượng, đặc tính của sản phẩm mang chỉ dẫn địa lý bị thay đổi làm mất danh tiếng, chất lượng, đặc tính của sản phẩm đó;"
+  },
+  {
+    "id": "point_734",
+    "type": "point",
+    "key": 734,
+    "symbol": "h",
+    "content": "Việc sử dụng nhãn hiệu được bảo hộ cho hàng hóa, dịch vụ bởi chủ sở hữu nhãn hiệu hoặc người được chủ sở hữu nhãn hiệu cho phép làm cho người tiêu dùng hiểu sai lệch về bản chất, chất lượng hoặc nguồn gốc địa lý của hàng hóa hoặc dịch vụ đó;"
+  },
+  {
+    "id": "point_735",
+    "type": "point",
+    "key": 735,
+    "symbol": "i",
+    "content": "Nhãn hiệu được bảo hộ trở thành tên gọi thông thường của hàng hóa, dịch vụ đăng ký cho chính nhãn hiệu đó;"
+  },
+  {
+    "id": "point_736",
+    "type": "point",
+    "key": 736,
+    "symbol": "k",
+    "content": "Chỉ dẫn địa lý của nước ngoài không còn được bảo hộ tại nước xuất xứ."
+  },
+  {
+    "id": "point_749",
+    "type": "point",
+    "key": 749,
+    "symbol": "a",
+    "content": "Người nộp đơn đăng ký nhãn hiệu với dụng ý xấu;"
+  },
+  {
+    "id": "point_750",
+    "type": "point",
+    "key": 750,
+    "symbol": "b",
+    "content": "Đơn đăng ký sáng chế được nộp trái với quy định về kiểm soát an ninh đối với sáng chế quy định tại Điều 89a của Luật này;"
+  },
+  {
+    "id": "point_751",
+    "type": "point",
+    "key": 751,
+    "symbol": "c",
+    "content": "Đơn đăng ký sáng chế đối với sáng chế được trực tiếp tạo ra dựa trên nguồn gen hoặc tri thức truyền thống về nguồn gen nhưng không bộc lộ hoặc bộc lộ không chính xác về nguồn gốc của nguồn gen hoặc tri thức truyền thống về nguồn gen có trong đơn đó."
+  },
+  {
+    "id": "point_753",
+    "type": "point",
+    "key": 753,
+    "symbol": "a",
+    "content": "Người nộp đơn đăng ký không có quyền đăng ký và không được người có quyền đăng ký chuyển nhượng quyền đăng ký đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, nhãn hiệu;"
+  },
+  {
+    "id": "point_754",
+    "type": "point",
+    "key": 754,
+    "symbol": "b",
+    "content": "Đối tượng sở hữu công nghiệp không đáp ứng các điều kiện bảo hộ quy định tại Điều 8 và Chương VII của Luật này;"
+  },
+  {
+    "id": "point_755",
+    "type": "point",
+    "key": 755,
+    "symbol": "c",
+    "content": "Việc sửa đổi, bổ sung đơn đăng ký sở hữu công nghiệp làm mở rộng phạm vi đối tượng đã bộc lộ hoặc nêu trong đơn hoặc làm thay đổi bản chất của đối tượng yêu cầu đăng ký nêu trong đơn;"
+  },
+  {
+    "id": "point_756",
+    "type": "point",
+    "key": 756,
+    "symbol": "d",
+    "content": "Sáng chế không được bộc lộ đầy đủ và rõ ràng đến mức căn cứ vào đó người có hiểu biết trung bình về lĩnh vực kỹ thuật tương ứng có thể thực hiện được sáng chế đó;"
+  },
+  {
+    "id": "point_758",
+    "type": "point",
+    "key": 758,
+    "symbol": "e",
+    "content": "Sáng chế không đáp ứng nguyên tắc nộp đơn đầu tiên quy định tại Điều 90 của Luật này."
+  },
+  {
+    "id": "point_767",
+    "type": "point",
+    "key": 767,
+    "symbol": "a",
+    "content": "Thay đổi, sửa chữa thiếu sót liên quan đến tên và quốc tịch của tác giả, tên và địa chỉ của chủ văn bằng bảo hộ, tổ chức quản lý chỉ dẫn địa lý;"
+  },
+  {
+    "id": "point_768",
+    "type": "point",
+    "key": 768,
+    "symbol": "b",
+    "content": "Sửa đổi bản mô tả tính chất, chất lượng đặc thù, khu vực địa lý mang chỉ dẫn địa lý; sửa đổi quy chế sử dụng nhãn hiệu tập thể, quy chế sử dụng nhãn hiệu chứng nhận."
+  },
+  {
+    "id": "point_781",
+    "type": "point",
+    "key": 781,
+    "symbol": "a",
+    "content": "Tờ khai đăng ký theo mẫu quy định;"
+  },
+  {
+    "id": "point_782",
+    "type": "point",
+    "key": 782,
+    "symbol": "b",
+    "content": "Tài liệu, mẫu vật, thông tin thể hiện đối tượng sở hữu công nghiệp đăng ký bảo hộ quy định tại các điều từ Điều 102 đến Điều 106 của Luật này;"
+  },
+  {
+    "id": "point_783",
+    "type": "point",
+    "key": 783,
+    "symbol": "c",
+    "content": "Giấy uỷ quyền, nếu đơn nộp thông qua đại diện;"
+  },
+  {
+    "id": "point_784",
+    "type": "point",
+    "key": 784,
+    "symbol": "d",
+    "content": "Tài liệu chứng minh quyền đăng ký, nếu người nộp đơn thụ hưởng quyền đó của người khác;"
+  },
+  {
+    "id": "point_787",
+    "type": "point",
+    "key": 787,
+    "symbol": "e",
+    "content": "Chứng từ nộp phí, lệ phí."
+  },
+  {
+    "id": "point_789",
+    "type": "point",
+    "key": 789,
+    "symbol": "a",
+    "content": "Giấy uỷ quyền;"
+  },
+  {
+    "id": "point_790",
+    "type": "point",
+    "key": 790,
+    "symbol": "b",
+    "content": "Tài liệu chứng minh quyền đăng ký;"
+  },
+  {
+    "id": "point_791",
+    "type": "point",
+    "key": 791,
+    "symbol": "c",
+    "content": "Tài liệu chứng minh quyền ưu tiên;"
+  },
+  {
+    "id": "point_792",
+    "type": "point",
+    "key": 792,
+    "symbol": "d",
+    "content": "Các tài liệu khác để bổ trợ cho đơn."
+  },
+  {
+    "id": "point_794",
+    "type": "point",
+    "key": 794,
+    "symbol": "a",
+    "content": "Bản sao đơn hoặc các đơn đầu tiên có xác nhận của cơ quan đã nhận đơn đầu tiên;"
+  },
+  {
+    "id": "point_795",
+    "type": "point",
+    "key": 795,
+    "symbol": "b",
+    "content": "Giấy chuyển nhượng quyền ưu tiên nếu quyền đó được thụ hưởng từ người khác."
+  },
+  {
+    "id": "point_800",
+    "type": "point",
+    "key": 800,
+    "symbol": "a",
+    "content": "Các kiểu dáng công nghiệp của một bộ sản phẩm gồm nhiều sản phẩm thể hiện ý tưởng sáng tạo chung duy nhất, được sử dụng cùng nhau hoặc để thực hiện chung một mục đích;"
+  },
+  {
+    "id": "point_801",
+    "type": "point",
+    "key": 801,
+    "symbol": "b",
+    "content": "Một kiểu dáng công nghiệp kèm theo một hoặc nhiều phương án là biến thể của kiểu dáng công nghiệp đó, theo ý tưởng sáng tạo chung duy nhất, không khác biệt đáng kể với kiểu dáng công nghiệp đó."
+  },
+  {
+    "id": "point_806",
+    "type": "point",
+    "key": 806,
+    "symbol": "a",
+    "content": "Bộc lộ đầy đủ và rõ ràng bản chất của sáng chế đến mức căn cứ vào đó người có hiểu biết trung bình về lĩnh vực kỹ thuật tương ứng có thể thực hiện được sáng chế đó;"
+  },
+  {
+    "id": "point_807",
+    "type": "point",
+    "key": 807,
+    "symbol": "b",
+    "content": "Giải thích vắn tắt hình vẽ kèm theo, nếu cần làm rõ thêm bản chất của sáng chế;"
+  },
+  {
+    "id": "point_808",
+    "type": "point",
+    "key": 808,
+    "symbol": "c",
+    "content": "Làm rõ tính mới, trình độ sáng tạo và khả năng áp dụng công nghiệp của sáng chế."
+  },
+  {
+    "id": "point_822",
+    "type": "point",
+    "key": 822,
+    "symbol": "a",
+    "content": "Mẫu nhãn hiệu và danh mục hàng hoá, dịch vụ mang nhãn hiệu;"
+  },
+  {
+    "id": "point_823",
+    "type": "point",
+    "key": 823,
+    "symbol": "b",
+    "content": "Quy chế sử dụng nhãn hiệu tập thể, quy chế sử dụng nhãn hiệu chứng nhận."
+  },
+  {
+    "id": "point_827",
+    "type": "point",
+    "key": 827,
+    "symbol": "a",
+    "content": "Tên, địa chỉ, căn cứ thành lập và hoạt động của tổ chức tập thể là chủ sở hữu nhãn hiệu;"
+  },
+  {
+    "id": "point_828",
+    "type": "point",
+    "key": 828,
+    "symbol": "b",
+    "content": "Các tiêu chuẩn để trở thành thành viên của tổ chức tập thể;"
+  },
+  {
+    "id": "point_829",
+    "type": "point",
+    "key": 829,
+    "symbol": "c",
+    "content": "Danh sách các tổ chức, cá nhân được phép sử dụng nhãn hiệu;"
+  },
+  {
+    "id": "point_830",
+    "type": "point",
+    "key": 830,
+    "symbol": "d",
+    "content": "Các điều kiện sử dụng nhãn hiệu;"
+  },
+  {
+    "id": "point_833",
+    "type": "point",
+    "key": 833,
+    "symbol": "a",
+    "content": "Tổ chức, cá nhân là chủ sở hữu nhãn hiệu;"
+  },
+  {
+    "id": "point_834",
+    "type": "point",
+    "key": 834,
+    "symbol": "b",
+    "content": "Điều kiện để được sử dụng nhãn hiệu;"
+  },
+  {
+    "id": "point_835",
+    "type": "point",
+    "key": 835,
+    "symbol": "c",
+    "content": "Các đặc tính của hàng hoá, dịch vụ được chứng nhận bởi nhãn hiệu;"
+  },
+  {
+    "id": "point_836",
+    "type": "point",
+    "key": 836,
+    "symbol": "d",
+    "content": "Phương pháp đánh giá các đặc tính của hàng hóa, dịch vụ và phương pháp kiểm soát việc sử dụng nhãn hiệu;"
+  },
+  {
+    "id": "point_840",
+    "type": "point",
+    "key": 840,
+    "symbol": "a",
+    "content": "Tên gọi, dấu hiệu là chỉ dẫn địa lý;"
+  },
+  {
+    "id": "point_841",
+    "type": "point",
+    "key": 841,
+    "symbol": "b",
+    "content": "Sản phẩm mang chỉ dẫn địa lý;"
+  },
+  {
+    "id": "point_842",
+    "type": "point",
+    "key": 842,
+    "symbol": "c",
+    "content": "Bản mô tả tính chất, chất lượng đặc thù, danh tiếng của sản phẩm mang chỉ dẫn địa lý và các yếu tố đặc trưng của điều kiện tự nhiên tạo nên tính chất, chất lượng đặc thù, danh tiếng của sản phẩm đó (sau đây gọi là bản mô tả tính chất đặc thù);"
+  },
+  {
+    "id": "point_843",
+    "type": "point",
+    "key": 843,
+    "symbol": "d",
+    "content": "Bản đồ khu vực địa lý tương ứng với chỉ dẫn địa lý;"
+  },
+  {
+    "id": "point_845",
+    "type": "point",
+    "key": 845,
+    "symbol": "e",
+    "content": "[113] Đối với chỉ dẫn địa lý đồng âm, tài liệu thuyết minh về điều kiện sử dụng và cách thức trình bày chỉ dẫn địa lý để bảo đảm khả năng phân biệt giữa các chỉ dẫn địa lý."
+  },
+  {
+    "id": "point_847",
+    "type": "point",
+    "key": 847,
+    "symbol": "a",
+    "content": "Mô tả loại sản phẩm tương ứng, bao gồm cả nguyên liệu thô và các đặc tính lý học, hoá học, vi sinh và cảm quan của sản phẩm;"
+  },
+  {
+    "id": "point_848",
+    "type": "point",
+    "key": 848,
+    "symbol": "b",
+    "content": "Cách xác định khu vực địa lý tương ứng với chỉ dẫn địa lý;"
+  },
+  {
+    "id": "point_849",
+    "type": "point",
+    "key": 849,
+    "symbol": "c",
+    "content": "Chứng cứ về loại sản phẩm có xuất xứ từ khu vực địa lý theo nghĩa tương ứng quy định tại Điều 79 của Luật này;"
+  },
+  {
+    "id": "point_850",
+    "type": "point",
+    "key": 850,
+    "symbol": "d",
+    "content": "Mô tả phương pháp sản xuất, chế biến mang tính địa phương và có tính ổn định;"
+  },
+  {
+    "id": "point_852",
+    "type": "point",
+    "key": 852,
+    "symbol": "e",
+    "content": "Thông tin về cơ chế tự kiểm tra các tính chất, chất lượng đặc thù của sản phẩm."
+  },
+  {
+    "id": "point_856",
+    "type": "point",
+    "key": 856,
+    "symbol": "a",
+    "content": "Tên, địa chỉ đầy đủ của bên uỷ quyền và bên được uỷ quyền;"
+  },
+  {
+    "id": "point_857",
+    "type": "point",
+    "key": 857,
+    "symbol": "b",
+    "content": "Phạm vi uỷ quyền;"
+  },
+  {
+    "id": "point_858",
+    "type": "point",
+    "key": 858,
+    "symbol": "c",
+    "content": "Thời hạn uỷ quyền;"
+  },
+  {
+    "id": "point_859",
+    "type": "point",
+    "key": 859,
+    "symbol": "d",
+    "content": "Ngày lập giấy uỷ quyền;"
+  },
+  {
+    "id": "point_867",
+    "type": "point",
+    "key": 867,
+    "symbol": "a",
+    "content": "Tờ khai đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, nhãn hiệu, chỉ dẫn địa lý, trong đó có đủ thông tin để xác định người nộp đơn và mẫu nhãn hiệu, danh mục sản phẩm, dịch vụ mang nhãn hiệu đối với đơn đăng ký nhãn hiệu;"
+  },
+  {
+    "id": "point_868",
+    "type": "point",
+    "key": 868,
+    "symbol": "b",
+    "content": "Bản mô tả, trong đó có phạm vi bảo hộ đối với đơn đăng ký sáng chế; bộ ảnh chụp, bản vẽ, bản mô tả đối với đơn đăng ký kiểu dáng công nghiệp; bản mô tả tính chất đặc thù của sản phẩm mang chỉ dẫn địa lý đối với đơn đăng ký chỉ dẫn địa lý;"
+  },
+  {
+    "id": "point_869",
+    "type": "point",
+    "key": 869,
+    "symbol": "c",
+    "content": "Chứng từ nộp phí, lệ phí[114]."
+  },
+  {
+    "id": "point_875",
+    "type": "point",
+    "key": 875,
+    "symbol": "a",
+    "content": "Đơn không đáp ứng các yêu cầu về hình thức;"
+  },
+  {
+    "id": "point_876",
+    "type": "point",
+    "key": 876,
+    "symbol": "b",
+    "content": "Đối tượng nêu trong đơn là đối tượng không được bảo hộ;"
+  },
+  {
+    "id": "point_877",
+    "type": "point",
+    "key": 877,
+    "symbol": "c",
+    "content": "Người nộp đơn không có quyền đăng ký, kể cả trường hợp quyền đăng ký cùng thuộc nhiều tổ chức, cá nhân nhưng một hoặc một số người trong số đó không đồng ý thực hiện việc nộp đơn;"
+  },
+  {
+    "id": "point_878",
+    "type": "point",
+    "key": 878,
+    "symbol": "d",
+    "content": "Đơn được nộp trái với quy định về cách thức nộp đơn quy định tại Điều 89 của Luật này;"
+  },
+  {
+    "id": "point_880",
+    "type": "point",
+    "key": 880,
+    "symbol": "e",
+    "content": "[117] Đơn đăng ký sáng chế được nộp trái với quy định về kiểm soát an ninh đối với sáng chế quy định tại Điều 89a của Luật này."
+  },
+  {
+    "id": "point_882",
+    "type": "point",
+    "key": 882,
+    "symbol": "a",
+    "content": "Thông báo dự định từ chối chấp nhận đơn hợp lệ, trong đó phải nêu rõ lý do và ấn định thời hạn để người nộp đơn sửa chữa thiếu sót hoặc có ý kiến phản đối dự định từ chối;"
+  },
+  {
+    "id": "point_883",
+    "type": "point",
+    "key": 883,
+    "symbol": "b",
+    "content": "Thông báo từ chối chấp nhận đơn hợp lệ nếu người nộp đơn không sửa chữa thiếu sót, sửa chữa thiếu sót không đạt yêu cầu hoặc không có ý kiến xác đáng phản đối dự định từ chối quy định tại điểm a khoản này;"
+  },
+  {
+    "id": "point_884",
+    "type": "point",
+    "key": 884,
+    "symbol": "c",
+    "content": "Thông báo từ chối cấp Giấy chứng nhận đăng ký thiết kế bố trí mạch tích hợp bán dẫn đối với đơn đăng ký thiết kế bố trí;"
+  },
+  {
+    "id": "point_885",
+    "type": "point",
+    "key": 885,
+    "symbol": "d",
+    "content": "Thực hiện thủ tục quy định tại khoản 4 Điều này nếu người nộp đơn sửa chữa thiếu sót đạt yêu cầu hoặc có ý kiến xác đáng phản đối dự định từ chối chấp nhận đơn hợp lệ quy định tại điểm a khoản này."
+  },
+  {
+    "id": "point_903",
+    "type": "point",
+    "key": 903,
+    "symbol": "a",
+    "content": "Chín tháng kể từ ngày đơn đăng ký sáng chế được công bố;"
+  },
+  {
+    "id": "point_904",
+    "type": "point",
+    "key": 904,
+    "symbol": "b",
+    "content": "Bốn tháng kể từ ngày đơn đăng ký kiểu dáng công nghiệp được công bố;"
+  },
+  {
+    "id": "point_905",
+    "type": "point",
+    "key": 905,
+    "symbol": "c",
+    "content": "Năm tháng kể từ ngày đơn đăng ký nhãn hiệu được công bố;"
+  },
+  {
+    "id": "point_906",
+    "type": "point",
+    "key": 906,
+    "symbol": "d",
+    "content": "Ba tháng kể từ ngày đơn đăng ký chỉ dẫn địa lý được công bố."
+  },
+  {
+    "id": "point_915",
+    "type": "point",
+    "key": 915,
+    "symbol": "a",
+    "content": "Đơn đăng ký sáng chế đã được công nhận là hợp lệ và có yêu cầu thẩm định nội dung nộp theo quy định;"
+  },
+  {
+    "id": "point_916",
+    "type": "point",
+    "key": 916,
+    "symbol": "b",
+    "content": "Đơn đăng ký kiểu dáng công nghiệp, đơn đăng ký nhãn hiệu, đơn đăng ký chỉ dẫn địa lý đã được công nhận là hợp lệ."
+  },
+  {
+    "id": "point_922",
+    "type": "point",
+    "key": 922,
+    "symbol": "a",
+    "content": "Sửa đổi, bổ sung đơn;"
+  },
+  {
+    "id": "point_923",
+    "type": "point",
+    "key": 923,
+    "symbol": "b",
+    "content": "Tách đơn;"
+  },
+  {
+    "id": "point_924",
+    "type": "point",
+    "key": 924,
+    "symbol": "c",
+    "content": "Yêu cầu ghi nhận thay đổi về tên, địa chỉ của người nộp đơn;"
+  },
+  {
+    "id": "point_925",
+    "type": "point",
+    "key": 925,
+    "symbol": "d",
+    "content": "Yêu cầu ghi nhận thay đổi người nộp đơn do chuyển nhượng đơn theo hợp đồng, do thừa kế, kế thừa hoặc theo quyết định của cơ quan có thẩm quyền;"
+  },
+  {
+    "id": "point_936",
+    "type": "point",
+    "key": 936,
+    "symbol": "a",
+    "content": "Có cơ sở để khẳng định rằng đối tượng nêu trong đơn không đáp ứng đầy đủ các điều kiện bảo hộ;"
+  },
+  {
+    "id": "point_937",
+    "type": "point",
+    "key": 937,
+    "symbol": "b",
+    "content": "Có cơ sở để khẳng định rằng người nộp đơn không có quyền đăng ký đối tượng sở hữu công nghiệp hoặc đăng ký nhãn hiệu với dụng ý xấu;"
+  },
+  {
+    "id": "point_938",
+    "type": "point",
+    "key": 938,
+    "symbol": "c",
+    "content": "Đơn đáp ứng các điều kiện để được cấp văn bằng bảo hộ nhưng không phải là đơn có ngày ưu tiên hoặc ngày nộp đơn sớm nhất thuộc trường hợp quy định tại khoản 1 và khoản 2 Điều 90 của Luật này;"
+  },
+  {
+    "id": "point_939",
+    "type": "point",
+    "key": 939,
+    "symbol": "d",
+    "content": "Đơn thuộc trường hợp quy định tại khoản 3 Điều 90 của Luật này mà không được sự thống nhất của tất cả những người nộp đơn;"
+  },
+  {
+    "id": "point_942",
+    "type": "point",
+    "key": 942,
+    "symbol": "a",
+    "content": "Sáng chế được yêu cầu bảo hộ vượt quá phạm vi bộc lộ trong bản mô tả ban đầu của đơn đăng ký sáng chế;"
+  },
+  {
+    "id": "point_943",
+    "type": "point",
+    "key": 943,
+    "symbol": "b",
+    "content": "Sáng chế không được bộc lộ đầy đủ và rõ ràng trong bản mô tả sáng chế đến mức căn cứ vào đó người có hiểu biết trung bình về lĩnh vực kỹ thuật tương ứng có thể thực hiện được sáng chế đó;"
+  },
+  {
+    "id": "point_944",
+    "type": "point",
+    "key": 944,
+    "symbol": "c",
+    "content": "Đối với sáng chế được trực tiếp tạo ra dựa trên nguồn gen hoặc tri thức truyền thống về nguồn gen, đơn đăng ký sáng chế không bộc lộ hoặc bộc lộ không chính xác về nguồn gốc của nguồn gen hoặc tri thức truyền thống về nguồn gen;"
+  },
+  {
+    "id": "point_945",
+    "type": "point",
+    "key": 945,
+    "symbol": "d",
+    "content": "Đơn đăng ký sáng chế được nộp trái với quy định về kiểm soát an ninh đối với sáng chế quy định tại Điều 89a của Luật này."
+  },
+  {
+    "id": "point_948",
+    "type": "point",
+    "key": 948,
+    "symbol": "a",
+    "content": "Thông báo kết quả thẩm định nội dung, trong đó nêu rõ dự định từ chối cấp văn bằng bảo hộ, lý do và ấn định thời hạn để người nộp đơn có ý kiến phản đối dự định từ chối;"
+  },
+  {
+    "id": "point_949",
+    "type": "point",
+    "key": 949,
+    "symbol": "b",
+    "content": "Tạm dừng quy trình thẩm định đơn trong trường hợp người nộp đơn nộp đề nghị tạm dừng thẩm định đơn và yêu cầu chấm dứt hiệu lực hoặc hủy bỏ hiệu lực Giấy chứng nhận đăng ký nhãn hiệu theo trường hợp loại trừ được quy định tại điểm e và điểm h khoản 2 Điều 74 của Luật này. Căn cứ kết quả giải quyết yêu cầu chấm dứt hiệu lực hoặc hủy bỏ hiệu lực Giấy chứng nhận đăng ký nhãn hiệu, cơ quan quản lý nhà nước về quyền sở hữu công nghiệp tiếp tục quy trình thẩm định đơn;"
+  },
+  {
+    "id": "point_950",
+    "type": "point",
+    "key": 950,
+    "symbol": "c",
+    "content": "Tạm dừng quy trình thẩm định đơn trong trường hợp nhận được bản sao thông báo thụ lý vụ án của Tòa án có thẩm quyền về việc người thứ ba khởi kiện liên quan đến quyền đăng ký đối tượng sở hữu công nghiệp hoặc nhãn hiệu được đăng ký với dụng ý xấu. Căn cứ kết quả giải quyết của Tòa án, cơ quan quản lý nhà nước về quyền sở hữu công nghiệp tiếp tục quy trình thẩm định đơn;"
+  },
+  {
+    "id": "point_951",
+    "type": "point",
+    "key": 951,
+    "symbol": "d",
+    "content": "Quyết định từ chối cấp văn bằng bảo hộ nếu người nộp đơn không có ý kiến phản đối hoặc ý kiến phản đối không xác đáng về dự định từ chối quy định tại điểm a khoản này."
+  },
+  {
+    "id": "point_955",
+    "type": "point",
+    "key": 955,
+    "symbol": "a",
+    "content": "Thông báo kết quả thẩm định nội dung, trong đó nêu rõ dự định cấp văn bằng bảo hộ đối với toàn bộ hoặc phần đáp ứng điều kiện bảo hộ và ấn định thời hạn để người nộp đơn nộp phí, lệ phí hoặc có ý kiến phản đối về kết quả thẩm định nội dung;"
+  },
+  {
+    "id": "point_956",
+    "type": "point",
+    "key": 956,
+    "symbol": "b",
+    "content": "Quyết định cấp văn bằng bảo hộ và ghi nhận vào Sổ đăng ký quốc gia về sở hữu công nghiệp nếu người nộp đơn nộp phí, lệ phí."
+  },
+  {
+    "id": "point_961",
+    "type": "point",
+    "key": 961,
+    "symbol": "a",
+    "content": "Đối với sáng chế không quá mười tám tháng, kể từ ngày công bố đơn nếu yêu cầu thẩm định nội dung được nộp trước ngày công bố đơn hoặc kể từ ngày nhận được yêu cầu thẩm định nội dung nếu yêu cầu đó được nộp sau ngày công bố đơn;"
+  },
+  {
+    "id": "point_962",
+    "type": "point",
+    "key": 962,
+    "symbol": "b",
+    "content": "Đối với nhãn hiệu không quá chín tháng, kể từ ngày công bố đơn;"
+  },
+  {
+    "id": "point_963",
+    "type": "point",
+    "key": 963,
+    "symbol": "c",
+    "content": "Đối với kiểu dáng công nghiệp không quá bảy tháng, kể từ ngày công bố đơn;"
+  },
+  {
+    "id": "point_964",
+    "type": "point",
+    "key": 964,
+    "symbol": "d",
+    "content": "Đối với chỉ dẫn địa lý không quá sáu tháng, kể từ ngày công bố đơn."
+  },
+  {
+    "id": "point_1001",
+    "type": "point",
+    "key": 1001,
+    "symbol": "a",
+    "content": "Được ghi tên là tác giả trong Bằng độc quyền sáng chế, Bằng độc quyền giải pháp hữu ích, Bằng độc quyền kiểu dáng công nghiệp và Giấy chứng nhận đăng ký thiết kế bố trí mạch tích hợp bán dẫn;"
+  },
+  {
+    "id": "point_1002",
+    "type": "point",
+    "key": 1002,
+    "symbol": "b",
+    "content": "Được nêu tên là tác giả trong các tài liệu công bố, giới thiệu về sáng chế, kiểu dáng công nghiệp, thiết kế bố trí."
+  },
+  {
+    "id": "point_1006",
+    "type": "point",
+    "key": 1006,
+    "symbol": "a",
+    "content": "Sử dụng, cho phép người khác sử dụng đối tượng sở hữu công nghiệp theo quy định tại Điều 124 và Chương X của Luật này;"
+  },
+  {
+    "id": "point_1007",
+    "type": "point",
+    "key": 1007,
+    "symbol": "b",
+    "content": "Ngăn cấm người khác sử dụng đối tượng sở hữu công nghiệp theo quy định tại Điều 125 của Luật này;"
+  },
+  {
+    "id": "point_1008",
+    "type": "point",
+    "key": 1008,
+    "symbol": "c",
+    "content": "Định đoạt đối tượng sở hữu công nghiệp theo quy định tại Chương X của Luật này."
+  },
+  {
+    "id": "point_1012",
+    "type": "point",
+    "key": 1012,
+    "symbol": "a",
+    "content": "Sản xuất sản phẩm được bảo hộ;"
+  },
+  {
+    "id": "point_1013",
+    "type": "point",
+    "key": 1013,
+    "symbol": "b",
+    "content": "Áp dụng quy trình được bảo hộ;"
+  },
+  {
+    "id": "point_1014",
+    "type": "point",
+    "key": 1014,
+    "symbol": "c",
+    "content": "Khai thác công dụng của sản phẩm được bảo hộ hoặc sản phẩm được sản xuất theo quy trình được bảo hộ;"
+  },
+  {
+    "id": "point_1015",
+    "type": "point",
+    "key": 1015,
+    "symbol": "d",
+    "content": "Lưu thông, quảng cáo, chào hàng, tàng trữ để lưu thông sản phẩm quy định tại điểm c khoản này;"
+  },
+  {
+    "id": "point_1018",
+    "type": "point",
+    "key": 1018,
+    "symbol": "a",
+    "content": "Sản xuất sản phẩm có hình dáng bên ngoài là kiểu dáng công nghiệp được bảo hộ;"
+  },
+  {
+    "id": "point_1019",
+    "type": "point",
+    "key": 1019,
+    "symbol": "b",
+    "content": "Lưu thông, quảng cáo, chào hàng, tàng trữ để lưu thông sản phẩm quy định tại điểm a khoản này;"
+  },
+  {
+    "id": "point_1020",
+    "type": "point",
+    "key": 1020,
+    "symbol": "c",
+    "content": "Nhập khẩu sản phẩm quy định tại điểm a khoản này."
+  },
+  {
+    "id": "point_1022",
+    "type": "point",
+    "key": 1022,
+    "symbol": "a",
+    "content": "Sao chép thiết kế bố trí; sản xuất mạch tích hợp bán dẫn theo thiết kế bố trí được bảo hộ;"
+  },
+  {
+    "id": "point_1023",
+    "type": "point",
+    "key": 1023,
+    "symbol": "b",
+    "content": "Bán, cho thuê, quảng cáo, chào hàng hoặc tàng trữ các bản sao thiết kế bố trí, mạch tích hợp bán dẫn sản xuất theo thiết kế bố trí hoặc hàng hoá chứa mạch tích hợp bán dẫn sản xuất theo thiết kế bố trí được bảo hộ;"
+  },
+  {
+    "id": "point_1024",
+    "type": "point",
+    "key": 1024,
+    "symbol": "c",
+    "content": "Nhập khẩu bản sao thiết kế bố trí, mạch tích hợp bán dẫn sản xuất theo thiết kế bố trí hoặc hàng hoá chứa mạch tích hợp bán dẫn sản xuất theo thiết kế bố trí được bảo hộ."
+  },
+  {
+    "id": "point_1026",
+    "type": "point",
+    "key": 1026,
+    "symbol": "a",
+    "content": "Áp dụng bí mật kinh doanh để sản xuất sản phẩm, cung ứng dịch vụ, thương mại hàng hoá;"
+  },
+  {
+    "id": "point_1027",
+    "type": "point",
+    "key": 1027,
+    "symbol": "b",
+    "content": "Bán, quảng cáo để bán, tàng trữ để bán, nhập khẩu sản phẩm được sản xuất do áp dụng bí mật kinh doanh."
+  },
+  {
+    "id": "point_1029",
+    "type": "point",
+    "key": 1029,
+    "symbol": "a",
+    "content": "Gắn nhãn hiệu được bảo hộ lên hàng hoá, bao bì hàng hoá, phương tiện kinh doanh, phương tiện dịch vụ, giấy tờ giao dịch trong hoạt động kinh doanh;"
+  },
+  {
+    "id": "point_1030",
+    "type": "point",
+    "key": 1030,
+    "symbol": "b",
+    "content": "[138] Bán, chào bán, quảng cáo để bán, trưng bày để bán, tàng trữ để bán, vận chuyển hàng hóa mang nhãn hiệu được bảo hộ;"
+  },
+  {
+    "id": "point_1031",
+    "type": "point",
+    "key": 1031,
+    "symbol": "c",
+    "content": "Nhập khẩu hàng hoá, dịch vụ mang nhãn hiệu được bảo hộ."
+  },
+  {
+    "id": "point_1034",
+    "type": "point",
+    "key": 1034,
+    "symbol": "a",
+    "content": "Gắn chỉ dẫn địa lý được bảo hộ lên hàng hoá, bao bì hàng hoá, phương tiện kinh doanh, giấy tờ giao dịch trong hoạt động kinh doanh;"
+  },
+  {
+    "id": "point_1035",
+    "type": "point",
+    "key": 1035,
+    "symbol": "b",
+    "content": "Lưu thông, chào bán, quảng cáo nhằm để bán, tàng trữ để bán hàng hoá có mang chỉ dẫn địa lý được bảo hộ;"
+  },
+  {
+    "id": "point_1036",
+    "type": "point",
+    "key": 1036,
+    "symbol": "c",
+    "content": "Nhập khẩu hàng hoá có mang chỉ dẫn địa lý được bảo hộ."
+  },
+  {
+    "id": "point_1040",
+    "type": "point",
+    "key": 1040,
+    "symbol": "a",
+    "content": "Sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí nhằm phục vụ nhu cầu cá nhân hoặc mục đích phi thương mại hoặc nhằm mục đích đánh giá, phân tích, nghiên cứu, giảng dạy, thử nghiệm, sản xuất thử hoặc thu thập thông tin để thực hiện thủ tục xin phép sản xuất, nhập khẩu, lưu hành sản phẩm;"
+  },
+  {
+    "id": "point_1041",
+    "type": "point",
+    "key": 1041,
+    "symbol": "b",
+    "content": "[139] Lưu thông, nhập khẩu, khai thác công dụng của sản phẩm do chủ sở hữu, người được chuyển giao quyền sử dụng, kể cả chuyển giao quyền sử dụng theo quyết định bắt buộc, người có quyền sử dụng trước đối tượng sở hữu công nghiệp theo quy định của Luật này đưa ra thị trường, kể cả thị trường nước ngoài;"
+  },
+  {
+    "id": "point_1042",
+    "type": "point",
+    "key": 1042,
+    "symbol": "c",
+    "content": "Sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí chỉ nhằm mục đích duy trì hoạt động của các phương tiện vận tải của nước ngoài đang quá cảnh hoặc tạm thời nằm trong lãnh thổ Việt Nam;"
+  },
+  {
+    "id": "point_1043",
+    "type": "point",
+    "key": 1043,
+    "symbol": "d",
+    "content": "Sử dụng sáng chế, kiểu dáng công nghiệp do người có quyền sử dụng trước thực hiện theo quy định tại Điều 134 của Luật này;"
+  },
+  {
+    "id": "point_1045",
+    "type": "point",
+    "key": 1045,
+    "symbol": "e",
+    "content": "Sử dụng thiết kế bố trí khi không biết hoặc không có nghĩa vụ phải biết thiết kế bố trí đó được bảo hộ;"
+  },
+  {
+    "id": "point_1046",
+    "type": "point",
+    "key": 1046,
+    "symbol": "g",
+    "content": "Sử dụng nhãn hiệu trùng hoặc tương tự với chỉ dẫn địa lý được bảo hộ nếu nhãn hiệu đó đã đạt được sự bảo hộ một cách trung thực trước ngày nộp đơn đăng ký chỉ dẫn địa lý đó;"
+  },
+  {
+    "id": "point_1047",
+    "type": "point",
+    "key": 1047,
+    "symbol": "h",
+    "content": "Sử dụng một cách trung thực tên người, dấu hiệu mô tả chủng loại, số lượng, chất lượng, công dụng, giá trị, nguồn gốc địa lý và các đặc tính khác của hàng hoá, dịch vụ."
+  },
+  {
+    "id": "point_1049",
+    "type": "point",
+    "key": 1049,
+    "symbol": "a",
+    "content": "Bộc lộ, sử dụng bí mật kinh doanh thu được khi không biết và không có nghĩa vụ phải biết bí mật kinh doanh đó do người khác thu được một cách bất hợp pháp;"
+  },
+  {
+    "id": "point_1050",
+    "type": "point",
+    "key": 1050,
+    "symbol": "b",
+    "content": "Bộc lộ dữ liệu bí mật nhằm bảo vệ công chúng theo quy định tại khoản 1 Điều 128 của Luật này;"
+  },
+  {
+    "id": "point_1051",
+    "type": "point",
+    "key": 1051,
+    "symbol": "c",
+    "content": "Sử dụng dữ liệu bí mật quy định tại Điều 128 của Luật này không nhằm mục đích thương mại;"
+  },
+  {
+    "id": "point_1052",
+    "type": "point",
+    "key": 1052,
+    "symbol": "d",
+    "content": "Bộc lộ, sử dụng bí mật kinh doanh được tạo ra một cách độc lập;"
+  },
+  {
+    "id": "point_1060",
+    "type": "point",
+    "key": 1060,
+    "symbol": "a",
+    "content": "Tiếp cận, thu thập thông tin thuộc bí mật kinh doanh bằng cách chống lại các biện pháp bảo mật của người kiểm soát hợp pháp bí mật kinh doanh đó;"
+  },
+  {
+    "id": "point_1061",
+    "type": "point",
+    "key": 1061,
+    "symbol": "b",
+    "content": "Bộc lộ, sử dụng thông tin thuộc bí mật kinh doanh mà không được phép của chủ sở hữu bí mật kinh doanh đó;"
+  },
+  {
+    "id": "point_1062",
+    "type": "point",
+    "key": 1062,
+    "symbol": "c",
+    "content": "Vi phạm hợp đồng bảo mật hoặc lừa gạt, xui khiến, mua chuộc, ép buộc, dụ dỗ, lợi dụng lòng tin của người có nghĩa vụ bảo mật nhằm tiếp cận, thu thập hoặc làm bộc lộ bí mật kinh doanh;"
+  },
+  {
+    "id": "point_1063",
+    "type": "point",
+    "key": 1063,
+    "symbol": "d",
+    "content": "Tiếp cận, thu thập thông tin thuộc bí mật kinh doanh của người nộp đơn theo thủ tục xin cấp phép kinh doanh hoặc lưu hành sản phẩm bằng cách chống lại các biện pháp bảo mật của cơ quan có thẩm quyền;"
+  },
+  {
+    "id": "point_1065",
+    "type": "point",
+    "key": 1065,
+    "symbol": "e",
+    "content": "Không thực hiện nghĩa vụ bảo mật quy định tại Điều 128 của Luật này."
+  },
+  {
+    "id": "point_1074",
+    "type": "point",
+    "key": 1074,
+    "symbol": "a",
+    "content": "Sử dụng dấu hiệu trùng với nhãn hiệu được bảo hộ cho hàng hoá, dịch vụ trùng với hàng hoá, dịch vụ thuộc danh mục đăng ký kèm theo nhãn hiệu đó;"
+  },
+  {
+    "id": "point_1075",
+    "type": "point",
+    "key": 1075,
+    "symbol": "b",
+    "content": "Sử dụng dấu hiệu trùng với nhãn hiệu được bảo hộ cho hàng hoá, dịch vụ tương tự hoặc liên quan tới hàng hoá, dịch vụ thuộc danh mục đăng ký kèm theo nhãn hiệu đó, nếu việc sử dụng có khả năng gây nhầm lẫn về nguồn gốc hàng hoá, dịch vụ;"
+  },
+  {
+    "id": "point_1076",
+    "type": "point",
+    "key": 1076,
+    "symbol": "c",
+    "content": "Sử dụng dấu hiệu tương tự với nhãn hiệu được bảo hộ cho hàng hoá, dịch vụ trùng, tương tự hoặc liên quan tới hàng hoá, dịch vụ thuộc danh mục đăng ký kèm theo nhãn hiệu đó, nếu việc sử dụng có khả năng gây nhầm lẫn về nguồn gốc hàng hoá, dịch vụ;"
+  },
+  {
+    "id": "point_1077",
+    "type": "point",
+    "key": 1077,
+    "symbol": "d",
+    "content": "Sử dụng dấu hiệu trùng hoặc tương tự với nhãn hiệu nổi tiếng hoặc dấu hiệu dưới dạng dịch nghĩa, phiên âm từ nhãn hiệu nổi tiếng cho hàng hoá, dịch vụ bất kỳ, kể cả hàng hoá, dịch vụ không trùng, không tương tự và không liên quan tới hàng hoá, dịch vụ thuộc danh mục hàng hoá, dịch vụ mang nhãn hiệu nổi tiếng, nếu việc sử dụng có khả năng gây nhầm lẫn về nguồn gốc hàng hoá hoặc gây ấn tượng sai lệch về mối quan hệ giữa người sử dụng dấu hiệu đó với chủ sở hữu nhãn hiệu nổi tiếng."
+  },
+  {
+    "id": "point_1080",
+    "type": "point",
+    "key": 1080,
+    "symbol": "a",
+    "content": "Sử dụng chỉ dẫn địa lý được bảo hộ cho sản phẩm mặc dù có nguồn gốc xuất xứ từ khu vực địa lý mang chỉ dẫn địa lý, nhưng sản phẩm đó không đáp ứng các tiêu chuẩn về tính chất, chất lượng đặc thù của sản phẩm mang chỉ dẫn địa lý;"
+  },
+  {
+    "id": "point_1081",
+    "type": "point",
+    "key": 1081,
+    "symbol": "b",
+    "content": "Sử dụng chỉ dẫn địa lý được bảo hộ cho sản phẩm tương tự với sản phẩm mang chỉ dẫn địa lý nhằm mục đích lợi dụng danh tiếng, uy tín của chỉ dẫn địa lý;"
+  },
+  {
+    "id": "point_1082",
+    "type": "point",
+    "key": 1082,
+    "symbol": "c",
+    "content": "Sử dụng bất kỳ dấu hiệu nào trùng hoặc tương tự với chỉ dẫn địa lý được bảo hộ cho sản phẩm không có nguồn gốc từ khu vực địa lý mang chỉ dẫn địa lý đó làm cho người tiêu dùng hiểu sai rằng sản phẩm có nguồn gốc từ khu vực địa lý đó;"
+  },
+  {
+    "id": "point_1083",
+    "type": "point",
+    "key": 1083,
+    "symbol": "d",
+    "content": "Sử dụng chỉ dẫn địa lý được bảo hộ đối với rượu vang, rượu mạnh cho rượu vang, rượu mạnh không có nguồn gốc xuất xứ từ khu vực địa lý tương ứng với chỉ dẫn địa lý đó, kể cả trường hợp có nêu chỉ dẫn về nguồn gốc xuất xứ thật của hàng hoá hoặc chỉ dẫn địa lý được sử dụng dưới dạng dịch nghĩa, phiên âm hoặc được sử dụng kèm theo các từ loại, kiểu, dạng, phỏng theo hoặc những từ tương tự như vậy."
+  },
+  {
+    "id": "point_1086",
+    "type": "point",
+    "key": 1086,
+    "symbol": "a",
+    "content": "Sử dụng chỉ dẫn thương mại gây nhầm lẫn về chủ thể kinh doanh, hoạt động kinh doanh, nguồn gốc thương mại của hàng hoá, dịch vụ;"
+  },
+  {
+    "id": "point_1087",
+    "type": "point",
+    "key": 1087,
+    "symbol": "b",
+    "content": "Sử dụng chỉ dẫn thương mại gây nhầm lẫn về xuất xứ, cách sản xuất, tính năng, chất lượng, số lượng hoặc đặc điểm khác của hàng hoá, dịch vụ; về điều kiện cung cấp hàng hoá, dịch vụ;"
+  },
+  {
+    "id": "point_1088",
+    "type": "point",
+    "key": 1088,
+    "symbol": "c",
+    "content": "Sử dụng nhãn hiệu được bảo hộ tại một nước là thành viên của điều ước quốc tế có quy định cấm người đại diện hoặc đại lý của chủ sở hữu nhãn hiệu sử dụng nhãn hiệu đó mà Cộng hoà xã hội chủ nghĩa Việt Nam cũng là thành viên, nếu người sử dụng là người đại diện hoặc đại lý của chủ sở hữu nhãn hiệu và việc sử dụng đó không được sự đồng ý của chủ sở hữu nhãn hiệu và không có lý do chính đáng;"
+  },
+  {
+    "id": "point_1089",
+    "type": "point",
+    "key": 1089,
+    "symbol": "d",
+    "content": "[141] Chiếm hữu, sử dụng tên miền trùng hoặc tương tự gây nhầm lẫn với nhãn hiệu, tên thương mại được bảo hộ của người khác hoặc chỉ dẫn địa lý mà mình không có quyền sử dụng với dụng ý xấu, lợi dụng uy tín, danh tiếng của nhãn hiệu, tên thương mại, chỉ dẫn địa lý tương ứng nhằm thu lợi bất chính."
+  },
+  {
+    "id": "point_1109",
+    "type": "point",
+    "key": 1109,
+    "symbol": "a",
+    "content": "Trả thù lao cho tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí;"
+  },
+  {
+    "id": "point_1110",
+    "type": "point",
+    "key": 1110,
+    "symbol": "b",
+    "content": "Sử dụng sáng chế, nhãn hiệu."
+  },
+  {
+    "id": "point_1117",
+    "type": "point",
+    "key": 1117,
+    "symbol": "a",
+    "content": "Tổ chức chủ trì nhiệm vụ khoa học và công nghệ không thực hiện nghĩa vụ thông báo theo quy định tại khoản 1 Điều 136a của Luật này;"
+  },
+  {
+    "id": "point_1118",
+    "type": "point",
+    "key": 1118,
+    "symbol": "b",
+    "content": "Tổ chức chủ trì nhiệm vụ khoa học và công nghệ có văn bản báo cáo đại diện chủ sở hữu nhà nước về việc không có nhu cầu đăng ký;"
+  },
+  {
+    "id": "point_1119",
+    "type": "point",
+    "key": 1119,
+    "symbol": "c",
+    "content": "Tổ chức chủ trì nhiệm vụ khoa học và công nghệ không nộp đơn đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí trong thời hạn quy định tại khoản 2 Điều 136a của Luật này."
+  },
+  {
+    "id": "point_1122",
+    "type": "point",
+    "key": 1122,
+    "symbol": "a",
+    "content": "Người nắm độc quyền sử dụng không thực hiện trong một thời gian hợp lý các biện pháp hiệu quả để sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ mà Nhà nước hỗ trợ trên 30% tổng số vốn;"
+  },
+  {
+    "id": "point_1123",
+    "type": "point",
+    "key": 1123,
+    "symbol": "b",
+    "content": "Việc sử dụng nhằm mục đích công cộng, phi thương mại, phục vụ quốc phòng, an ninh, phòng bệnh, chữa bệnh, bảo đảm dinh dưỡng cho nhân dân hoặc đáp ứng các nhu cầu cấp thiết khác của xã hội."
+  },
+  {
+    "id": "point_1125",
+    "type": "point",
+    "key": 1125,
+    "symbol": "a",
+    "content": "Đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ sử dụng toàn bộ ngân sách nhà nước, tổ chức, cá nhân được phép sử dụng không phải trả tiền đền bù;"
+  },
+  {
+    "id": "point_1126",
+    "type": "point",
+    "key": 1126,
+    "symbol": "b",
+    "content": "Đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là kết quả của nhiệm vụ khoa học và công nghệ được đầu tư bằng nhiều nguồn vốn, trong đó có một phần ngân sách nhà nước, tổ chức, cá nhân được phép sử dụng không phải trả tiền đền bù cho phần quyền sử dụng tương ứng với phần ngân sách nhà nước đầu tư nhưng phải trả tiền đền bù đối với phần quyền sử dụng tương ứng với phần vốn đầu tư còn lại. Khoản tiền đền bù trả cho người nắm độc quyền sử dụng được xác định theo quy định tại điểm d khoản 1 Điều 146 của Luật này."
+  },
+  {
+    "id": "point_1133",
+    "type": "point",
+    "key": 1133,
+    "symbol": "a",
+    "content": "10% lợi nhuận trước thuế mà chủ sở hữu thu được do sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí;"
+  },
+  {
+    "id": "point_1134",
+    "type": "point",
+    "key": 1134,
+    "symbol": "b",
+    "content": "15% tổng số tiền mà chủ sở hữu nhận được trong mỗi lần nhận tiền thanh toán do chuyển giao quyền sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí trước khi nộp thuế theo quy định."
+  },
+  {
+    "id": "point_1136",
+    "type": "point",
+    "key": 1136,
+    "symbol": "a",
+    "content": "Tối thiểu 10% và tối đa 15% lợi nhuận trước thuế mà chủ sở hữu thu được do sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí;"
+  },
+  {
+    "id": "point_1137",
+    "type": "point",
+    "key": 1137,
+    "symbol": "b",
+    "content": "Tối thiểu 15% và tối đa 20% tổng số tiền mà chủ sở hữu nhận được trong mỗi lần nhận tiền thanh toán do chuyển giao quyền sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí trước khi nộp thuế theo quy định."
+  },
+  {
+    "id": "point_1149",
+    "type": "point",
+    "key": 1149,
+    "symbol": "a",
+    "content": "Thanh toán cho người môi giới (nếu có) theo hợp đồng môi giới nhưng không quá 10%;"
+  },
+  {
+    "id": "point_1150",
+    "type": "point",
+    "key": 1150,
+    "symbol": "b",
+    "content": "Trường hợp nhiệm vụ khoa học và công nghệ sử dụng toàn bộ ngân sách nhà nước thì tối thiểu 50% phần lợi nhuận còn lại được dùng để đầu tư cho hoạt động khoa học và công nghệ; số lợi nhuận còn lại được sử dụng theo quy chế quản lý tài chính của tổ chức chủ trì;"
+  },
+  {
+    "id": "point_1151",
+    "type": "point",
+    "key": 1151,
+    "symbol": "c",
+    "content": "Trường hợp nhiệm vụ khoa học và công nghệ được đầu tư bằng nhiều nguồn vốn thì phần lợi nhuận còn lại được chia cho các bên tương ứng với tỷ lệ vốn đã đóng góp vào nhiệm vụ khoa học và công nghệ đó. Phần lợi nhuận tương ứng với tỷ lệ góp vốn của Nhà nước được tổ chức chủ trì sử dụng theo quy định tại điểm b khoản này."
+  },
+  {
+    "id": "point_1196",
+    "type": "point",
+    "key": 1196,
+    "symbol": "a",
+    "content": "Tên và địa chỉ đầy đủ của bên chuyển quyền và bên được chuyển quyền;"
+  },
+  {
+    "id": "point_1197",
+    "type": "point",
+    "key": 1197,
+    "symbol": "b",
+    "content": "Căn cứ chuyển giao quyền sử dụng;"
+  },
+  {
+    "id": "point_1198",
+    "type": "point",
+    "key": 1198,
+    "symbol": "c",
+    "content": "Dạng hợp đồng;"
+  },
+  {
+    "id": "point_1199",
+    "type": "point",
+    "key": 1199,
+    "symbol": "d",
+    "content": "Phạm vi chuyển giao, gồm giới hạn quyền sử dụng, giới hạn lãnh thổ;"
+  },
+  {
+    "id": "point_1201",
+    "type": "point",
+    "key": 1201,
+    "symbol": "e",
+    "content": "Giá chuyển giao quyền sử dụng;"
+  },
+  {
+    "id": "point_1202",
+    "type": "point",
+    "key": 1202,
+    "symbol": "g",
+    "content": "Quyền và nghĩa vụ của bên chuyển quyền và bên được chuyển quyền."
+  },
+  {
+    "id": "point_1204",
+    "type": "point",
+    "key": 1204,
+    "symbol": "a",
+    "content": "Cấm bên được chuyển quyền cải tiến đối tượng sở hữu công nghiệp, trừ nhãn hiệu; buộc bên được chuyển quyền phải chuyển giao miễn phí cho bên chuyển quyền các cải tiến đối tượng sở hữu công nghiệp do bên được chuyển quyền tạo ra hoặc quyền đăng ký sở hữu công nghiệp, quyền sở hữu công nghiệp đối với các cải tiến đó;"
+  },
+  {
+    "id": "point_1205",
+    "type": "point",
+    "key": 1205,
+    "symbol": "b",
+    "content": "Trực tiếp hoặc gián tiếp hạn chế bên được chuyển quyền xuất khẩu hàng hoá, dịch vụ được sản xuất hoặc cung cấp theo hợp đồng sử dụng đối tượng sở hữu công nghiệp sang các vùng lãnh thổ không phải là nơi mà bên chuyển quyền nắm giữ quyền sở hữu công nghiệp tương ứng hoặc có độc quyền nhập khẩu hàng hoá đó;"
+  },
+  {
+    "id": "point_1206",
+    "type": "point",
+    "key": 1206,
+    "symbol": "c",
+    "content": "Buộc bên được chuyển quyền phải mua toàn bộ hoặc một tỷ lệ nhất định các nguyên liệu, linh kiện hoặc thiết bị của bên chuyển quyền hoặc của bên thứ ba do bên chuyển quyền chỉ định mà không nhằm mục đích bảo đảm chất lượng hàng hoá, dịch vụ do bên được chuyển quyền sản xuất hoặc cung cấp;"
+  },
+  {
+    "id": "point_1207",
+    "type": "point",
+    "key": 1207,
+    "symbol": "d",
+    "content": "Cấm bên được chuyển quyền khiếu kiện về hiệu lực của quyền sở hữu công nghiệp hoặc quyền chuyển giao của bên chuyển quyền."
+  },
+  {
+    "id": "point_1213",
+    "type": "point",
+    "key": 1213,
+    "symbol": "a",
+    "content": "Việc sử dụng sáng chế nhằm mục đích công cộng, phi thương mại, phục vụ quốc phòng, an ninh, phòng bệnh, chữa bệnh, dinh dưỡng cho Nhân dân hoặc đáp ứng các nhu cầu cấp thiết của xã hội;"
+  },
+  {
+    "id": "point_1214",
+    "type": "point",
+    "key": 1214,
+    "symbol": "b",
+    "content": "Người nắm độc quyền sử dụng sáng chế không thực hiện nghĩa vụ sử dụng sáng chế quy định tại khoản 1 Điều 136 và khoản 5 Điều 142 của Luật này sau khi kết thúc bốn năm kể từ ngày nộp đơn đăng ký sáng chế và kết thúc ba năm kể từ ngày cấp Bằng độc quyền sáng chế;"
+  },
+  {
+    "id": "point_1215",
+    "type": "point",
+    "key": 1215,
+    "symbol": "c",
+    "content": "Người có nhu cầu sử dụng sáng chế không đạt được thoả thuận với người nắm độc quyền sử dụng sáng chế về việc ký kết hợp đồng sử dụng sáng chế mặc dù trong một thời gian hợp lý đã cố gắng thương lượng với mức giá và các điều kiện thương mại thoả đáng;"
+  },
+  {
+    "id": "point_1216",
+    "type": "point",
+    "key": 1216,
+    "symbol": "d",
+    "content": "Người nắm độc quyền sử dụng sáng chế bị coi là thực hiện hành vi hạn chế cạnh tranh bị cấm theo quy định của pháp luật về cạnh tranh;"
+  },
+  {
+    "id": "point_1221",
+    "type": "point",
+    "key": 1221,
+    "symbol": "a",
+    "content": "Quyền sử dụng được chuyển giao thuộc dạng không độc quyền;"
+  },
+  {
+    "id": "point_1222",
+    "type": "point",
+    "key": 1222,
+    "symbol": "b",
+    "content": "[150] Quyền sử dụng được chuyển giao chỉ được giới hạn trong phạm vi và thời hạn đủ để đáp ứng mục tiêu chuyển giao, trừ trường hợp quy định tại điểm d khoản 1 Điều 145 của Luật này. Đối với sáng chế trong lĩnh vực công nghệ bán dẫn thì việc chuyển giao quyền sử dụng chỉ nhằm mục đích công cộng, phi thương mại hoặc nhằm xử lý hành vi hạn chế cạnh tranh theo quy định của pháp luật về cạnh tranh;"
+  },
+  {
+    "id": "point_1223",
+    "type": "point",
+    "key": 1223,
+    "symbol": "c",
+    "content": "Người được chuyển giao quyền sử dụng không được chuyển nhượng quyền đó cho người khác, trừ trường hợp chuyển nhượng cùng với cơ sở kinh doanh của mình và không được chuyển giao quyền sử dụng thứ cấp cho người khác;"
+  },
+  {
+    "id": "point_1224",
+    "type": "point",
+    "key": 1224,
+    "symbol": "d",
+    "content": "[151] Người được chuyển giao quyền sử dụng phải trả cho người nắm độc quyền sử dụng sáng chế khoản tiền đền bù theo thỏa thuận, trường hợp không đạt được thỏa thuận thì thực hiện theo quy định của Chính phủ, trừ trường hợp quyền sử dụng sáng chế được chuyển giao theo quyết định bắt buộc để nhập khẩu dược phẩm theo cơ chế của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và khoản tiền đền bù cho việc sử dụng sáng chế được chuyển giao theo quyết định bắt buộc đã được trả tại nước xuất khẩu;"
+  },
+  {
+    "id": "point_1227",
+    "type": "point",
+    "key": 1227,
+    "symbol": "a",
+    "content": "Người nắm độc quyền sử dụng sáng chế cơ bản cũng được chuyển giao quyền sử dụng sáng chế phụ thuộc với những điều kiện hợp lý;"
+  },
+  {
+    "id": "point_1228",
+    "type": "point",
+    "key": 1228,
+    "symbol": "b",
+    "content": "Người được chuyển giao quyền sử dụng sáng chế cơ bản không được chuyển nhượng quyền đó, trừ trường hợp chuyển nhượng cùng với toàn bộ quyền đối với sáng chế phụ thuộc."
+  },
+  {
+    "id": "point_1258",
+    "type": "point",
+    "key": 1258,
+    "symbol": "a",
+    "content": "Đại diện cho tổ chức, cá nhân trước cơ quan nhà nước có thẩm quyền về xác lập và bảo vệ[155] quyền sở hữu công nghiệp;"
+  },
+  {
+    "id": "point_1259",
+    "type": "point",
+    "key": 1259,
+    "symbol": "b",
+    "content": "Tư vấn về vấn đề liên quan đến thủ tục xác lập và bảo vệ[156] quyền sở hữu công nghiệp;"
+  },
+  {
+    "id": "point_1260",
+    "type": "point",
+    "key": 1260,
+    "symbol": "c",
+    "content": "Các dịch vụ khác liên quan đến thủ tục xác lập và bảo vệ[157] quyền sở hữu công nghiệp."
+  },
+  {
+    "id": "point_1266",
+    "type": "point",
+    "key": 1266,
+    "symbol": "a",
+    "content": "Đồng thời đại diện cho các bên tranh chấp với nhau về quyền sở hữu công nghiệp;"
+  },
+  {
+    "id": "point_1267",
+    "type": "point",
+    "key": 1267,
+    "symbol": "b",
+    "content": "Rút đơn yêu cầu cấp văn bằng bảo hộ, tuyên bố từ bỏ sự bảo hộ, rút đơn khiếu nại về việc xác lập quyền sở hữu công nghiệp nếu không được bên uỷ quyền đại diện cho phép;"
+  },
+  {
+    "id": "point_1268",
+    "type": "point",
+    "key": 1268,
+    "symbol": "c",
+    "content": "Lừa dối hoặc ép buộc khách hàng trong việc giao kết và thực hiện hợp đồng dịch vụ đại diện sở hữu công nghiệp."
+  },
+  {
+    "id": "point_1271",
+    "type": "point",
+    "key": 1271,
+    "symbol": "a",
+    "content": "Thông báo các khoản, mức phí, lệ phí liên quan đến thủ tục xác lập và bảo vệ quyền sở hữu công nghiệp cho khách hàng;"
+  },
+  {
+    "id": "point_1272",
+    "type": "point",
+    "key": 1272,
+    "symbol": "b",
+    "content": "Giữ bí mật thông tin, tài liệu được giao liên quan đến vụ việc mà mình đại diện;"
+  },
+  {
+    "id": "point_1273",
+    "type": "point",
+    "key": 1273,
+    "symbol": "c",
+    "content": "Thông tin trung thực và đầy đủ các thông báo, yêu cầu của cơ quan nhà nước có thẩm quyền xác lập và bảo vệ quyền sở hữu công nghiệp; giao kịp thời văn bằng bảo hộ và các quyết định khác cho bên được đại diện;"
+  },
+  {
+    "id": "point_1274",
+    "type": "point",
+    "key": 1274,
+    "symbol": "d",
+    "content": "Thực hiện kịp thời các yêu cầu của cơ quan nhà nước có thẩm quyền xác lập và bảo vệ quyền sở hữu công nghiệp đối với bên được đại diện để bảo vệ quyền và lợi ích hợp pháp của bên được đại diện;"
+  },
+  {
+    "id": "point_1282",
+    "type": "point",
+    "key": 1282,
+    "symbol": "a",
+    "content": "Có Chứng chỉ hành nghề dịch vụ đại diện sở hữu công nghiệp;"
+  },
+  {
+    "id": "point_1283",
+    "type": "point",
+    "key": 1283,
+    "symbol": "b",
+    "content": "Hoạt động cho một tổ chức dịch vụ đại diện sở hữu công nghiệp."
+  },
+  {
+    "id": "point_1285",
+    "type": "point",
+    "key": 1285,
+    "symbol": "a",
+    "content": "Là công dân Việt Nam, có năng lực hành vi dân sự đầy đủ;"
+  },
+  {
+    "id": "point_1286",
+    "type": "point",
+    "key": 1286,
+    "symbol": "b",
+    "content": "Thường trú tại Việt Nam;"
+  },
+  {
+    "id": "point_1287",
+    "type": "point",
+    "key": 1287,
+    "symbol": "c",
+    "content": "Có bằng cử nhân hoặc văn bằng trình độ tương đương đối với trường hợp hành nghề trong lĩnh vực nhãn hiệu, chỉ dẫn địa lý, tên thương mại, chống cạnh tranh không lành mạnh, bí mật kinh doanh; có bằng cử nhân hoặc văn bằng trình độ tương đương chuyên ngành khoa học tự nhiên hoặc khoa học kỹ thuật đối với trường hợp hành nghề trong lĩnh vực sáng chế, kiểu dáng công nghiệp, thiết kế bố trí;"
+  },
+  {
+    "id": "point_1288",
+    "type": "point",
+    "key": 1288,
+    "symbol": "d",
+    "content": "Đã trực tiếp làm công tác pháp luật về sở hữu công nghiệp từ năm năm trở lên hoặc đã trực tiếp làm công tác thẩm định các loại đơn đăng ký sở hữu công nghiệp tại cơ quan quốc gia hoặc quốc tế về sở hữu công nghiệp từ năm năm trở lên hoặc đã tốt nghiệp khóa đào tạo pháp luật về sở hữu công nghiệp được cơ quan có thẩm quyền công nhận;"
+  },
+  {
+    "id": "point_1290",
+    "type": "point",
+    "key": 1290,
+    "symbol": "e",
+    "content": "Đã đạt yêu cầu tại kỳ kiểm tra về nghiệp vụ đại diện sở hữu công nghiệp do cơ quan có thẩm quyền tổ chức."
+  },
+  {
+    "id": "point_1312",
+    "type": "point",
+    "key": 1312,
+    "symbol": "a",
+    "content": "Giống cây trồng mà vật liệu nhân giống hoặc vật liệu thu hoạch của giống đó được sử dụng một cách rộng rãi trên thị trường ở bất kỳ quốc gia nào tại thời điểm nộp đơn đăng ký bảo hộ;"
+  },
+  {
+    "id": "point_1313",
+    "type": "point",
+    "key": 1313,
+    "symbol": "b",
+    "content": "Giống cây trồng đã được bảo hộ hoặc đưa vào Danh mục giống cây trồng ở bất kỳ quốc gia nào;"
+  },
+  {
+    "id": "point_1314",
+    "type": "point",
+    "key": 1314,
+    "symbol": "c",
+    "content": "Giống cây trồng là đối tượng trong đơn đăng ký bảo hộ hoặc đơn đăng ký vào Danh mục giống cây trồng ở bất kỳ quốc gia nào, nếu các đơn này không bị từ chối."
+  },
+  {
+    "id": "point_1323",
+    "type": "point",
+    "key": 1323,
+    "symbol": "a",
+    "content": "[170] Chỉ bao gồm các chữ số, trừ trường hợp chữ số liên quan đến đặc tính hoặc sự hình thành giống đó hoặc bao gồm cả tên loài của giống cây trồng đó;"
+  },
+  {
+    "id": "point_1324",
+    "type": "point",
+    "key": 1324,
+    "symbol": "b",
+    "content": "Vi phạm đạo đức xã hội;"
+  },
+  {
+    "id": "point_1325",
+    "type": "point",
+    "key": 1325,
+    "symbol": "c",
+    "content": "[171] Dễ gây hiểu nhầm về các đặc trưng, đặc tính, giá trị của giống đó;"
+  },
+  {
+    "id": "point_1326",
+    "type": "point",
+    "key": 1326,
+    "symbol": "d",
+    "content": "Dễ gây hiểu nhầm về danh tính của tác giả;"
+  },
+  {
+    "id": "point_1328",
+    "type": "point",
+    "key": 1328,
+    "symbol": "e",
+    "content": "Ảnh hưởng đến quyền đã có trước của tổ chức, cá nhân khác."
+  },
+  {
+    "id": "point_1339",
+    "type": "point",
+    "key": 1339,
+    "symbol": "a",
+    "content": "Tác giả trực tiếp chọn tạo hoặc phát hiện và phát triển giống cây trồng bằng công sức và chi phí của mình;"
+  },
+  {
+    "id": "point_1340",
+    "type": "point",
+    "key": 1340,
+    "symbol": "b",
+    "content": "Tổ chức, cá nhân đầu tư cho tác giả chọn tạo hoặc phát hiện và phát triển giống cây trồng dưới hình thức giao việc, thuê việc, trừ trường hợp các bên có thỏa thuận khác hoặc trường hợp quy định tại khoản 3 và khoản 4 Điều này;"
+  },
+  {
+    "id": "point_1341",
+    "type": "point",
+    "key": 1341,
+    "symbol": "c",
+    "content": "Tổ chức, cá nhân được chuyển giao, thừa kế, kế thừa quyền đăng ký bảo hộ giống cây trồng."
+  },
+  {
+    "id": "point_1347",
+    "type": "point",
+    "key": 1347,
+    "symbol": "a",
+    "content": "Là doanh nghiệp, hợp tác xã, tổ chức hành nghề luật sư, tổ chức dịch vụ khoa học và công nghệ Việt Nam được thành lập và hoạt động theo quy định của pháp luật, trừ tổ chức hành nghề luật sư nước ngoài hành nghề tại Việt Nam;"
+  },
+  {
+    "id": "point_1348",
+    "type": "point",
+    "key": 1348,
+    "symbol": "b",
+    "content": "Có ít nhất một cá nhân có Chứng chỉ hành nghề dịch vụ đại diện quyền đối với giống cây trồng."
+  },
+  {
+    "id": "point_1351",
+    "type": "point",
+    "key": 1351,
+    "symbol": "a",
+    "content": "Thông báo các khoản, mức phí, lệ phí liên quan đến thủ tục xác lập và bảo vệ quyền đối với giống cây trồng cho khách hàng;"
+  },
+  {
+    "id": "point_1352",
+    "type": "point",
+    "key": 1352,
+    "symbol": "b",
+    "content": "Giữ bí mật thông tin, tài liệu được giao liên quan đến vụ việc mà mình đại diện;"
+  },
+  {
+    "id": "point_1353",
+    "type": "point",
+    "key": 1353,
+    "symbol": "c",
+    "content": "Thông tin trung thực và đầy đủ các thông báo, yêu cầu của cơ quan nhà nước có thẩm quyền xác lập và bảo vệ quyền đối với giống cây trồng; giao kịp thời Bằng bảo hộ giống cây trồng và các quyết định khác cho bên được đại diện;"
+  },
+  {
+    "id": "point_1354",
+    "type": "point",
+    "key": 1354,
+    "symbol": "d",
+    "content": "Thực hiện kịp thời các yêu cầu của cơ quan nhà nước có thẩm quyền xác lập và bảo vệ quyền đối với giống cây trồng đối với bên được đại diện để bảo vệ quyền và lợi ích hợp pháp của bên được đại diện;"
+  },
+  {
+    "id": "point_1356",
+    "type": "point",
+    "key": 1356,
+    "symbol": "e",
+    "content": "Tổ chức dịch vụ đại diện quyền đối với giống cây trồng phải chịu trách nhiệm dân sự đối với người thực hiện hoạt động đại diện quyền đối với giống cây trồng nhân danh tổ chức."
+  },
+  {
+    "id": "point_1358",
+    "type": "point",
+    "key": 1358,
+    "symbol": "a",
+    "content": "Có Chứng chỉ hành nghề dịch vụ đại diện quyền đối với giống cây trồng;"
+  },
+  {
+    "id": "point_1359",
+    "type": "point",
+    "key": 1359,
+    "symbol": "b",
+    "content": "Hoạt động trong một tổ chức dịch vụ đại diện quyền đối với giống cây trồng."
+  },
+  {
+    "id": "point_1361",
+    "type": "point",
+    "key": 1361,
+    "symbol": "a",
+    "content": "Là công dân Việt Nam, có năng lực hành vi dân sự đầy đủ;"
+  },
+  {
+    "id": "point_1362",
+    "type": "point",
+    "key": 1362,
+    "symbol": "b",
+    "content": "Thường trú tại Việt Nam;"
+  },
+  {
+    "id": "point_1363",
+    "type": "point",
+    "key": 1363,
+    "symbol": "c",
+    "content": "Có bằng cử nhân hoặc văn bằng trình độ tương đương;"
+  },
+  {
+    "id": "point_1364",
+    "type": "point",
+    "key": 1364,
+    "symbol": "d",
+    "content": "Đã trực tiếp làm công tác pháp luật về quyền đối với giống cây trồng từ năm năm trở lên hoặc đã trực tiếp làm công tác thẩm định đơn đăng ký quyền đối với giống cây trồng tại cơ quan quốc gia hoặc quốc tế về quyền đối với giống cây trồng từ năm năm trở lên hoặc đã tốt nghiệp khóa đào tạo pháp luật về quyền đối với giống cây trồng được cơ quan có thẩm quyền công nhận;"
+  },
+  {
+    "id": "point_1366",
+    "type": "point",
+    "key": 1366,
+    "symbol": "e",
+    "content": "Đã đạt yêu cầu tại kỳ kiểm tra về nghiệp vụ đại diện quyền đối với giống cây trồng do cơ quan có thẩm quyền tổ chức."
+  },
+  {
+    "id": "point_1385",
+    "type": "point",
+    "key": 1385,
+    "symbol": "a",
+    "content": "Giống cây trồng được bảo hộ không còn đáp ứng điều kiện về tính đồng nhất và tính ổn định như tại thời điểm cấp Bằng;"
+  },
+  {
+    "id": "point_1386",
+    "type": "point",
+    "key": 1386,
+    "symbol": "b",
+    "content": "Chủ bằng bảo hộ không nộp lệ phí duy trì hiệu lực theo quy định;"
+  },
+  {
+    "id": "point_1387",
+    "type": "point",
+    "key": 1387,
+    "symbol": "c",
+    "content": "Chủ bằng bảo hộ không cung cấp tài liệu, vật liệu nhân giống cần thiết để duy trì và lưu giữ giống cây trồng theo quy định;"
+  },
+  {
+    "id": "point_1388",
+    "type": "point",
+    "key": 1388,
+    "symbol": "d",
+    "content": "Chủ bằng bảo hộ không thay đổi tên giống cây trồng theo yêu cầu của cơ quan quản lý nhà nước về quyền đối với giống cây trồng."
+  },
+  {
+    "id": "point_1398",
+    "type": "point",
+    "key": 1398,
+    "symbol": "a",
+    "content": "[177] Đơn đăng ký bảo hộ giống cây trồng do người không có quyền đăng ký thực hiện việc đăng ký;"
+  },
+  {
+    "id": "point_1399",
+    "type": "point",
+    "key": 1399,
+    "symbol": "b",
+    "content": "Giống cây trồng được bảo hộ không đáp ứng các điều kiện về tính mới hoặc tính khác biệt tại thời điểm cấp Bằng bảo hộ giống cây trồng;"
+  },
+  {
+    "id": "point_1400",
+    "type": "point",
+    "key": 1400,
+    "symbol": "c",
+    "content": "Giống cây trồng không đáp ứng các điều kiện về tính đồng nhất hoặc tính ổn định trong trường hợp Bằng bảo hộ giống cây trồng được cấp dựa trên kết quả khảo nghiệm kỹ thuật do người đăng ký thực hiện."
+  },
+  {
+    "id": "point_1414",
+    "type": "point",
+    "key": 1414,
+    "symbol": "a",
+    "content": "Tờ khai đăng ký theo mẫu quy định;"
+  },
+  {
+    "id": "point_1415",
+    "type": "point",
+    "key": 1415,
+    "symbol": "b",
+    "content": "Ảnh chụp, tờ khai kỹ thuật theo mẫu quy định;"
+  },
+  {
+    "id": "point_1416",
+    "type": "point",
+    "key": 1416,
+    "symbol": "c",
+    "content": "Giấy uỷ quyền, nếu đơn được nộp thông qua đại diện;"
+  },
+  {
+    "id": "point_1417",
+    "type": "point",
+    "key": 1417,
+    "symbol": "d",
+    "content": "Tài liệu chứng minh quyền đăng ký, nếu người đăng ký là người được chuyển giao quyền đăng ký;"
+  },
+  {
+    "id": "point_1419",
+    "type": "point",
+    "key": 1419,
+    "symbol": "e",
+    "content": "Chứng từ nộp phí, lệ phí."
+  },
+  {
+    "id": "point_1421",
+    "type": "point",
+    "key": 1421,
+    "symbol": "a",
+    "content": "Giấy uỷ quyền;"
+  },
+  {
+    "id": "point_1422",
+    "type": "point",
+    "key": 1422,
+    "symbol": "b",
+    "content": "Tài liệu chứng minh quyền đăng ký;"
+  },
+  {
+    "id": "point_1423",
+    "type": "point",
+    "key": 1423,
+    "symbol": "c",
+    "content": "Tài liệu chứng minh quyền ưu tiên;"
+  },
+  {
+    "id": "point_1424",
+    "type": "point",
+    "key": 1424,
+    "symbol": "d",
+    "content": "Các tài liệu khác để bổ trợ cho đơn."
+  },
+  {
+    "id": "point_1426",
+    "type": "point",
+    "key": 1426,
+    "symbol": "a",
+    "content": "Bản sao đơn hoặc các đơn đầu tiên có xác nhận của cơ quan nhận đơn;"
+  },
+  {
+    "id": "point_1427",
+    "type": "point",
+    "key": 1427,
+    "symbol": "b",
+    "content": "Giấy chuyển giao, thừa kế, kế thừa quyền ưu tiên, nếu quyền đó được thụ hưởng từ người khác."
+  },
+  {
+    "id": "point_1435",
+    "type": "point",
+    "key": 1435,
+    "symbol": "a",
+    "content": "Đơn không đáp ứng các yêu cầu về hình thức theo quy định;"
+  },
+  {
+    "id": "point_1436",
+    "type": "point",
+    "key": 1436,
+    "symbol": "b",
+    "content": "[179] (được bãi bỏ)"
+  },
+  {
+    "id": "point_1437",
+    "type": "point",
+    "key": 1437,
+    "symbol": "c",
+    "content": "Đơn do người không có quyền đăng ký nộp, kể cả trường hợp quyền đăng ký thuộc nhiều tổ chức, cá nhân, nhưng một hoặc nhiều người trong số đó không đồng ý thực hiện việc đăng ký."
+  },
+  {
+    "id": "point_1439",
+    "type": "point",
+    "key": 1439,
+    "symbol": "a",
+    "content": "Thông báo từ chối chấp nhận đơn đối với các trường hợp quy định tại[180] điểm c khoản 2 Điều này, trong đó nêu rõ lý do từ chối;"
+  },
+  {
+    "id": "point_1440",
+    "type": "point",
+    "key": 1440,
+    "symbol": "b",
+    "content": "Thông báo cho người đăng ký khắc phục những thiếu sót trong trường hợp quy định tại điểm a khoản 2 Điều này và ấn định trong thời hạn ba mươi ngày, kể từ ngày nhận được thông báo, người đăng ký phải khắc phục các thiếu sót đó;"
+  },
+  {
+    "id": "point_1441",
+    "type": "point",
+    "key": 1441,
+    "symbol": "c",
+    "content": "Thông báo từ chối chấp nhận đơn, nếu người đăng ký không khắc phục thiếu sót hoặc không có ý kiến xác đáng phản đối thông báo quy định tại điểm b khoản này;"
+  },
+  {
+    "id": "point_1442",
+    "type": "point",
+    "key": 1442,
+    "symbol": "d",
+    "content": "[181] Thông báo chấp nhận đơn nếu đơn này hợp lệ hoặc người đăng ký khắc phục thiếu sót đạt yêu cầu hoặc có ý kiến xác đáng phản đối thông báo quy định tại điểm b khoản này, trong đó yêu cầu người đăng ký gửi mẫu giống đến cơ sở khảo nghiệm để tiến hành khảo nghiệm kỹ thuật trong thời hạn ba mươi ngày trước thời vụ gieo trồng đầu tiên kể từ ngày ban hành thông báo chấp nhận đơn đăng ký bảo hộ giống cây trồng đó, trừ trường hợp giống cây trồng do người đăng ký tự khảo nghiệm theo quy định tại khoản 2 Điều 178 của Luật này."
+  },
+  {
+    "id": "point_1448",
+    "type": "point",
+    "key": 1448,
+    "symbol": "a",
+    "content": "Thẩm định tính mới và tên gọi phù hợp của giống cây trồng;"
+  },
+  {
+    "id": "point_1449",
+    "type": "point",
+    "key": 1449,
+    "symbol": "b",
+    "content": "Thẩm định kết quả khảo nghiệm kỹ thuật đối với giống cây trồng."
+  },
+  {
+    "id": "point_1456",
+    "type": "point",
+    "key": 1456,
+    "symbol": "a",
+    "content": "Sửa đổi, bổ sung đơn nhưng không được làm thay đổi bản chất đơn đăng ký bảo hộ;"
+  },
+  {
+    "id": "point_1457",
+    "type": "point",
+    "key": 1457,
+    "symbol": "b",
+    "content": "Yêu cầu ghi nhận thay đổi tên, địa chỉ của người đăng ký;"
+  },
+  {
+    "id": "point_1458",
+    "type": "point",
+    "key": 1458,
+    "symbol": "c",
+    "content": "Yêu cầu ghi nhận thay đổi người đăng ký do chuyển nhượng đơn theo hợp đồng hoặc thừa kế, kế thừa;"
+  },
+  {
+    "id": "point_1486",
+    "type": "point",
+    "key": 1486,
+    "symbol": "a",
+    "content": "Sản xuất hoặc nhân giống;"
+  },
+  {
+    "id": "point_1487",
+    "type": "point",
+    "key": 1487,
+    "symbol": "b",
+    "content": "Chế biến nhằm mục đích nhân giống;"
+  },
+  {
+    "id": "point_1488",
+    "type": "point",
+    "key": 1488,
+    "symbol": "c",
+    "content": "Chào hàng;"
+  },
+  {
+    "id": "point_1489",
+    "type": "point",
+    "key": 1489,
+    "symbol": "d",
+    "content": "Bán hoặc thực hiện các hoạt động tiếp cận thị trường khác;"
+  },
+  {
+    "id": "point_1491",
+    "type": "point",
+    "key": 1491,
+    "symbol": "e",
+    "content": "Nhập khẩu;"
+  },
+  {
+    "id": "point_1492",
+    "type": "point",
+    "key": 1492,
+    "symbol": "g",
+    "content": "Lưu giữ để thực hiện các hành vi quy định tại các điểm a, b, c, d, đ và e khoản này."
+  },
+  {
+    "id": "point_1515",
+    "type": "point",
+    "key": 1515,
+    "symbol": "a",
+    "content": "Sử dụng giống cây trồng phục vụ nhu cầu cá nhân và phi thương mại;"
+  },
+  {
+    "id": "point_1516",
+    "type": "point",
+    "key": 1516,
+    "symbol": "b",
+    "content": "Sử dụng giống cây trồng nhằm mục đích thử nghiệm;"
+  },
+  {
+    "id": "point_1517",
+    "type": "point",
+    "key": 1517,
+    "symbol": "c",
+    "content": "Sử dụng giống cây trồng để tạo ra giống cây trồng khác, trừ trường hợp quy định tại Điều 187 của Luật này;"
+  },
+  {
+    "id": "point_1518",
+    "type": "point",
+    "key": 1518,
+    "symbol": "d",
+    "content": "Hộ sản xuất cá thể sử dụng sản phẩm thu hoạch từ giống cây trồng để tự nhân giống và gieo trồng cho vụ sau trên diện tích đất của mình."
+  },
+  {
+    "id": "point_1520",
+    "type": "point",
+    "key": 1520,
+    "symbol": "a",
+    "content": "Liên quan đến việc nhân tiếp giống cây trồng đó;"
+  },
+  {
+    "id": "point_1521",
+    "type": "point",
+    "key": 1521,
+    "symbol": "b",
+    "content": "Liên quan đến việc xuất khẩu các vật liệu của giống cây trồng có khả năng nhân giống vào những nước không bảo hộ các chi hoặc loài cây trồng đó, trừ trường hợp xuất khẩu vật liệu nhằm mục đích tiêu dùng."
+  },
+  {
+    "id": "point_1524",
+    "type": "point",
+    "key": 1524,
+    "symbol": "a",
+    "content": "10% lợi nhuận trước thuế mà chủ Bằng bảo hộ giống cây trồng thu được do sử dụng giống cây trồng được bảo hộ để sản xuất, kinh doanh;"
+  },
+  {
+    "id": "point_1525",
+    "type": "point",
+    "key": 1525,
+    "symbol": "b",
+    "content": "15% tổng số tiền mà chủ Bằng bảo hộ giống cây trồng nhận được trong mỗi lần nhận tiền thanh toán do chuyển giao quyền sử dụng giống cây trồng trước khi nộp thuế theo quy định;"
+  },
+  {
+    "id": "point_1526",
+    "type": "point",
+    "key": 1526,
+    "symbol": "c",
+    "content": "35% tổng số tiền mà chủ Bằng bảo hộ giống cây trồng nhận được từ việc chuyển nhượng quyền đối với giống cây trồng trong lần đầu tiên trước khi nộp thuế theo quy định và không được nhận thù lao đối với lần chuyển nhượng tiếp theo và thù lao theo quy định tại điểm a và điểm b khoản này."
+  },
+  {
+    "id": "point_1528",
+    "type": "point",
+    "key": 1528,
+    "symbol": "a",
+    "content": "Tối thiểu 10% và tối đa 15% lợi nhuận trước thuế mà chủ Bằng bảo hộ giống cây trồng thu được do sử dụng giống cây trồng được bảo hộ để sản xuất, kinh doanh;"
+  },
+  {
+    "id": "point_1529",
+    "type": "point",
+    "key": 1529,
+    "symbol": "b",
+    "content": "Tối thiểu 15% và tối đa 20% tổng số tiền mà chủ Bằng bảo hộ giống cây trồng nhận được trong mỗi lần nhận tiền thanh toán do chuyển giao quyền sử dụng giống cây trồng trước khi nộp thuế theo quy định;"
+  },
+  {
+    "id": "point_1530",
+    "type": "point",
+    "key": 1530,
+    "symbol": "c",
+    "content": "Tối thiểu 20% và tối đa 35% tổng số tiền mà chủ Bằng bảo hộ giống cây trồng nhận được từ việc chuyển nhượng quyền đối với giống cây trồng trong lần đầu tiên trước khi nộp thuế theo quy định và không được nhận thù lao đối với lần chuyển nhượng tiếp theo và thù lao theo quy định tại điểm a và điểm b khoản này."
+  },
+  {
+    "id": "point_1540",
+    "type": "point",
+    "key": 1540,
+    "symbol": "a",
+    "content": "Trường hợp nhiệm vụ khoa học và công nghệ sử dụng toàn bộ ngân sách nhà nước thì tối thiểu 50% phần lợi nhuận còn lại được dùng để đầu tư cho hoạt động khoa học và công nghệ; số lợi nhuận còn lại được sử dụng theo quy chế quản lý tài chính của tổ chức chủ trì;"
+  },
+  {
+    "id": "point_1541",
+    "type": "point",
+    "key": 1541,
+    "symbol": "b",
+    "content": "Trường hợp nhiệm vụ khoa học và công nghệ được đầu tư bằng nhiều nguồn vốn thì phần lợi nhuận còn lại được chia cho các bên tương ứng với tỷ lệ vốn đã đóng góp vào nhiệm vụ khoa học và công nghệ đó. Phần lợi nhuận tương ứng với tỷ lệ góp vốn của Nhà nước được tổ chức chủ trì sử dụng theo quy định tại điểm a khoản này."
+  },
+  {
+    "id": "point_1546",
+    "type": "point",
+    "key": 1546,
+    "symbol": "a",
+    "content": "Tổ chức chủ trì nhiệm vụ khoa học và công nghệ không thực hiện nghĩa vụ theo quy định tại khoản 1 Điều 191a của Luật này;"
+  },
+  {
+    "id": "point_1547",
+    "type": "point",
+    "key": 1547,
+    "symbol": "b",
+    "content": "Tổ chức chủ trì nhiệm vụ khoa học và công nghệ có văn bản báo cáo đại diện chủ sở hữu nhà nước về việc không có nhu cầu đăng ký."
+  },
+  {
+    "id": "point_1550",
+    "type": "point",
+    "key": 1550,
+    "symbol": "a",
+    "content": "Người nắm độc quyền sử dụng không thực hiện trong một thời gian hợp lý các biện pháp hiệu quả để sử dụng giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ mà Nhà nước hỗ trợ trên 30% tổng số vốn;"
+  },
+  {
+    "id": "point_1551",
+    "type": "point",
+    "key": 1551,
+    "symbol": "b",
+    "content": "Việc sử dụng nhằm mục đích công cộng, phi thương mại, phục vụ quốc phòng, an ninh, phòng bệnh, chữa bệnh, bảo đảm dinh dưỡng cho nhân dân hoặc đáp ứng các nhu cầu cấp thiết khác của xã hội."
+  },
+  {
+    "id": "point_1553",
+    "type": "point",
+    "key": 1553,
+    "symbol": "a",
+    "content": "Đối với giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ sử dụng toàn bộ ngân sách nhà nước, tổ chức, cá nhân được phép sử dụng không phải trả tiền đền bù;"
+  },
+  {
+    "id": "point_1554",
+    "type": "point",
+    "key": 1554,
+    "symbol": "b",
+    "content": "Đối với giống cây trồng được chọn tạo hoặc phát hiện và phát triển là kết quả của nhiệm vụ khoa học và công nghệ được đầu tư bằng nhiều nguồn vốn, trong đó có một phần ngân sách nhà nước, tổ chức, cá nhân được phép sử dụng không phải trả tiền đền bù đối với phần quyền sử dụng tương ứng với phần ngân sách nhà nước đầu tư nhưng phải trả tiền đền bù với phần quyền sử dụng tương ứng với phần vốn đầu tư còn lại. Khoản tiền đền bù trả cho người nắm độc quyền sử dụng được xác định theo quy định tại điểm d khoản 3 Điều 195 của Luật này."
+  },
+  {
+    "id": "point_1566",
+    "type": "point",
+    "key": 1566,
+    "symbol": "a",
+    "content": "Chuyển giao quyền sử dụng cho bên thứ ba, nếu được bên giao quyền sử dụng cho phép;"
+  },
+  {
+    "id": "point_1567",
+    "type": "point",
+    "key": 1567,
+    "symbol": "b",
+    "content": "Yêu cầu bên giao quyền sử dụng thực hiện các biện pháp cần thiết phù hợp để chống lại các hành vi xâm phạm của bên thứ ba gây thiệt hại cho mình;"
+  },
+  {
+    "id": "point_1568",
+    "type": "point",
+    "key": 1568,
+    "symbol": "c",
+    "content": "Tiến hành các biện pháp cần thiết để ngăn chặn các hành vi xâm phạm của bên thứ ba, nếu trong thời hạn ba tháng, kể từ ngày nhận được yêu cầu của bên chuyển giao quyền sử dụng không thực hiện yêu cầu quy định tại điểm b khoản này."
+  },
+  {
+    "id": "point_1577",
+    "type": "point",
+    "key": 1577,
+    "symbol": "a",
+    "content": "Việc sử dụng giống cây trồng nhằm mục đích công cộng, phi thư­ơng mại, phục vụ nhu cầu quốc phòng, an ninh, an ninh lương thực và dinh d­ưỡng cho Nhân dân hoặc đáp ứng các nhu cầu cấp thiết của xã hội;"
+  },
+  {
+    "id": "point_1578",
+    "type": "point",
+    "key": 1578,
+    "symbol": "b",
+    "content": "Người có nhu cầu và năng lực sử dụng giống cây trồng không đạt được thoả thuận với ng­ười nắm độc quyền sử dụng giống cây trồng về việc ký kết hợp đồng sử dụng giống cây trồng mặc dù trong một thời gian hợp lý đã cố gắng thương lư­ợng với mức giá và các điều kiện th­ương mại thoả đáng;"
+  },
+  {
+    "id": "point_1579",
+    "type": "point",
+    "key": 1579,
+    "symbol": "c",
+    "content": "Ng­ười nắm độc quyền sử dụng giống cây trồng bị coi là thực hiện hành vi hạn chế cạnh tranh bị cấm theo quy định của pháp luật về cạnh tranh."
+  },
+  {
+    "id": "point_1582",
+    "type": "point",
+    "key": 1582,
+    "symbol": "a",
+    "content": "Quyền sử dụng đư­ợc chuyển giao không phải là quyền độc quyền;"
+  },
+  {
+    "id": "point_1583",
+    "type": "point",
+    "key": 1583,
+    "symbol": "b",
+    "content": "Quyền sử dụng đư­ợc chuyển giao chỉ đ­ược giới hạn trong phạm vi và thời hạn đủ để đáp ứng mục đích chuyển giao và chủ yếu để cung cấp cho thị trường trong n­ước, trừ tr­ường hợp quy định tại điểm c khoản 1 Điều này;"
+  },
+  {
+    "id": "point_1584",
+    "type": "point",
+    "key": 1584,
+    "symbol": "c",
+    "content": "Ng­ười đư­ợc chuyển giao quyền sử dụng không được chuyển nh­ượng quyền đó cho người khác, trừ trư­ờng hợp chuyển như­ợng cùng với cơ sở kinh doanh của mình và không đư­ợc chuyển giao quyền sử dụng thứ cấp cho ngư­ời khác;"
+  },
+  {
+    "id": "point_1585",
+    "type": "point",
+    "key": 1585,
+    "symbol": "d",
+    "content": "Ngư­ời đư­ợc chuyển giao quyền sử dụng phải đền bù thoả đáng cho người nắm độc quyền sử dụng giống cây trồng tuỳ thuộc vào giá trị kinh tế của quyền sử dụng đó trong từng trường hợp cụ thể, phù hợp với khung giá đền bù do Chính phủ quy định."
+  },
+  {
+    "id": "point_1604",
+    "type": "point",
+    "key": 1604,
+    "symbol": "a",
+    "content": "[195] Áp dụng biện pháp công nghệ bảo vệ quyền, đưa thông tin quản lý quyền hoặc áp dụng các biện pháp công nghệ khác nhằm ngăn ngừa hành vi xâm phạm quyền sở hữu trí tuệ;"
+  },
+  {
+    "id": "point_1605",
+    "type": "point",
+    "key": 1605,
+    "symbol": "b",
+    "content": "[196] Yêu cầu tổ chức, cá nhân có hành vi xâm phạm quyền sở hữu trí tuệ phải chấm dứt hành vi xâm phạm, gỡ bỏ và xóa nội dung vi phạm trên môi trường mạng viễn thông và mạng Internet, xin lỗi, cải chính công khai, bồi thường thiệt hại;"
+  },
+  {
+    "id": "point_1606",
+    "type": "point",
+    "key": 1606,
+    "symbol": "c",
+    "content": "Yêu cầu cơ quan nhà nước có thẩm quyền xử lý hành vi xâm phạm quyền sở hữu trí tuệ theo quy định của Luật này và các quy định khác của pháp luật có liên quan;"
+  },
+  {
+    "id": "point_1607",
+    "type": "point",
+    "key": 1607,
+    "symbol": "d",
+    "content": "Khởi kiện ra tòa án hoặc trọng tài để bảo vệ quyền, lợi ích hợp pháp của mình."
+  },
+  {
+    "id": "point_1623",
+    "type": "point",
+    "key": 1623,
+    "symbol": "a",
+    "content": "Chỉ thực hiện việc truyền dẫn nội dung thông tin số hoặc cung cấp khả năng truy nhập đến nội dung thông tin số;"
+  },
+  {
+    "id": "point_1624",
+    "type": "point",
+    "key": 1624,
+    "symbol": "b",
+    "content": "Khi thực hiện chức năng lưu trữ đệm trong quá trình truyền dẫn thông tin, doanh nghiệp cung cấp dịch vụ trung gian phải thực hiện một cách tự động, tạm thời nhằm mục đích trung chuyển thông tin và làm cho việc truyền dẫn thông tin hiệu quả hơn, với các điều kiện sau: chỉ biến đổi thông tin vì lý do công nghệ; tuân thủ các điều kiện truy nhập, sử dụng nội dung thông tin số; tuân thủ các quy tắc về cập nhật nội dung thông tin số được quy định cụ thể theo cách thức được ngành công nghiệp thừa nhận và sử dụng rộng rãi; không ngăn cản việc sử dụng hợp pháp công nghệ được thừa nhận rộng rãi trong ngành công nghiệp để lấy dữ liệu về việc sử dụng nội dung thông tin số; gỡ bỏ nội dung thông tin số hoặc không cho truy nhập đến nội dung thông tin số khi biết rằng nội dung thông tin số đó đã được gỡ bỏ tại nguồn khởi đầu hoặc nguồn khởi đầu đã hủy việc truy nhập đến nội dung thông tin số đó;"
+  },
+  {
+    "id": "point_1625",
+    "type": "point",
+    "key": 1625,
+    "symbol": "c",
+    "content": "Lưu trữ nội dung thông tin số của người sử dụng dịch vụ theo yêu cầu của người sử dụng dịch vụ với các điều kiện sau: không biết rằng nội dung thông tin số đó xâm phạm quyền tác giả, quyền liên quan; có hành động nhanh chóng gỡ bỏ hoặc ngăn chặn việc truy nhập đến nội dung thông tin số đó khi biết rằng nội dung thông tin số đó xâm phạm quyền tác giả, quyền liên quan;"
+  },
+  {
+    "id": "point_1626",
+    "type": "point",
+    "key": 1626,
+    "symbol": "d",
+    "content": "Các trường hợp khác theo quy định của Chính phủ."
+  },
+  {
+    "id": "point_1641",
+    "type": "point",
+    "key": 1641,
+    "symbol": "a",
+    "content": "Giám định về quyền tác giả và quyền liên quan;"
+  },
+  {
+    "id": "point_1642",
+    "type": "point",
+    "key": 1642,
+    "symbol": "b",
+    "content": "Giám định về quyền sở hữu công nghiệp;"
+  },
+  {
+    "id": "point_1643",
+    "type": "point",
+    "key": 1643,
+    "symbol": "c",
+    "content": "Giám định về quyền đối với giống cây trồng."
+  },
+  {
+    "id": "point_1647",
+    "type": "point",
+    "key": 1647,
+    "symbol": "a",
+    "content": "Là công dân Việt Nam, có năng lực hành vi dân sự đầy đủ;"
+  },
+  {
+    "id": "point_1648",
+    "type": "point",
+    "key": 1648,
+    "symbol": "b",
+    "content": "Thường trú tại Việt Nam;"
+  },
+  {
+    "id": "point_1649",
+    "type": "point",
+    "key": 1649,
+    "symbol": "c",
+    "content": "Có phẩm chất đạo đức tốt;"
+  },
+  {
+    "id": "point_1650",
+    "type": "point",
+    "key": 1650,
+    "symbol": "d",
+    "content": "Có trình độ đại học trở lên về chuyên ngành phù hợp với lĩnh vực đề nghị cấp thẻ giám định, đã qua thực tế hoạt động chuyên môn trong lĩnh vực đó từ năm năm trở lên và đạt yêu cầu kiểm tra nghiệp vụ về giám định."
+  },
+  {
+    "id": "point_1652",
+    "type": "point",
+    "key": 1652,
+    "symbol": "a",
+    "content": "Tuân thủ pháp luật, tuân theo trình tự, thủ tục giám định;"
+  },
+  {
+    "id": "point_1653",
+    "type": "point",
+    "key": 1653,
+    "symbol": "b",
+    "content": "Trung thực, chính xác, khách quan, vô tư, kịp thời;"
+  },
+  {
+    "id": "point_1654",
+    "type": "point",
+    "key": 1654,
+    "symbol": "c",
+    "content": "Chỉ kết luận về chuyên môn những vấn đề trong phạm vi được yêu cầu;"
+  },
+  {
+    "id": "point_1655",
+    "type": "point",
+    "key": 1655,
+    "symbol": "d",
+    "content": "Chịu trách nhiệm trước pháp luật về kết luận giám định;"
+  },
+  {
+    "id": "point_1672",
+    "type": "point",
+    "key": 1672,
+    "symbol": "a",
+    "content": "Bản sao Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan, văn bằng bảo hộ; bản trích lục Sổ đăng ký quốc gia về quyền tác giả, quyền liên quan, Sổ đăng ký quốc gia về sở hữu công nghiệp, Sổ đăng  ký quốc gia về giống cây trồng được bảo hộ;"
+  },
+  {
+    "id": "point_1673",
+    "type": "point",
+    "key": 1673,
+    "symbol": "b",
+    "content": "Chứng cứ cần thiết để chứng minh căn cứ phát sinh quyền tác giả, quyền liên quan trong trường hợp không có Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan; chứng cứ cần thiết để chứng minh quyền đối với bí mật kinh doanh, tên thương mại, nhãn hiệu nổi tiếng;"
+  },
+  {
+    "id": "point_1674",
+    "type": "point",
+    "key": 1674,
+    "symbol": "c",
+    "content": "Bản sao hợp đồng sử dụng đối tượng sở hữu trí tuệ trong trường hợp quyền sử dụng được chuyển giao theo hợp đồng."
+  },
+  {
+    "id": "point_1677",
+    "type": "point",
+    "key": 1677,
+    "symbol": "a",
+    "content": "Sản phẩm được sản xuất theo quy trình được bảo hộ là sản phẩm mới;"
+  },
+  {
+    "id": "point_1678",
+    "type": "point",
+    "key": 1678,
+    "symbol": "b",
+    "content": "Sản phẩm được sản xuất theo quy trình được bảo hộ không phải là sản phẩm mới nhưng chủ sở hữu sáng chế cho rằng sản phẩm do bị đơn sản xuất là theo quy trình được bảo hộ và mặc dù đã sử dụng các biện pháp thích hợp nhưng vẫn không thể xác định được quy trình do bị đơn sử dụng."
+  },
+  {
+    "id": "point_1683",
+    "type": "point",
+    "key": 1683,
+    "symbol": "a",
+    "content": "Thiệt hại về vật chất bao gồm các tổn thất về tài sản, mức giảm sút về thu nhập, lợi nhuận, tổn thất về cơ hội kinh doanh, chi phí hợp lý để ngăn chặn, khắc phục thiệt hại;"
+  },
+  {
+    "id": "point_1684",
+    "type": "point",
+    "key": 1684,
+    "symbol": "b",
+    "content": "Thiệt hại về tinh thần bao gồm các tổn thất về danh dự, nhân phẩm, uy tín, danh tiếng và những tổn thất khác về tinh thần gây ra cho tác giả của tác phẩm văn học, nghệ thuật, khoa học; người biểu diễn; tác giả của sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, giống cây trồng."
+  },
+  {
+    "id": "point_1688",
+    "type": "point",
+    "key": 1688,
+    "symbol": "a",
+    "content": "Tổng thiệt hại vật chất tính bằng tiền cộng với khoản lợi nhuận mà bị đơn đã thu được do thực hiện hành vi xâm phạm quyền sở hữu trí tuệ, nếu khoản lợi nhuận bị giảm sút của nguyên đơn chưa được tính vào tổng thiệt hại vật chất;"
+  },
+  {
+    "id": "point_1689",
+    "type": "point",
+    "key": 1689,
+    "symbol": "b",
+    "content": "Giá chuyển giao quyền sử dụng đối tượng sở hữu trí tuệ với giả định bị đơn được nguyên đơn chuyển giao quyền sử dụng đối tượng đó theo hợp đồng sử dụng đối tượng sở hữu trí tuệ trong phạm vi tương ứng với hành vi xâm phạm đã thực hiện;"
+  },
+  {
+    "id": "point_1690",
+    "type": "point",
+    "key": 1690,
+    "symbol": "c",
+    "content": "Thiệt hại vật chất theo các cách tính khác do chủ thể quyền sở hữu trí tuệ đưa ra phù hợp với quy định của pháp luật;"
+  },
+  {
+    "id": "point_1691",
+    "type": "point",
+    "key": 1691,
+    "symbol": "d",
+    "content": "Trong trường hợp không thể xác định được mức bồi thường thiệt hại về vật chất theo các căn cứ quy định tại các điểm a, b và c khoản này thì mức bồi thường thiệt hại về vật chất do Tòa án ấn định, tùy thuộc vào mức độ thiệt hại, nhưng không quá năm trăm triệu đồng."
+  },
+  {
+    "id": "point_1696",
+    "type": "point",
+    "key": 1696,
+    "symbol": "a",
+    "content": "Đang có nguy cơ xảy ra thiệt hại không thể khắc phục được cho chủ thể quyền sở hữu trí tuệ;"
+  },
+  {
+    "id": "point_1697",
+    "type": "point",
+    "key": 1697,
+    "symbol": "b",
+    "content": "Hàng hoá bị nghi ngờ xâm phạm quyền sở hữu trí tuệ hoặc chứng cứ liên quan đến hành vi xâm phạm quyền sở hữu trí tuệ có nguy cơ bị tẩu tán hoặc bị tiêu huỷ nếu không được bảo vệ kịp thời."
+  },
+  {
+    "id": "point_1701",
+    "type": "point",
+    "key": 1701,
+    "symbol": "a",
+    "content": "Thu giữ;"
+  },
+  {
+    "id": "point_1702",
+    "type": "point",
+    "key": 1702,
+    "symbol": "b",
+    "content": "Kê biên;"
+  },
+  {
+    "id": "point_1703",
+    "type": "point",
+    "key": 1703,
+    "symbol": "c",
+    "content": "Niêm phong; cấm thay đổi hiện trạng; cấm di chuyển;"
+  },
+  {
+    "id": "point_1704",
+    "type": "point",
+    "key": 1704,
+    "symbol": "d",
+    "content": "Cấm chuyển dịch quyền sở hữu."
+  },
+  {
+    "id": "point_1709",
+    "type": "point",
+    "key": 1709,
+    "symbol": "a",
+    "content": "Khoản tiền bằng 20% giá trị hàng hoá cần áp dụng biện pháp khẩn cấp tạm thời hoặc tối thiểu hai mươi triệu đồng nếu không thể xác định được giá trị hàng hóa đó;"
+  },
+  {
+    "id": "point_1710",
+    "type": "point",
+    "key": 1710,
+    "symbol": "b",
+    "content": "Chứng từ bảo lãnh của ngân hàng hoặc của tổ chức tín dụng khác."
+  },
+  {
+    "id": "point_1725",
+    "type": "point",
+    "key": 1725,
+    "symbol": "a",
+    "content": "Xâm phạm quyền sở hữu trí tuệ gây thiệt hại cho tác giả, chủ sở hữu, người tiêu dùng hoặc cho xã hội;"
+  },
+  {
+    "id": "point_1726",
+    "type": "point",
+    "key": 1726,
+    "symbol": "b",
+    "content": "Sản xuất, nhập khẩu, vận chuyển, buôn bán hàng hóa giả mạo về sở hữu trí tuệ quy định tại Điều 213 của Luật này hoặc giao cho người khác thực hiện hành vi này;"
+  },
+  {
+    "id": "point_1727",
+    "type": "point",
+    "key": 1727,
+    "symbol": "c",
+    "content": "Sản xuất, nhập khẩu, vận chuyển, buôn bán, tàng trữ tem, nhãn hoặc vật phẩm khác mang nhãn hiệu hoặc chỉ dẫn địa lý giả mạo hoặc giao cho người khác thực hiện hành vi này."
+  },
+  {
+    "id": "point_1747",
+    "type": "point",
+    "key": 1747,
+    "symbol": "a",
+    "content": "Tạm dừng làm thủ tục hải quan đối với hàng hoá bị nghi ngờ xâm phạm quyền sở hữu trí tuệ;"
+  },
+  {
+    "id": "point_1748",
+    "type": "point",
+    "key": 1748,
+    "symbol": "b",
+    "content": "Kiểm tra, giám sát để phát hiện hàng hoá có dấu hiệu xâm phạm quyền sở hữu trí tuệ."
+  },
+  {
+    "id": "point_1750",
+    "type": "point",
+    "key": 1750,
+    "symbol": "a",
+    "content": "Theo yêu cầu của chủ thể quyền sở hữu trí tuệ nhằm thu thập thông tin, chứng cứ về lô hàng để chủ thể quyền sở hữu trí tuệ thực hiện quyền yêu cầu xử lý hành vi xâm phạm quyền và yêu cầu áp dụng các biện pháp khẩn cấp tạm thời hoặc các biện pháp ngăn chặn, bảo đảm xử phạt vi phạm hành chính;"
+  },
+  {
+    "id": "point_1751",
+    "type": "point",
+    "key": 1751,
+    "symbol": "b",
+    "content": "Cơ quan hải quan chủ động thực hiện nếu trong quá trình thực hiện kiểm tra, giám sát và kiểm soát phát hiện căn cứ rõ ràng để nghi ngờ hàng hóa xuất khẩu, nhập khẩu là hàng hóa giả mạo về sở hữu trí tuệ."
+  },
+  {
+    "id": "point_1757",
+    "type": "point",
+    "key": 1757,
+    "symbol": "a",
+    "content": "Chứng minh mình là chủ thể quyền sở hữu trí tuệ bằng các tài liệu, chứng cứ quy định tại khoản 2 Điều 203 của Luật này;"
+  },
+  {
+    "id": "point_1758",
+    "type": "point",
+    "key": 1758,
+    "symbol": "b",
+    "content": "Cung cấp đầy đủ thông tin để xác định hàng hoá bị nghi ngờ xâm phạm quyền sở hữu trí tuệ hoặc để phát hiện hàng hoá có dấu hiệu xâm phạm quyền sở hữu trí tuệ;"
+  },
+  {
+    "id": "point_1759",
+    "type": "point",
+    "key": 1759,
+    "symbol": "c",
+    "content": "Nộp đơn cho cơ quan hải quan và nộp phí, lệ phí theo quy định của pháp luật;"
+  },
+  {
+    "id": "point_1760",
+    "type": "point",
+    "key": 1760,
+    "symbol": "d",
+    "content": "Bồi thường thiệt hại và thanh toán các chi phí phát sinh cho người bị áp dụng biện pháp kiểm soát trong trường hợp hàng hoá bị kiểm soát không xâm phạm quyền sở hữu trí tuệ."
+  },
+  {
+    "id": "point_1762",
+    "type": "point",
+    "key": 1762,
+    "symbol": "a",
+    "content": "Khoản tiền bằng 20% giá trị lô hàng cần áp dụng biện pháp tạm dừng làm thủ tục hải quan hoặc tối thiểu hai mươi triệu đồng nếu không thể xác định được giá trị lô hàng đó;"
+  },
+  {
+    "id": "point_1763",
+    "type": "point",
+    "key": 1763,
+    "symbol": "b",
+    "content": "Chứng từ bảo lãnh của ngân hàng hoặc của tổ chức tín dụng khác."
+  },
+  {
+    "id": "point_1768",
+    "type": "point",
+    "key": 1768,
+    "symbol": "a",
+    "content": "Tiếp tục làm thủ tục hải quan cho lô hàng;"
+  },
+  {
+    "id": "point_1769",
+    "type": "point",
+    "key": 1769,
+    "symbol": "b",
+    "content": "Buộc người yêu cầu tạm dừng làm thủ tục hải quan phải bồi thường cho chủ lô hàng toàn bộ thiệt hại do yêu cầu tạm dừng làm thủ tục hải quan không đúng gây ra và phải thanh toán các chi phí lưu kho bãi, bảo quản hàng hóa và các chi phí phát sinh khác cho cơ quan hải quan và cơ quan, tổ chức, cá nhân khác có liên quan theo quy định của pháp luật về hải quan;"
+  },
+  {
+    "id": "point_1770",
+    "type": "point",
+    "key": 1770,
+    "symbol": "c",
+    "content": "Hoàn trả cho người yêu cầu tạm dừng làm thủ tục hải quan khoản tiền bảo đảm còn lại sau khi đã thực hiện xong nghĩa vụ bồi thường và thanh toán các chi phí quy định tại điểm b khoản này."
+  }
+]

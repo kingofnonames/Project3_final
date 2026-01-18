@@ -1,0 +1,205 @@
+[
+  {
+    "id": "section_108",
+    "type": "section",
+    "key": 108,
+    "symbol": "Mục 1",
+    "content": "ĐIỀU KIỆN BẢO HỘ QUYỀN TÁC GIẢ"
+  },
+  {
+    "id": "section_138",
+    "type": "section",
+    "key": 138,
+    "symbol": "Mục 2",
+    "content": "ĐIỀU KIỆN BẢO HỘ QUYỀN LIÊN QUAN"
+  },
+  {
+    "id": "section_162",
+    "type": "section",
+    "key": 162,
+    "symbol": "Mục 1",
+    "content": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN BẢO HỘ — QUYỀN TÁC GIẢ"
+  },
+  {
+    "id": "section_262",
+    "type": "section",
+    "key": 262,
+    "symbol": "Mục 2",
+    "content": "NỘI DUNG, GIỚI HẠN QUYỀN, THỜI HẠN — BẢO HỘ QUYỀN LIÊN QUAN"
+  },
+  {
+    "id": "section_382",
+    "type": "section",
+    "key": 382,
+    "symbol": "Mục 1",
+    "content": "CHUYỂN NHƯỢNG QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN"
+  },
+  {
+    "id": "section_396",
+    "type": "section",
+    "key": 396,
+    "symbol": "Mục 2",
+    "content": "CHUYỂN QUYỀN SỬ DỤNG QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN"
+  },
+  {
+    "id": "section_488",
+    "type": "section",
+    "key": 488,
+    "symbol": "Mục 1",
+    "content": "ĐIỀU KIỆN BẢO HỘ ĐỐI VỚI SÁNG CHẾ"
+  },
+  {
+    "id": "section_519",
+    "type": "section",
+    "key": 519,
+    "symbol": "Mục 2",
+    "content": "ĐIỀU KIỆN BẢO HỘ ĐỐI VỚI KIỂU DÁNG CÔNG NGHIỆP"
+  },
+  {
+    "id": "section_543",
+    "type": "section",
+    "key": 543,
+    "symbol": "Mục 3",
+    "content": "ĐIỀU KIỆN BẢO HỘ ĐỐI VỚI THIẾT KẾ BỐ TRÍ"
+  },
+  {
+    "id": "section_562",
+    "type": "section",
+    "key": 562,
+    "symbol": "Mục 4",
+    "content": "ĐIỀU KIỆN BẢO HỘ ĐỐI VỚI NHÃN HIỆU"
+  },
+  {
+    "id": "section_605",
+    "type": "section",
+    "key": 605,
+    "symbol": "Mục 5",
+    "content": "ĐIỀU KIỆN BẢO HỘ ĐỐI VỚI TÊN THƯƠNG MẠI"
+  },
+  {
+    "id": "section_616",
+    "type": "section",
+    "key": 616,
+    "symbol": "Mục 6",
+    "content": "ĐIỀU KIỆN BẢO HỘ ĐỐI VỚI CHỈ DẪN ĐỊA LÝ"
+  },
+  {
+    "id": "section_638",
+    "type": "section",
+    "key": 638,
+    "symbol": "Mục 7",
+    "content": "ĐIỀU KIỆN BẢO HỘ ĐỐI VỚI BÍ MẬT KINH DOANH"
+  },
+  {
+    "id": "section_655",
+    "type": "section",
+    "key": 655,
+    "symbol": "Mục 1",
+    "content": "ĐĂNG KÝ SÁNG CHẾ, KIỂU DÁNG CÔNG NGHIỆP, — THIẾT KẾ BỐ TRÍ, NHÃN HIỆU, CHỈ DẪN ĐỊA LÝ"
+  },
+  {
+    "id": "section_777",
+    "type": "section",
+    "key": 777,
+    "symbol": "Mục 2",
+    "content": "ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP"
+  },
+  {
+    "id": "section_862",
+    "type": "section",
+    "key": 862,
+    "symbol": "Mục 3",
+    "content": "THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ SỞ HỮU CÔNG NGHIỆP — VÀ CẤP VĂN BẰNG BẢO HỘ"
+  },
+  {
+    "id": "section_975",
+    "type": "section",
+    "key": 975,
+    "symbol": "Mục 4",
+    "content": "ĐƠN QUỐC TẾ, ĐỀ NGHỊ QUỐC TẾ"
+  },
+  {
+    "id": "section_987",
+    "type": "section",
+    "key": 987,
+    "symbol": "Mục 1",
+    "content": "CHỦ SỞ HỮU VÀ NỘI DUNG QUYỀN SỞ HỮU CÔNG NGHIỆP"
+  },
+  {
+    "id": "section_1103",
+    "type": "section",
+    "key": 1103,
+    "symbol": "Mục 2",
+    "content": "GIỚI HẠN QUYỀN SỞ HỮU CÔNG NGHIỆP"
+  },
+  {
+    "id": "section_1160",
+    "type": "section",
+    "key": 1160,
+    "symbol": "Mục 1",
+    "content": "CHUYỂN NHƯỢNG QUYỀN SỞ HỮU CÔNG NGHIỆP"
+  },
+  {
+    "id": "section_1178",
+    "type": "section",
+    "key": 1178,
+    "symbol": "Mục 2",
+    "content": "CHUYỂN QUYỀN SỬ DỤNG ĐỐI TƯỢNG SỞ HỮU CÔNG NGHIỆP"
+  },
+  {
+    "id": "section_1209",
+    "type": "section",
+    "key": 1209,
+    "symbol": "Mục 3",
+    "content": "BẮT BUỘC CHUYỂN GIAO QUYỀN SỬ DỤNG  ĐỐI VỚI SÁNG CHẾ"
+  },
+  {
+    "id": "section_1236",
+    "type": "section",
+    "key": 1236,
+    "symbol": "Mục 4",
+    "content": "ĐĂNG KÝ HỢP ĐỒNG CHUYỂN GIAO — QUYỀN SỞ HỮU CÔNG NGHIỆP"
+  },
+  {
+    "id": "section_1334",
+    "type": "section",
+    "key": 1334,
+    "symbol": "Mục 1",
+    "content": "XÁC LẬP QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG"
+  },
+  {
+    "id": "section_1410",
+    "type": "section",
+    "key": 1410,
+    "symbol": "Mục 2",
+    "content": "ĐƠN VÀ THỦ TỤC XỬ LÝ ĐƠN ĐĂNG KÝ BẢO HỘ"
+  },
+  {
+    "id": "section_1478",
+    "type": "section",
+    "key": 1478,
+    "symbol": "Mục 1",
+    "content": "NỘI DUNG QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG"
+  },
+  {
+    "id": "section_1511",
+    "type": "section",
+    "key": 1511,
+    "symbol": "Mục 2",
+    "content": "GIỚI HẠN QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG"
+  },
+  {
+    "id": "section_1720",
+    "type": "section",
+    "key": 1720,
+    "symbol": "Mục 1",
+    "content": "XỬ LÝ XÂM PHẠM QUYỀN SỞ HỮU TRÍ TUỆ — BẰNG BIỆN PHÁP HÀNH CHÍNH VÀ HÌNH SỰ"
+  },
+  {
+    "id": "section_1742",
+    "type": "section",
+    "key": 1742,
+    "symbol": "Mục 2",
+    "content": "KIỂM SOÁT HÀNG HOÁ XUẤT KHẨU, NHẬP KHẨU — LIÊN QUAN ĐẾN SỞ HỮU TRÍ TUỆ"
+  }
+]
